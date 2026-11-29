@@ -1,0 +1,27 @@
+HD90VW1_B1B_m1_n0.5_h1|hd90_causal_probing_vw.py --cases B1B --margins 1 --noise 0.5 --hist 1 --lag 1 --vw 1
+HD90VW1_B1B_m1_n0.5_h8|hd90_causal_probing_vw.py --cases B1B --margins 1 --noise 0.5 --hist 8 --lag 1 --vw 1
+HD90VW1_B1B_m1_n1.2_h1|hd90_causal_probing_vw.py --cases B1B --margins 1 --noise 1.2 --hist 1 --lag 1 --vw 1
+HD90VW1_B1B_m1_n1.2_h8|hd90_causal_probing_vw.py --cases B1B --margins 1 --noise 1.2 --hist 8 --lag 1 --vw 1
+HD90VW1_B1B_m2_n0.5_h1|hd90_causal_probing_vw.py --cases B1B --margins 2 --noise 0.5 --hist 1 --lag 1 --vw 1
+HD90VW1_B1B_m2_n0.5_h8|hd90_causal_probing_vw.py --cases B1B --margins 2 --noise 0.5 --hist 8 --lag 1 --vw 1
+HD90VW1_B1B_m2_n1.2_h1|hd90_causal_probing_vw.py --cases B1B --margins 2 --noise 1.2 --hist 1 --lag 1 --vw 1
+HD90VW1_B1B_m2_n1.2_h8|hd90_causal_probing_vw.py --cases B1B --margins 2 --noise 1.2 --hist 8 --lag 1 --vw 1
+HD90VW1_B2A_m1_n0.5_h1|hd90_causal_probing_vw.py --cases B2A --margins 1 --noise 0.5 --hist 1 --lag 1 --vw 1
+HD90VW1_B2A_m1_n0.5_h8|hd90_causal_probing_vw.py --cases B2A --margins 1 --noise 0.5 --hist 8 --lag 1 --vw 1
+HD90VW1_B2A_m1_n1.2_h1|hd90_causal_probing_vw.py --cases B2A --margins 1 --noise 1.2 --hist 1 --lag 1 --vw 1
+HD90VW1_B2A_m1_n1.2_h8|hd90_causal_probing_vw.py --cases B2A --margins 1 --noise 1.2 --hist 8 --lag 1 --vw 1
+HD90VW1_B2A_m2_n0.5_h1|hd90_causal_probing_vw.py --cases B2A --margins 2 --noise 0.5 --hist 1 --lag 1 --vw 1
+HD90VW1_B2A_m2_n0.5_h8|hd90_causal_probing_vw.py --cases B2A --margins 2 --noise 0.5 --hist 8 --lag 1 --vw 1
+HD90VW1_B2A_m2_n1.2_h1|hd90_causal_probing_vw.py --cases B2A --margins 2 --noise 1.2 --hist 1 --lag 1 --vw 1
+HD90VW1_B2A_m2_n1.2_h8|hd90_causal_probing_vw.py --cases B2A --margins 2 --noise 1.2 --hist 8 --lag 1 --vw 1
+HD90VW1_B2B_m1_n0.5_h1|hd90_causal_probing_vw.py --cases B2B --margins 1 --noise 0.5 --hist 1 --lag 1 --vw 1
+HD90VW1_B2B_m1_n0.5_h8|hd90_causal_probing_vw.py --cases B2B --margins 1 --noise 0.5 --hist 8 --lag 1 --vw 1
+HD90VW1_B2B_m1_n1.2_h1|hd90_causal_probing_vw.py --cases B2B --margins 1 --noise 1.2 --hist 1 --lag 1 --vw 1
+HD90VW1_B2B_m1_n1.2_h8|hd90_causal_probing_vw.py --cases B2B --margins 1 --noise 1.2 --hist 8 --lag 1 --vw 1
+HD90VW1_B2B_m2_n0.5_h1|hd90_causal_probing_vw.py --cases B2B --margins 2 --noise 0.5 --hist 1 --lag 1 --vw 1
+HD90VW1_B2B_m2_n0.5_h8|hd90_causal_probing_vw.py --cases B2B --margins 2 --noise 0.5 --hist 8 --lag 1 --vw 1
+HD90VW1_B2B_m2_n1.2_h1|hd90_causal_probing_vw.py --cases B2B --margins 2 --noise 1.2 --hist 1 --lag 1 --vw 1
+HD90VW1_B2B_m2_n1.2_h8|hd90_causal_probing_vw.py --cases B2B --margins 2 --noise 1.2 --hist 8 --lag 1 --vw 1
+HD90VW15_B1B|hd90_causal_probing_vw.py --cases B1B --lag 15 --vw 1
+HD90VW15_B2A|hd90_causal_probing_vw.py --cases B2A --lag 15 --vw 1
+HD90VW15_B2B|hd90_causal_probing_vw.py --cases B2B --lag 15 --vw 1

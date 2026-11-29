@@ -1,0 +1,18 @@
+WKB2H4_e0_m1_n0.5|../Demo/hd90_proto_week.py --net B2 --every 0 --margin 1 --noise 0.5 --hist 4 --days 14
+WKB2H4_e0_m1_n1.2|../Demo/hd90_proto_week.py --net B2 --every 0 --margin 1 --noise 1.2 --hist 4 --days 14
+WKB2H4_e0_m2_n0.5|../Demo/hd90_proto_week.py --net B2 --every 0 --margin 2 --noise 0.5 --hist 4 --days 14
+WKB2H4_e0_m2_n1.2|../Demo/hd90_proto_week.py --net B2 --every 0 --margin 2 --noise 1.2 --hist 4 --days 14
+WKB2H4_e1_m1_n0.5|../Demo/hd90_proto_week.py --net B2 --every 1 --margin 1 --noise 0.5 --hist 4 --days 14
+WKB2H4_e1_m1_n1.2|../Demo/hd90_proto_week.py --net B2 --every 1 --margin 1 --noise 1.2 --hist 4 --days 14
+WKB2H4_e1_m2_n0.5|../Demo/hd90_proto_week.py --net B2 --every 1 --margin 2 --noise 0.5 --hist 4 --days 14
+WKB2H4_e1_m2_n1.2|../Demo/hd90_proto_week.py --net B2 --every 1 --margin 2 --noise 1.2 --hist 4 --days 14
+TAP1_B2_taogrid_B2_mv95|matrix_sweep.py --net B2 --scheme taogrid_B2 --cond mv95 --kw 8
+TAP1_B2_taogrid_B2_nominal|matrix_sweep.py --net B2 --scheme taogrid_B2 --cond nominal --kw 8
+TAP1_B2_taogrid_B2_mv105|matrix_sweep.py --net B2 --scheme taogrid_B2 --cond mv105 --kw 8
+TAP1_B2_taogrid_B2_half1|matrix_sweep.py --net B2 --scheme taogrid_B2 --cond half1 --kw 8
+TAP1_B2_taogrid_B2_half2|matrix_sweep.py --net B2 --scheme taogrid_B2 --cond half2 --kw 8
+TAP1_B2_taogrid_B2_half3|matrix_sweep.py --net B2 --scheme taogrid_B2 --cond half3 --kw 8
+SUBT1_B2B_16_all|subminute_lite.py B2 --pkg B --kw 16 --env 900 --hybrid 1 --ctrlv 249.5 --vw 251.5 --vwspan 3 --learnv 2
+SUBT1_B2B_16_half1|subminute_lite.py B2 --pkg B --kw 16 --adopt 0.5 --seed 1 --env 900 --hybrid 1 --ctrlv 249.5 --vw 251.5 --vwspan 3 --learnv 2
+SUBT1_B2B_16_half2|subminute_lite.py B2 --pkg B --kw 16 --adopt 0.5 --seed 2 --env 900 --hybrid 1 --ctrlv 249.5 --vw 251.5 --vwspan 3 --learnv 2
+SUBT1_B2B_16_half3|subminute_lite.py B2 --pkg B --kw 16 --adopt 0.5 --seed 3 --env 900 --hybrid 1 --ctrlv 249.5 --vw 251.5 --vwspan 3 --learnv 2

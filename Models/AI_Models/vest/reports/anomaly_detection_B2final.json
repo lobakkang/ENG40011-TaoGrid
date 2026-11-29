@@ -1,0 +1,188 @@
+{
+ "8kWp": {
+  "estimator": {
+   "residual_sd_V": 0.32383236289024353,
+   "h": 18,
+   "false_alarms_per_home_year": 0.4951250529885545,
+   "offset+1V": {
+    "detected_1d": 1.0,
+    "detected_7d": 1.0,
+    "median_delay_h": 1.5
+   },
+   "offset+2V": {
+    "detected_1d": 1.0,
+    "detected_7d": 1.0,
+    "median_delay_h": 0.75
+   },
+   "offset-2V": {
+    "detected_1d": 1.0,
+    "detected_7d": 1.0,
+    "median_delay_h": 0.75
+   },
+   "drift+0.5V/day": {
+    "detected_1d": 1.0,
+    "detected_7d": 1.0,
+    "median_delay_h": 18.0
+   },
+   "stuck": {
+    "detected_1d": 1.0,
+    "detected_7d": 1.0,
+    "median_delay_h": 3.0
+   }
+  },
+  "neighbours": {
+   "residual_sd_V": 0.38211968541145325,
+   "h": 50,
+   "false_alarms_per_home_year": 0.1083086053412463,
+   "offset+1V": {
+    "detected_1d": 1.0,
+    "detected_7d": 1.0,
+    "median_delay_h": 5.75
+   },
+   "offset+2V": {
+    "detected_1d": 1.0,
+    "detected_7d": 1.0,
+    "median_delay_h": 2.5
+   },
+   "offset-2V": {
+    "detected_1d": 1.0,
+    "detected_7d": 1.0,
+    "median_delay_h": 2.5
+   },
+   "drift+0.5V/day": {
+    "detected_1d": 0.0,
+    "detected_7d": 1.0,
+    "median_delay_h": 30.25
+   },
+   "stuck": {
+    "detected_1d": 0.9428571428571428,
+    "detected_7d": 0.9857142857142858,
+    "median_delay_h": 7.25
+   }
+  }
+ },
+ "12kWp": {
+  "estimator": {
+   "residual_sd_V": 0.3234138488769531,
+   "h": 18,
+   "false_alarms_per_home_year": 0.47965239508266216,
+   "offset+1V": {
+    "detected_1d": 1.0,
+    "detected_7d": 1.0,
+    "median_delay_h": 1.5
+   },
+   "offset+2V": {
+    "detected_1d": 1.0,
+    "detected_7d": 1.0,
+    "median_delay_h": 0.75
+   },
+   "offset-2V": {
+    "detected_1d": 1.0,
+    "detected_7d": 1.0,
+    "median_delay_h": 0.75
+   },
+   "drift+0.5V/day": {
+    "detected_1d": 0.9571428571428572,
+    "detected_7d": 1.0,
+    "median_delay_h": 18.5
+   },
+   "stuck": {
+    "detected_1d": 1.0,
+    "detected_7d": 1.0,
+    "median_delay_h": 2.875
+   }
+  },
+  "neighbours": {
+   "residual_sd_V": 0.382430762052536,
+   "h": 65,
+   "false_alarms_per_home_year": 0.0,
+   "offset+1V": {
+    "detected_1d": 0.9714285714285714,
+    "detected_7d": 1.0,
+    "median_delay_h": 8.0
+   },
+   "offset+2V": {
+    "detected_1d": 1.0,
+    "detected_7d": 1.0,
+    "median_delay_h": 3.5
+   },
+   "offset-2V": {
+    "detected_1d": 1.0,
+    "detected_7d": 1.0,
+    "median_delay_h": 3.25
+   },
+   "drift+0.5V/day": {
+    "detected_1d": 0.0,
+    "detected_7d": 1.0,
+    "median_delay_h": 33.75
+   },
+   "stuck": {
+    "detected_1d": 0.8571428571428571,
+    "detected_7d": 0.9857142857142858,
+    "median_delay_h": 10.0
+   }
+  }
+ },
+ "16kWp": {
+  "estimator": {
+   "residual_sd_V": 0.32680726051330566,
+   "h": 18,
+   "false_alarms_per_home_year": 0.6962696057651547,
+   "offset+1V": {
+    "detected_1d": 1.0,
+    "detected_7d": 1.0,
+    "median_delay_h": 1.5
+   },
+   "offset+2V": {
+    "detected_1d": 1.0,
+    "detected_7d": 1.0,
+    "median_delay_h": 0.75
+   },
+   "offset-2V": {
+    "detected_1d": 1.0,
+    "detected_7d": 1.0,
+    "median_delay_h": 0.75
+   },
+   "drift+0.5V/day": {
+    "detected_1d": 0.9571428571428572,
+    "detected_7d": 1.0,
+    "median_delay_h": 18.375
+   },
+   "stuck": {
+    "detected_1d": 1.0,
+    "detected_7d": 1.0,
+    "median_delay_h": 2.875
+   }
+  },
+  "neighbours": {
+   "residual_sd_V": 0.3860447406768799,
+   "h": 50,
+   "false_alarms_per_home_year": 0.3249258160237389,
+   "offset+1V": {
+    "detected_1d": 0.9857142857142858,
+    "detected_7d": 1.0,
+    "median_delay_h": 5.75
+   },
+   "offset+2V": {
+    "detected_1d": 1.0,
+    "detected_7d": 1.0,
+    "median_delay_h": 2.5
+   },
+   "offset-2V": {
+    "detected_1d": 1.0,
+    "detected_7d": 1.0,
+    "median_delay_h": 2.5
+   },
+   "drift+0.5V/day": {
+    "detected_1d": 0.014285714285714285,
+    "detected_7d": 1.0,
+    "median_delay_h": 30.625
+   },
+   "stuck": {
+    "detected_1d": 0.9428571428571428,
+    "detected_7d": 1.0,
+    "median_delay_h": 6.625
+   }
+  }
+ }
+}

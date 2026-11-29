@@ -1,0 +1,82 @@
+[
+ {
+  "network": "B1",
+  "package": "B",
+  "kWp": 16,
+  "adopt": 1.0,
+  "time": "2025-03-09 12:00:00+08:00",
+  "ratio": [
+   0.903373563532301,
+   0.9,
+   0.9
+  ],
+  "pv_kW": 344.7678642772098,
+  "note": "regulator ratio differs by phase, not compared (the T49 snapshots cover the ratio 0.95 case)"
+ },
+ {
+  "network": "B1",
+  "package": "B",
+  "kWp": 16,
+  "adopt": 0.5,
+  "time": "2025-03-09 12:00:00+08:00",
+  "ratio": [
+   0.9,
+   0.9,
+   0.913340993951426
+  ],
+  "pv_kW": 276.36535390502695,
+  "note": "regulator ratio differs by phase, not compared (the T49 snapshots cover the ratio 0.95 case)"
+ },
+ {
+  "network": "B2",
+  "package": "B",
+  "kWp": 16,
+  "adopt": 1.0,
+  "time": "2025-03-09 12:00:00+08:00",
+  "ratio": [
+   0.9584376013041763,
+   0.9623894580737185,
+   0.9693580043271292
+  ],
+  "pv_kW": 514.6123269770125,
+  "note": "regulator ratio differs by phase, not compared (the T49 snapshots cover the ratio 0.95 case)"
+ },
+ {
+  "network": "B2",
+  "package": "A",
+  "kWp": 16,
+  "adopt": 1.0,
+  "time": "2025-03-09 12:00:00+08:00",
+  "ratio": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "pv_kW": 453.8651008481852,
+  "dv_max_V": 6.440149036279763e-08,
+  "v_max_V": 251.9995407352377,
+  "v_min_V": 248.63611833985755,
+  "loss_W_taogrid": 12827.581782280988,
+  "loss_W_opendss": 12827.581783991029,
+  "opendss_algorithm": "normal"
+ },
+ {
+  "network": "B2",
+  "package": "A",
+  "kWp": 16,
+  "adopt": 0.5,
+  "time": "2025-03-09 12:00:00+08:00",
+  "ratio": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "pv_kW": 279.270698939305,
+  "dv_max_V": 1.1798866239587369e-07,
+  "v_max_V": 251.97091850372524,
+  "v_min_V": 245.86544928498012,
+  "loss_W_taogrid": 5967.059465208323,
+  "loss_W_opendss": 5967.059489521089,
+  "opendss_algorithm": "normal"
+ }
+]

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+# large inputs: published as a release asset (see README, Data)
+Models/Tier1_Validation/inputs/*.npz
+# third-party data that must be downloaded from the source
+Research/Public_Data_Oahu_1s/raw/
+# generated training data
+Models/AI_Models/vest/data*/
+# per-job logs from jobq.py
+Models/Design_433V/results/lite/*.log
+Models/Design_433V/results/lite/*.err
+year.json

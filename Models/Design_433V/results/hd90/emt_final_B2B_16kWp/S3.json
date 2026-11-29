@@ -1,0 +1,23 @@
+{
+ "scenario": "S3",
+ "events": [
+  [
+   0.2,
+   "11 kV supply lost (upstream breaker opens)"
+  ],
+  [
+   0.25,
+   "loss detected: island breaker opens, relays to island group"
+  ],
+  [
+   0.3,
+   "grid-forming converter starts (soft start 50 ms)"
+  ]
+ ],
+ "interruption_s": 0.15499999999996905,
+ "vmin_settled": 230.42816643480245,
+ "vmax_settled": 240.21406182472916,
+ "vmax_transient": 241.25508635451018,
+ "f_settled_Hz": 49.775762700798325,
+ "load_kW": 66.74419211077962
+}

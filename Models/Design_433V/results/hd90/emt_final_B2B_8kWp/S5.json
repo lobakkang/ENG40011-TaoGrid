@@ -1,0 +1,35 @@
+{
+ "scenario": "S5",
+ "events": [
+  [
+   0.2,
+   "11 kV supply lost (upstream breaker opens)"
+  ],
+  [
+   0.25,
+   "loss detected: island breaker opens, relays to island group"
+  ],
+  [
+   0.3,
+   "grid-forming converter starts (soft start 50 ms)"
+  ],
+  [
+   1.0,
+   "11 kV supply returns, 115 degrees out of phase"
+  ],
+  [
+   2.5853,
+   "synchronism check passed: 4-pole breaker closes (dtheta 8.0 deg, df 0.049 Hz)"
+  ],
+  [
+   2.7854,
+   "converter returns to standby"
+  ]
+ ],
+ "time_to_reclose_s": 1.585300000000644,
+ "source_current_peak_after_close_A": 606.0741246248161,
+ "vh_range_after_close": [
+  244.57088509049422,
+  249.624273858275
+ ]
+}

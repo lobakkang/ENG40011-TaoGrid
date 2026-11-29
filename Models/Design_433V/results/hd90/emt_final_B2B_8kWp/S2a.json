@@ -1,0 +1,18 @@
+{
+ "scenario": "S2a",
+ "events": [
+  [
+   0.25,
+   "regulator bypass: ratio jumps to 1"
+  ]
+ ],
+ "k_start": [
+  0.95,
+  0.95,
+  0.95
+ ],
+ "vmax_peak": 262.4370304260938,
+ "time_above_252p5_s": 2.746,
+ "last_time_above_252p5": 2.9999999999996776,
+ "pv_tripped": 0
+}

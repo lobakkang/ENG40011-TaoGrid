@@ -1,0 +1,32 @@
+CLC_sun_e0_m1_n0.5_k7|hd90_closed_loop.py --adopt 0.5 --seed 1 --tables results/hd90/tables_safe/WKS_sun_e0_m1_n0.5.npz --key 7
+CLC_sun_e0_m1_n0.5_k14|hd90_closed_loop.py --adopt 0.5 --seed 1 --tables results/hd90/tables_safe/WKS_sun_e0_m1_n0.5.npz --key 14
+CLC_sun_e0_m1_n1.2_k7|hd90_closed_loop.py --adopt 0.5 --seed 1 --tables results/hd90/tables_safe/WKS_sun_e0_m1_n1.2.npz --key 7
+CLC_sun_e0_m1_n1.2_k14|hd90_closed_loop.py --adopt 0.5 --seed 1 --tables results/hd90/tables_safe/WKS_sun_e0_m1_n1.2.npz --key 14
+CLC_sun_e0_m2_n0.5_k7|hd90_closed_loop.py --adopt 0.5 --seed 1 --tables results/hd90/tables_safe/WKS_sun_e0_m2_n0.5.npz --key 7
+CLC_sun_e0_m2_n0.5_k14|hd90_closed_loop.py --adopt 0.5 --seed 1 --tables results/hd90/tables_safe/WKS_sun_e0_m2_n0.5.npz --key 14
+CLC_sun_e0_m2_n1.2_k7|hd90_closed_loop.py --adopt 0.5 --seed 1 --tables results/hd90/tables_safe/WKS_sun_e0_m2_n1.2.npz --key 7
+CLC_sun_e0_m2_n1.2_k14|hd90_closed_loop.py --adopt 0.5 --seed 1 --tables results/hd90/tables_safe/WKS_sun_e0_m2_n1.2.npz --key 14
+CLC_sun_e1_m1_n0.5_k7|hd90_closed_loop.py  --tables results/hd90/tables_safe/WKS_sun_e1_m1_n0.5.npz --key 7
+CLC_sun_e1_m1_n0.5_k14|hd90_closed_loop.py  --tables results/hd90/tables_safe/WKS_sun_e1_m1_n0.5.npz --key 14
+CLC_sun_e1_m1_n1.2_k7|hd90_closed_loop.py  --tables results/hd90/tables_safe/WKS_sun_e1_m1_n1.2.npz --key 7
+CLC_sun_e1_m1_n1.2_k14|hd90_closed_loop.py  --tables results/hd90/tables_safe/WKS_sun_e1_m1_n1.2.npz --key 14
+CLC_sun_e1_m2_n0.5_k7|hd90_closed_loop.py  --tables results/hd90/tables_safe/WKS_sun_e1_m2_n0.5.npz --key 7
+CLC_sun_e1_m2_n0.5_k14|hd90_closed_loop.py  --tables results/hd90/tables_safe/WKS_sun_e1_m2_n0.5.npz --key 14
+CLC_sun_e1_m2_n1.2_k7|hd90_closed_loop.py  --tables results/hd90/tables_safe/WKS_sun_e1_m2_n1.2.npz --key 7
+CLC_sun_e1_m2_n1.2_k14|hd90_closed_loop.py  --tables results/hd90/tables_safe/WKS_sun_e1_m2_n1.2.npz --key 14
+CLC_jan_e0_m1_n0.5_k7|hd90_closed_loop.py --adopt 0.5 --seed 1 --tables results/hd90/tables_safe/WKS_jan_e0_m1_n0.5.npz --key 7
+CLC_jan_e0_m1_n0.5_k14|hd90_closed_loop.py --adopt 0.5 --seed 1 --tables results/hd90/tables_safe/WKS_jan_e0_m1_n0.5.npz --key 14
+CLC_jan_e0_m1_n1.2_k7|hd90_closed_loop.py --adopt 0.5 --seed 1 --tables results/hd90/tables_safe/WKS_jan_e0_m1_n1.2.npz --key 7
+CLC_jan_e0_m1_n1.2_k14|hd90_closed_loop.py --adopt 0.5 --seed 1 --tables results/hd90/tables_safe/WKS_jan_e0_m1_n1.2.npz --key 14
+CLC_jan_e0_m2_n0.5_k7|hd90_closed_loop.py --adopt 0.5 --seed 1 --tables results/hd90/tables_safe/WKS_jan_e0_m2_n0.5.npz --key 7
+CLC_jan_e0_m2_n0.5_k14|hd90_closed_loop.py --adopt 0.5 --seed 1 --tables results/hd90/tables_safe/WKS_jan_e0_m2_n0.5.npz --key 14
+CLC_jan_e0_m2_n1.2_k7|hd90_closed_loop.py --adopt 0.5 --seed 1 --tables results/hd90/tables_safe/WKS_jan_e0_m2_n1.2.npz --key 7
+CLC_jan_e0_m2_n1.2_k14|hd90_closed_loop.py --adopt 0.5 --seed 1 --tables results/hd90/tables_safe/WKS_jan_e0_m2_n1.2.npz --key 14
+CLC_jan_e1_m1_n0.5_k7|hd90_closed_loop.py  --tables results/hd90/tables_safe/WKS_jan_e1_m1_n0.5.npz --key 7
+CLC_jan_e1_m1_n0.5_k14|hd90_closed_loop.py  --tables results/hd90/tables_safe/WKS_jan_e1_m1_n0.5.npz --key 14
+CLC_jan_e1_m1_n1.2_k7|hd90_closed_loop.py  --tables results/hd90/tables_safe/WKS_jan_e1_m1_n1.2.npz --key 7
+CLC_jan_e1_m1_n1.2_k14|hd90_closed_loop.py  --tables results/hd90/tables_safe/WKS_jan_e1_m1_n1.2.npz --key 14
+CLC_jan_e1_m2_n0.5_k7|hd90_closed_loop.py  --tables results/hd90/tables_safe/WKS_jan_e1_m2_n0.5.npz --key 7
+CLC_jan_e1_m2_n0.5_k14|hd90_closed_loop.py  --tables results/hd90/tables_safe/WKS_jan_e1_m2_n0.5.npz --key 14
+CLC_jan_e1_m2_n1.2_k7|hd90_closed_loop.py  --tables results/hd90/tables_safe/WKS_jan_e1_m2_n1.2.npz --key 7
+CLC_jan_e1_m2_n1.2_k14|hd90_closed_loop.py  --tables results/hd90/tables_safe/WKS_jan_e1_m2_n1.2.npz --key 14

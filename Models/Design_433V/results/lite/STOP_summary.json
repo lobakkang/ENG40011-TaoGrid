@@ -1,0 +1,151 @@
+{
+ "rule": {
+  "inverter": "stops its output after 3 min of missed updates (any device, any cause)",
+  "silent_home_allowance_V": 2.5,
+  "dark_feeder_phase": "envelopes on the powers of all three phases of the feeder (lite.py --envstop 2)",
+  "regulator_link_lost": "line-drop control 0.12 ohm, steps 2.5 %, +/-10 %, phases at most one step apart"
+ },
+ "t64": {
+  "SIL20U_B1B_16_all0": {
+   "ov_h": 0.0,
+   "uv_h": 0.0,
+   "overload_h": 0.0,
+   "vmin_V": 216.4918538525972,
+   "vmax_V": 251.64253190439914,
+   "MWh": 1022.187,
+   "ref_MWh": 1121.09,
+   "loss_pct": 8.8
+  },
+  "SIL20U_B1B_16_half1": {
+   "ov_h": 0.0,
+   "uv_h": 0.0,
+   "overload_h": 0.0,
+   "vmin_V": 217.33628176448363,
+   "vmax_V": 251.78822464178515,
+   "MWh": 573.79,
+   "ref_MWh": 709.845,
+   "loss_pct": 19.2
+  },
+  "SIL20U_B2A_16_all0": {
+   "ov_h": 0.0,
+   "uv_h": 0.0,
+   "overload_h": 0.0,
+   "vmin_V": 240.98365423145677,
+   "vmax_V": 251.92164561287828,
+   "MWh": 1097.779,
+   "ref_MWh": 1304.533,
+   "loss_pct": 15.8
+  },
+  "SIL20U_B2A_16_half1": {
+   "ov_h": 0.0,
+   "uv_h": 0.0,
+   "overload_h": 0.0,
+   "vmin_V": 240.43980252618084,
+   "vmax_V": 251.9511652214326,
+   "MWh": 400.255,
+   "ref_MWh": 615.307,
+   "loss_pct": 35.0
+  },
+  "SIL20U_B2B_16_all0": {
+   "ov_h": 0.0,
+   "uv_h": 0.0,
+   "overload_h": 0.0,
+   "vmin_V": 231.28082458978,
+   "vmax_V": 249.49953775312994,
+   "MWh": 1295.785,
+   "ref_MWh": 1472.396,
+   "loss_pct": 12.0
+  },
+  "SIL20U_B2B_16_half1": {
+   "ov_h": 0.0,
+   "uv_h": 0.0,
+   "overload_h": 0.0,
+   "vmin_V": 230.19918534408635,
+   "vmax_V": 249.49994444529182,
+   "MWh": 647.592,
+   "ref_MWh": 869.529,
+   "loss_pct": 25.5
+  },
+  "SILG4U_B1B_16_all0": {
+   "ov_h": 2.25,
+   "uv_h": 25.0,
+   "overload_h": 0.0,
+   "vmin_V": 211.60189586484435,
+   "vmax_V": 252.00836576755447,
+   "MWh": 895.636,
+   "ref_MWh": 1121.09,
+   "loss_pct": 20.1
+  },
+  "SILG4U_B1B_16_half1": {
+   "ov_h": 0.0,
+   "uv_h": 3.25,
+   "overload_h": 0.0,
+   "vmin_V": 215.37462602232426,
+   "vmax_V": 251.94861659667475,
+   "MWh": 574.764,
+   "ref_MWh": 709.845,
+   "loss_pct": 19.0
+  },
+  "SILG4U_B2A_16_all0": {
+   "ov_h": 1.0,
+   "uv_h": 0.0,
+   "overload_h": 0.0,
+   "vmin_V": 239.88894564759417,
+   "vmax_V": 252.04853234454146,
+   "MWh": 1025.269,
+   "ref_MWh": 1304.533,
+   "loss_pct": 21.4
+  },
+  "SILG4U_B2A_16_half1": {
+   "ov_h": 0.0,
+   "uv_h": 0.0,
+   "overload_h": 0.0,
+   "vmin_V": 240.98365423145677,
+   "vmax_V": 251.99603026878955,
+   "MWh": 534.166,
+   "ref_MWh": 615.307,
+   "loss_pct": 13.2
+  },
+  "SILG4U_B2B_16_all0": {
+   "ov_h": 0.0,
+   "uv_h": 0.0,
+   "overload_h": 0.0,
+   "vmin_V": 220.0180747705362,
+   "vmax_V": 251.7483384799506,
+   "MWh": 1338.604,
+   "ref_MWh": 1472.396,
+   "loss_pct": 9.1
+  },
+  "SILG4U_B2B_16_half1": {
+   "ov_h": 0.0,
+   "uv_h": 0.0,
+   "overload_h": 0.0,
+   "vmin_V": 229.03974074691493,
+   "vmax_V": 251.69217195492578,
+   "MWh": 746.013,
+   "ref_MWh": 869.529,
+   "loss_pct": 14.2
+  },
+  "SILG4V_B1B_16_half2": {
+   "ov_h": 7.0,
+   "uv_h": 3.75,
+   "overload_h": 0.0,
+   "vmin_V": 214.7203424638448,
+   "vmax_V": 253.908098492938,
+   "MWh": 652.685,
+   "ref_MWh": 754.975,
+   "loss_pct": 13.5
+  },
+  "SILG4V_B1B_16_half3": {
+   "ov_h": 0.5,
+   "uv_h": 0.0,
+   "overload_h": 0.0,
+   "vmin_V": 217.05887434472214,
+   "vmax_V": 252.0227382739009,
+   "MWh": 648.961,
+   "ref_MWh": 722.744,
+   "loss_pct": 10.2
+  }
+ },
+ "note": "gballow is 3.0 in the SILG4 runs, where it is never used: the only silent homes form a dark feeder phase, which is bounded by the envelopes. loss_pct is the total drop in the year's PV against the run with every device reporting."
+}

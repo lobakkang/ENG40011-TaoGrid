@@ -1,0 +1,24 @@
+HD90_CP_B1B_m1|hd90_causal_probing.py --cases B1B --margins 1 --noise 0.5 1.2 --days 3 7 --hist 1 8
+HD90_CP_B1B_m2|hd90_causal_probing.py --cases B1B --margins 2 --noise 0.5 1.2 --days 3 7 --hist 1 8
+HD90_CP_B2A_m1|hd90_causal_probing.py --cases B2A --margins 1 --noise 0.5 1.2 --days 3 7 --hist 1 8
+HD90_CP_B2A_m2|hd90_causal_probing.py --cases B2A --margins 2 --noise 0.5 1.2 --days 3 7 --hist 1 8
+HD90_CP_B2B_m1|hd90_causal_probing.py --cases B2B --margins 1 --noise 0.5 1.2 --days 3 7 --hist 1 8
+HD90_CP_B2B_m2|hd90_causal_probing.py --cases B2B --margins 2 --noise 0.5 1.2 --days 3 7 --hist 1 8
+HD90_T2_B2A_all|hd90_tier2.py --net B2 --pkg A
+HD90_T2_B2A_half1|hd90_tier2.py --net B2 --pkg A --adopt 0.5 --seed 1
+HD90_T2_B1B_all|hd90_tier2.py --net B1 --pkg B
+HD90_T2_B1B_half1|hd90_tier2.py --net B1 --pkg B --adopt 0.5 --seed 1
+HD90_T2_B2B_all|hd90_tier2.py --net B2 --pkg B
+HD90_T2_B2B_half1|hd90_tier2.py --net B2 --pkg B --adopt 0.5 --seed 1
+HD90_CAP10_B2A_all|hd90_cap10.py --cap 10000 B2 --ctrl l1t --pf 0.9 --kws 16 --design V --K 70 --margins 0 --fix 1 --rho 0 --headexact 1 --guard pred --learn 7 --noise 0.5 --learnv 2 --year 2025 --mv 1.0
+HD90_CAP10_B2A_half1|hd90_cap10.py --cap 10000 B2 --ctrl l1t --pf 0.9 --kws 16 --adopt 0.5 --seeds 1 --design V --K 70 --margins 0 --fix 1 --rho 0 --headexact 1 --guard pred --learn 7 --noise 0.5 --learnv 2 --year 2025 --mv 1.0
+HD90_KW8_B2A_all|B2 --ctrl l1t --pf 0.9 --kws 8 --design V --K 70 --margins 0 --fix 1 --rho 0 --headexact 1 --guard pred --learn 7 --noise 0.5 --learnv 2 --year 2025 --mv 1.0
+HD90_KW8_B2A_half1|B2 --ctrl l1t --pf 0.9 --kws 8 --adopt 0.5 --seeds 1 --design V --K 70 --margins 0 --fix 1 --rho 0 --headexact 1 --guard pred --learn 7 --noise 0.5 --learnv 2 --year 2025 --mv 1.0
+HD90_CAP10_B2B_all|hd90_cap10.py --cap 10000 B2 --ctrl reg_l1t --kws 16 --design V --K 70 --margins 0 --fix 1 --rho 0 --headexact 1 --guard pred --learn 7 --noise 0.5 --learnv 2 --year 2025 --mv 1.0
+HD90_CAP10_B2B_half1|hd90_cap10.py --cap 10000 B2 --ctrl reg_l1t --kws 16 --adopt 0.5 --seeds 1 --design V --K 70 --margins 0 --fix 1 --rho 0 --headexact 1 --guard pred --learn 7 --noise 0.5 --learnv 2 --year 2025 --mv 1.0
+HD90_KW8_B2B_all|B2 --ctrl reg_l1t --kws 8 --design V --K 70 --margins 0 --fix 1 --rho 0 --headexact 1 --guard pred --learn 7 --noise 0.5 --learnv 2 --year 2025 --mv 1.0
+HD90_KW8_B2B_half1|B2 --ctrl reg_l1t --kws 8 --adopt 0.5 --seeds 1 --design V --K 70 --margins 0 --fix 1 --rho 0 --headexact 1 --guard pred --learn 7 --noise 0.5 --learnv 2 --year 2025 --mv 1.0
+HD90_CAP10_B1B_all|hd90_cap10.py --cap 10000 B1 --ctrl reg_l1t --kws 16 --design V --K 70 --margins 0 --fix 1 --rho 0 --headexact 1 --guard pred --learn 7 --noise 0.5 --learnv 2 --year 2025 --mv 1.0
+HD90_CAP10_B1B_half1|hd90_cap10.py --cap 10000 B1 --ctrl reg_l1t --kws 16 --adopt 0.5 --seeds 1 --design V --K 70 --margins 0 --fix 1 --rho 0 --headexact 1 --guard pred --learn 7 --noise 0.5 --learnv 2 --year 2025 --mv 1.0
+HD90_KW8_B1B_all|B1 --ctrl reg_l1t --kws 8 --design V --K 70 --margins 0 --fix 1 --rho 0 --headexact 1 --guard pred --learn 7 --noise 0.5 --learnv 2 --year 2025 --mv 1.0
+HD90_KW8_B1B_half1|B1 --ctrl reg_l1t --kws 8 --adopt 0.5 --seeds 1 --design V --K 70 --margins 0 --fix 1 --rho 0 --headexact 1 --guard pred --learn 7 --noise 0.5 --learnv 2 --year 2025 --mv 1.0

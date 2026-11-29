@@ -1,0 +1,48 @@
+W1_B1B_1_m1_n0.5_h1|hd90_causal_probing_vw.py --cases B1B --margins 1 --noise 0.5 --hist 1 --lag 1 --vw 1 --days 14 
+W1_B1B_1_m1_n0.5_h4|hd90_causal_probing_vw.py --cases B1B --margins 1 --noise 0.5 --hist 4 --lag 1 --vw 1 --days 14 
+W1_B1B_1_m1_n0.5_h8|hd90_causal_probing_vw.py --cases B1B --margins 1 --noise 0.5 --hist 8 --lag 1 --vw 1 --days 14 
+W1_B1B_1_m1_n1.2_h1|hd90_causal_probing_vw.py --cases B1B --margins 1 --noise 1.2 --hist 1 --lag 1 --vw 1 --days 14 
+W1_B1B_1_m1_n1.2_h4|hd90_causal_probing_vw.py --cases B1B --margins 1 --noise 1.2 --hist 4 --lag 1 --vw 1 --days 14 
+W1_B1B_1_m1_n1.2_h8|hd90_causal_probing_vw.py --cases B1B --margins 1 --noise 1.2 --hist 8 --lag 1 --vw 1 --days 14 
+W1_B1B_1_m2_n0.5_h1|hd90_causal_probing_vw.py --cases B1B --margins 2 --noise 0.5 --hist 1 --lag 1 --vw 1 --days 14 
+W1_B1B_1_m2_n0.5_h4|hd90_causal_probing_vw.py --cases B1B --margins 2 --noise 0.5 --hist 4 --lag 1 --vw 1 --days 14 
+W1_B1B_1_m2_n0.5_h8|hd90_causal_probing_vw.py --cases B1B --margins 2 --noise 0.5 --hist 8 --lag 1 --vw 1 --days 14 
+W1_B1B_1_m2_n1.2_h1|hd90_causal_probing_vw.py --cases B1B --margins 2 --noise 1.2 --hist 1 --lag 1 --vw 1 --days 14 
+W1_B1B_1_m2_n1.2_h4|hd90_causal_probing_vw.py --cases B1B --margins 2 --noise 1.2 --hist 4 --lag 1 --vw 1 --days 14 
+W1_B1B_1_m2_n1.2_h8|hd90_causal_probing_vw.py --cases B1B --margins 2 --noise 1.2 --hist 8 --lag 1 --vw 1 --days 14 
+W1_B1B_half1_m1_n0.5_h1|hd90_causal_probing_vw.py --cases B1B --margins 1 --noise 0.5 --hist 1 --lag 1 --vw 1 --days 14 --adopt 0.5 --seed 1
+W1_B1B_half1_m1_n0.5_h4|hd90_causal_probing_vw.py --cases B1B --margins 1 --noise 0.5 --hist 4 --lag 1 --vw 1 --days 14 --adopt 0.5 --seed 1
+W1_B1B_half1_m1_n0.5_h8|hd90_causal_probing_vw.py --cases B1B --margins 1 --noise 0.5 --hist 8 --lag 1 --vw 1 --days 14 --adopt 0.5 --seed 1
+W1_B1B_half1_m1_n1.2_h1|hd90_causal_probing_vw.py --cases B1B --margins 1 --noise 1.2 --hist 1 --lag 1 --vw 1 --days 14 --adopt 0.5 --seed 1
+W1_B1B_half1_m1_n1.2_h4|hd90_causal_probing_vw.py --cases B1B --margins 1 --noise 1.2 --hist 4 --lag 1 --vw 1 --days 14 --adopt 0.5 --seed 1
+W1_B1B_half1_m1_n1.2_h8|hd90_causal_probing_vw.py --cases B1B --margins 1 --noise 1.2 --hist 8 --lag 1 --vw 1 --days 14 --adopt 0.5 --seed 1
+W1_B1B_half1_m2_n0.5_h1|hd90_causal_probing_vw.py --cases B1B --margins 2 --noise 0.5 --hist 1 --lag 1 --vw 1 --days 14 --adopt 0.5 --seed 1
+W1_B1B_half1_m2_n0.5_h4|hd90_causal_probing_vw.py --cases B1B --margins 2 --noise 0.5 --hist 4 --lag 1 --vw 1 --days 14 --adopt 0.5 --seed 1
+W1_B1B_half1_m2_n0.5_h8|hd90_causal_probing_vw.py --cases B1B --margins 2 --noise 0.5 --hist 8 --lag 1 --vw 1 --days 14 --adopt 0.5 --seed 1
+W1_B1B_half1_m2_n1.2_h1|hd90_causal_probing_vw.py --cases B1B --margins 2 --noise 1.2 --hist 1 --lag 1 --vw 1 --days 14 --adopt 0.5 --seed 1
+W1_B1B_half1_m2_n1.2_h4|hd90_causal_probing_vw.py --cases B1B --margins 2 --noise 1.2 --hist 4 --lag 1 --vw 1 --days 14 --adopt 0.5 --seed 1
+W1_B1B_half1_m2_n1.2_h8|hd90_causal_probing_vw.py --cases B1B --margins 2 --noise 1.2 --hist 8 --lag 1 --vw 1 --days 14 --adopt 0.5 --seed 1
+WK_B1B_e0_m1_n0.5_h1|../Demo/hd90_proto_week.py --every 0 --margin 1 --noise 0.5 --hist 1 --days 14
+WK_B1B_e0_m1_n0.5_h8|../Demo/hd90_proto_week.py --every 0 --margin 1 --noise 0.5 --hist 8 --days 14
+WK_B1B_e0_m1_n1.2_h1|../Demo/hd90_proto_week.py --every 0 --margin 1 --noise 1.2 --hist 1 --days 14
+WK_B1B_e0_m1_n1.2_h8|../Demo/hd90_proto_week.py --every 0 --margin 1 --noise 1.2 --hist 8 --days 14
+WK_B1B_e0_m2_n0.5_h1|../Demo/hd90_proto_week.py --every 0 --margin 2 --noise 0.5 --hist 1 --days 14
+WK_B1B_e0_m2_n0.5_h8|../Demo/hd90_proto_week.py --every 0 --margin 2 --noise 0.5 --hist 8 --days 14
+WK_B1B_e0_m2_n1.2_h1|../Demo/hd90_proto_week.py --every 0 --margin 2 --noise 1.2 --hist 1 --days 14
+WK_B1B_e0_m2_n1.2_h8|../Demo/hd90_proto_week.py --every 0 --margin 2 --noise 1.2 --hist 8 --days 14
+WK_B1B_e1_m1_n0.5_h1|../Demo/hd90_proto_week.py --every 1 --margin 1 --noise 0.5 --hist 1 --days 14
+WK_B1B_e1_m1_n0.5_h8|../Demo/hd90_proto_week.py --every 1 --margin 1 --noise 0.5 --hist 8 --days 14
+WK_B1B_e1_m1_n1.2_h1|../Demo/hd90_proto_week.py --every 1 --margin 1 --noise 1.2 --hist 1 --days 14
+WK_B1B_e1_m1_n1.2_h8|../Demo/hd90_proto_week.py --every 1 --margin 1 --noise 1.2 --hist 8 --days 14
+WK_B1B_e1_m2_n0.5_h1|../Demo/hd90_proto_week.py --every 1 --margin 2 --noise 0.5 --hist 1 --days 14
+WK_B1B_e1_m2_n0.5_h8|../Demo/hd90_proto_week.py --every 1 --margin 2 --noise 0.5 --hist 8 --days 14
+WK_B1B_e1_m2_n1.2_h1|../Demo/hd90_proto_week.py --every 1 --margin 2 --noise 1.2 --hist 1 --days 14
+WK_B1B_e1_m2_n1.2_h8|../Demo/hd90_proto_week.py --every 1 --margin 2 --noise 1.2 --hist 8 --days 14
+PROTO_B1half_variable_h1_n0.5|../Demo/hd90_proto_b1.py --hist 1 --noise 0.5 --margin 1 --table causal --day variable
+PROTO_B1half_variable_h8_n0.5|../Demo/hd90_proto_b1.py --hist 8 --noise 0.5 --margin 1 --table causal --day variable
+PROTO_B1half_variable_h1_n1.2|../Demo/hd90_proto_b1.py --hist 1 --noise 1.2 --margin 1 --table causal --day variable
+PROTO_B1half_variable_h8_n1.2|../Demo/hd90_proto_b1.py --hist 8 --noise 1.2 --margin 1 --table causal --day variable
+PROTO_B1half_cloudy_h1_n0.5|../Demo/hd90_proto_b1.py --hist 1 --noise 0.5 --margin 1 --table causal --day cloudy
+PROTO_B1half_cloudy_h8_n0.5|../Demo/hd90_proto_b1.py --hist 8 --noise 0.5 --margin 1 --table causal --day cloudy
+PROTO_B1half_cloudy_h1_n1.2|../Demo/hd90_proto_b1.py --hist 1 --noise 1.2 --margin 1 --table causal --day cloudy
+PROTO_B1half_cloudy_h8_n1.2|../Demo/hd90_proto_b1.py --hist 8 --noise 1.2 --margin 1 --table causal --day cloudy

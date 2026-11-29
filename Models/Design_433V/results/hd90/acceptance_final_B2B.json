@@ -1,0 +1,549 @@
+{
+ "note": "Acceptance matrix on the FINAL controller (learn_s2 v2 table and map, matrix_sweep TAOGRID settings), B2 Tier 1 (regulator) at 433 V, 2025, PV on every home. Tier 1: matrix_sweep.py --scheme taogrid_B2. Tier 1 + Tier 2: hd90_tier2.py (3 x 108 kW / 215 kWh pillar units, tap 9). Tier 1 + Tier 3: hd90_tier3.py (150 kVA / 233 kWh LV-bus unit; reserve = held full, the result of Tier 1; absorb / peak / both = daily use). Link lost: from LL_summary.json (link_lost.py, final fallback: every inverter stops after 3 min, regulator line-drop control 0.12 ohm, 2.5 % steps; storage idles), which does not depend on the controller or the tier.",
+ "cells": {
+  "4kWp": {
+   "tier1": {
+    "ok": true,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 251.32170681189288,
+    "vmin_V": 240.98365423145677,
+    "pv_available_MWh": 435.843,
+    "pv_delivered_MWh": 435.843,
+    "curtailed_pct": 0.0
+   },
+   "tier1_tier2": {
+    "without": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "vmax_V": 251.32170681189288,
+     "vmin_V": 240.98365423145677,
+     "max_phase_loading": 0.5724270571922706,
+     "pv_available_MWh": 435.843,
+     "pv_delivered_MWh": 435.843,
+     "curtailed_pct": 0.0
+    },
+    "with": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "vmax_V": 251.32170681189288,
+     "vmin_V": 240.98365423145677,
+     "max_phase_loading": 0.5724270571922706,
+     "pv_available_MWh": 435.843,
+     "pv_delivered_MWh": 435.843,
+     "curtailed_pct": 0.0
+    },
+    "charged_MWh": 0.0,
+    "discharged_MWh": 0.0,
+    "useful_MWh": 435.843,
+    "gain_MWh": 0.0
+   },
+   "tier1_tier3": {
+    "none": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "pv_delivered_MWh": 435.843,
+     "useful_MWh": 435.84,
+     "gain_MWh": 0.0,
+     "charged_MWh": 0.0,
+     "discharged_MWh": 0.0,
+     "md_cut_kW_months": 0.0,
+     "value_total_RM": [
+      0,
+      0
+     ],
+     "island_2h_share": null
+    },
+    "reserve": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "pv_delivered_MWh": 435.843,
+     "useful_MWh": 435.84,
+     "gain_MWh": 0.0,
+     "charged_MWh": 0.0,
+     "discharged_MWh": 0.0,
+     "md_cut_kW_months": 0.0,
+     "value_total_RM": [
+      0,
+      0
+     ],
+     "island_2h_share": 1.0
+    },
+    "absorb": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "pv_delivered_MWh": 435.843,
+     "useful_MWh": 435.84,
+     "gain_MWh": 0.0,
+     "charged_MWh": 0.0,
+     "discharged_MWh": 0.0,
+     "md_cut_kW_months": 0.0,
+     "value_total_RM": [
+      0,
+      0
+     ],
+     "island_2h_share": 0.339
+    },
+    "peak": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "pv_delivered_MWh": 435.843,
+     "useful_MWh": 427.0,
+     "gain_MWh": -8.84,
+     "charged_MWh": 88.38,
+     "discharged_MWh": 79.54,
+     "md_cut_kW_months": 455.1,
+     "value_total_RM": [
+      5691,
+      6318
+     ],
+     "island_2h_share": 0.624
+    },
+    "both": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "pv_delivered_MWh": 435.843,
+     "useful_MWh": 427.0,
+     "gain_MWh": -8.84,
+     "charged_MWh": 88.38,
+     "discharged_MWh": 79.54,
+     "md_cut_kW_months": 455.1,
+     "value_total_RM": [
+      5691,
+      6318
+     ],
+     "island_2h_share": 0.624
+    }
+   }
+  },
+  "8kWp": {
+   "tier1": {
+    "ok": true,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 251.9998551541449,
+    "vmin_V": 240.82615617814128,
+    "pv_available_MWh": 871.686,
+    "pv_delivered_MWh": 871.683,
+    "curtailed_pct": 0.0
+   },
+   "tier1_tier2": {
+    "without": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "vmax_V": 251.9998551541449,
+     "vmin_V": 240.82615617814128,
+     "max_phase_loading": 0.893158827412891,
+     "pv_available_MWh": 871.686,
+     "pv_delivered_MWh": 871.683,
+     "curtailed_pct": 0.0
+    },
+    "with": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "vmax_V": 251.9998551541449,
+     "vmin_V": 240.86359487700352,
+     "max_phase_loading": 0.8922917234800014,
+     "pv_available_MWh": 871.686,
+     "pv_delivered_MWh": 871.683,
+     "curtailed_pct": 0.0
+    },
+    "charged_MWh": 0.0,
+    "discharged_MWh": 0.0,
+    "useful_MWh": 871.683,
+    "gain_MWh": -0.0
+   },
+   "tier1_tier3": {
+    "none": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "pv_delivered_MWh": 871.683,
+     "useful_MWh": 871.68,
+     "gain_MWh": 0.0,
+     "charged_MWh": 0.0,
+     "discharged_MWh": 0.0,
+     "md_cut_kW_months": 0.0,
+     "value_total_RM": [
+      0,
+      0
+     ],
+     "island_2h_share": null
+    },
+    "reserve": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "pv_delivered_MWh": 871.683,
+     "useful_MWh": 871.68,
+     "gain_MWh": 0.0,
+     "charged_MWh": 0.0,
+     "discharged_MWh": 0.0,
+     "md_cut_kW_months": 0.0,
+     "value_total_RM": [
+      0,
+      0
+     ],
+     "island_2h_share": 1.0
+    },
+    "absorb": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "pv_delivered_MWh": 871.683,
+     "useful_MWh": 871.68,
+     "gain_MWh": -0.0,
+     "charged_MWh": 0.0,
+     "discharged_MWh": 0.0,
+     "md_cut_kW_months": 0.0,
+     "value_total_RM": [
+      0,
+      0
+     ],
+     "island_2h_share": 0.393
+    },
+    "peak": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "pv_delivered_MWh": 871.683,
+     "useful_MWh": 862.72,
+     "gain_MWh": -8.96,
+     "charged_MWh": 89.62,
+     "discharged_MWh": 80.66,
+     "md_cut_kW_months": 491.0,
+     "value_total_RM": [
+      6243,
+      6997
+     ],
+     "island_2h_share": 0.656
+    },
+    "both": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "pv_delivered_MWh": 871.683,
+     "useful_MWh": 862.72,
+     "gain_MWh": -8.96,
+     "charged_MWh": 89.62,
+     "discharged_MWh": 80.66,
+     "md_cut_kW_months": 491.0,
+     "value_total_RM": [
+      6243,
+      6997
+     ],
+     "island_2h_share": 0.656
+    }
+   }
+  },
+  "12kWp": {
+   "tier1": {
+    "ok": true,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 251.99962129856814,
+    "vmin_V": 239.52382518687583,
+    "pv_available_MWh": 1307.528,
+    "pv_delivered_MWh": 1261.127,
+    "curtailed_pct": 3.55
+   },
+   "tier1_tier2": {
+    "without": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "vmax_V": 251.99962129856814,
+     "vmin_V": 239.52382518687583,
+     "max_phase_loading": 0.9799945055080672,
+     "pv_available_MWh": 1307.528,
+     "pv_delivered_MWh": 1261.127,
+     "curtailed_pct": 3.55
+    },
+    "with": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "vmax_V": 251.9999334413851,
+     "vmin_V": 239.42836488528664,
+     "max_phase_loading": 0.9799988234125997,
+     "pv_available_MWh": 1307.528,
+     "pv_delivered_MWh": 1307.264,
+     "curtailed_pct": 0.02
+    },
+    "charged_MWh": 46.4,
+    "discharged_MWh": 41.76,
+    "useful_MWh": 1302.624,
+    "gain_MWh": 41.497
+   },
+   "tier1_tier3": {
+    "none": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "pv_delivered_MWh": 1261.127,
+     "useful_MWh": 1261.13,
+     "gain_MWh": 0.0,
+     "charged_MWh": 0.0,
+     "discharged_MWh": 0.0,
+     "md_cut_kW_months": 0.0,
+     "value_total_RM": [
+      0,
+      0
+     ],
+     "island_2h_share": null
+    },
+    "reserve": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "pv_delivered_MWh": 1261.127,
+     "useful_MWh": 1261.13,
+     "gain_MWh": 0.0,
+     "charged_MWh": 0.0,
+     "discharged_MWh": 0.0,
+     "md_cut_kW_months": 0.0,
+     "value_total_RM": [
+      0,
+      0
+     ],
+     "island_2h_share": 1.0
+    },
+    "absorb": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "pv_delivered_MWh": 1299.907,
+     "useful_MWh": 1295.96,
+     "gain_MWh": 34.84,
+     "charged_MWh": 39.43,
+     "discharged_MWh": 35.48,
+     "md_cut_kW_months": 0.0,
+     "value_total_RM": [
+      6271,
+      10974
+     ],
+     "island_2h_share": 0.468
+    },
+    "peak": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "pv_delivered_MWh": 1261.129,
+     "useful_MWh": 1252.16,
+     "gain_MWh": -8.96,
+     "charged_MWh": 89.65,
+     "discharged_MWh": 80.68,
+     "md_cut_kW_months": 491.9,
+     "value_total_RM": [
+      6258,
+      7015
+     ],
+     "island_2h_share": 0.666
+    },
+    "both": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "pv_delivered_MWh": 1297.222,
+     "useful_MWh": 1288.26,
+     "gain_MWh": 27.13,
+     "charged_MWh": 89.65,
+     "discharged_MWh": 80.68,
+     "md_cut_kW_months": 491.9,
+     "value_total_RM": [
+      12754,
+      18384
+     ],
+     "island_2h_share": 0.666
+    }
+   }
+  },
+  "16kWp": {
+   "tier1": {
+    "ok": true,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 251.99972059757226,
+    "vmin_V": 239.09429633281778,
+    "pv_available_MWh": 1743.371,
+    "pv_delivered_MWh": 1472.754,
+    "curtailed_pct": 15.52
+   },
+   "tier1_tier2": {
+    "without": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "vmax_V": 251.99972059757226,
+     "vmin_V": 239.09429633281778,
+     "max_phase_loading": 0.9799954013978522,
+     "pv_available_MWh": 1743.371,
+     "pv_delivered_MWh": 1472.754,
+     "curtailed_pct": 15.52
+    },
+    "with": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "vmax_V": 251.99972059757226,
+     "vmin_V": 238.7934699085003,
+     "max_phase_loading": 0.9799860000121811,
+     "pv_available_MWh": 1743.371,
+     "pv_delivered_MWh": 1639.136,
+     "curtailed_pct": 5.98
+    },
+    "charged_MWh": 185.88,
+    "discharged_MWh": 167.29,
+    "useful_MWh": 1620.548,
+    "gain_MWh": 147.794
+   },
+   "tier1_tier3": {
+    "none": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "pv_delivered_MWh": 1472.754,
+     "useful_MWh": 1472.75,
+     "gain_MWh": 0.0,
+     "charged_MWh": 0.0,
+     "discharged_MWh": 0.0,
+     "md_cut_kW_months": 0.0,
+     "value_total_RM": [
+      0,
+      0
+     ],
+     "island_2h_share": null
+    },
+    "reserve": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "pv_delivered_MWh": 1472.754,
+     "useful_MWh": 1472.75,
+     "gain_MWh": 0.0,
+     "charged_MWh": 0.0,
+     "discharged_MWh": 0.0,
+     "md_cut_kW_months": 0.0,
+     "value_total_RM": [
+      0,
+      0
+     ],
+     "island_2h_share": 1.0
+    },
+    "absorb": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "pv_delivered_MWh": 1545.512,
+     "useful_MWh": 1537.97,
+     "gain_MWh": 65.22,
+     "charged_MWh": 75.4,
+     "discharged_MWh": 67.86,
+     "md_cut_kW_months": 0.0,
+     "value_total_RM": [
+      11739,
+      20544
+     ],
+     "island_2h_share": 0.53
+    },
+    "peak": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "pv_delivered_MWh": 1476.92,
+     "useful_MWh": 1467.96,
+     "gain_MWh": -4.8,
+     "charged_MWh": 89.65,
+     "discharged_MWh": 80.68,
+     "md_cut_kW_months": 492.4,
+     "value_total_RM": [
+      7014,
+      8336
+     ],
+     "island_2h_share": 0.669
+    },
+    "both": {
+     "ov_community_h": 0.0,
+     "uv_community_h": 0.0,
+     "phase_overload_h": 0.0,
+     "transformer_overload_h": 0.0,
+     "pv_delivered_MWh": 1544.986,
+     "useful_MWh": 1536.02,
+     "gain_MWh": 63.27,
+     "charged_MWh": 89.65,
+     "discharged_MWh": 80.68,
+     "md_cut_kW_months": 492.4,
+     "value_total_RM": [
+      19266,
+      29777
+     ],
+     "island_2h_share": 0.669
+    }
+   }
+  }
+ },
+ "link_lost": {
+  "B2": {
+   "ov_h": [
+    0.0,
+    0.0
+   ],
+   "uv_h": 0.0,
+   "overload_h": 0.0,
+   "vmax_V": 250.35,
+   "vmin_V": 232.88,
+   "days": [
+    0,
+    0
+   ],
+   "ref_ov_h": [
+    0.0,
+    0.0
+   ]
+  }
+ }
+}

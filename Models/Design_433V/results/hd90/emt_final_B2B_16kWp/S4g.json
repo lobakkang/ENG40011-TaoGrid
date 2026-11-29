@@ -1,0 +1,37 @@
+{
+ "scenario": "S4g",
+ "events": [
+  [
+   0.2,
+   "11 kV supply lost (upstream breaker opens)"
+  ],
+  [
+   0.25,
+   "loss detected: island breaker opens, relays to grid group"
+  ],
+  [
+   0.3,
+   "grid-forming converter starts (soft start 50 ms)"
+  ],
+  [
+   1.0,
+   "phase-A-to-neutral fault (0.01 ohm) at the end of feeder 1"
+  ],
+  [
+   1.3118,
+   "F1 relay trip (grid group, 379 A)"
+  ],
+  [
+   1.3587,
+   "F1 breaker open"
+  ]
+ ],
+ "relay_group": "grid",
+ "trip_time_after_fault_s": 0.3118000000005561,
+ "healthy_feeders_tripped": 0,
+ "conv_peak_A": 430.1281218081041,
+ "vmax_during_fault_all_homes": 249.44044215842914,
+ "vmax_transient_after_clear": 252.1731681613851,
+ "vmin_healthy_feeders_after_clear": 235.24537849339697,
+ "vmax_healthy_feeders_after_clear": 239.5051606326059
+}

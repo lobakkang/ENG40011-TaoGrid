@@ -1,0 +1,6 @@
+PA_TAP_B2A_n0.5|hd90_pkgA_commission.py --case B2A --mode tap --noise 0.5 --margin 1 --hist 1 --days 3 7 14
+PA_PAS_B2A_n0.5|hd90_pkgA_commission.py --case B2A --mode passive --noise 0.5 --days 7 14 28
+PA_TAP_B1B_n0.5|hd90_pkgA_commission.py --case B1B --mode tap --noise 0.5 --margin 1 --hist 8 --days 3 7 14
+PA_TAP_B2A_n1.2|hd90_pkgA_commission.py --case B2A --mode tap --noise 1.2 --margin 1 --hist 1 --days 3 7 14
+PA_PAS_B2A_n1.2|hd90_pkgA_commission.py --case B2A --mode passive --noise 1.2 --days 7 14 28
+PA_TAP_B1B_n1.2|hd90_pkgA_commission.py --case B1B --mode tap --noise 1.2 --margin 1 --hist 8 --days 3 7 14

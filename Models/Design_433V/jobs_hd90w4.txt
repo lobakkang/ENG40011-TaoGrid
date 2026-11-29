@@ -1,0 +1,13 @@
+PROTO4_B1half_variable_h1_n0.5|../Demo/hd90_proto_b1.py --hist 1 --noise 0.5 --margin 1 --table causal --day variable
+PROTO4_B1half_variable_h8_n0.5|../Demo/hd90_proto_b1.py --hist 8 --noise 0.5 --margin 1 --table causal --day variable
+PROTO4_B1half_variable_h1_n1.2|../Demo/hd90_proto_b1.py --hist 1 --noise 1.2 --margin 1 --table causal --day variable
+PROTO4_B1half_variable_h8_n1.2|../Demo/hd90_proto_b1.py --hist 8 --noise 1.2 --margin 1 --table causal --day variable
+PROTO4_B1half_cloudy_h1_n0.5|../Demo/hd90_proto_b1.py --hist 1 --noise 0.5 --margin 1 --table causal --day cloudy
+PROTO4_B1half_cloudy_h8_n0.5|../Demo/hd90_proto_b1.py --hist 8 --noise 0.5 --margin 1 --table causal --day cloudy
+PROTO4_B1half_cloudy_h1_n1.2|../Demo/hd90_proto_b1.py --hist 1 --noise 1.2 --margin 1 --table causal --day cloudy
+PROTO4_B1half_cloudy_h8_n1.2|../Demo/hd90_proto_b1.py --hist 8 --noise 1.2 --margin 1 --table causal --day cloudy
+PROTO4_B1half_clear_h1_n0.5|../Demo/hd90_proto_b1.py --hist 1 --noise 0.5 --margin 1 --table causal --day clear
+PROTO4_B1half_clear_h1_n1.2|../Demo/hd90_proto_b1.py --hist 1 --noise 1.2 --margin 1 --table causal --day clear
+PROTO4_B1half_clear_h8_n0.5|../Demo/hd90_proto_b1.py --hist 8 --noise 0.5 --margin 1 --table causal --day clear
+PROTO4_B1half_clear_h8_n1.2|../Demo/hd90_proto_b1.py --hist 8 --noise 1.2 --margin 1 --table causal --day clear
+PROTO4_B1half_clear_study|../Demo/hd90_proto_b1.py --hist 1 --noise 0.5 --margin 1 --table study --day clear

@@ -1,0 +1,36 @@
+FIN_T1_4|matrix_sweep.py --net B2 --scheme taogrid_B2 --cond nominal --kw 4
+FIN_T2_4|hd90_tier2.py --net B2 --pkg B --kw 4
+FIN_T3_4|hd90_tier3.py --net B2 --pkg B --kw 4
+FIN_T1_8|matrix_sweep.py --net B2 --scheme taogrid_B2 --cond nominal --kw 8
+FIN_T2_8|hd90_tier2.py --net B2 --pkg B --kw 8
+FIN_T3_8|hd90_tier3.py --net B2 --pkg B --kw 8
+FIN_T1_12|matrix_sweep.py --net B2 --scheme taogrid_B2 --cond nominal --kw 12
+FIN_T2_12|hd90_tier2.py --net B2 --pkg B --kw 12
+FIN_T3_12|hd90_tier3.py --net B2 --pkg B --kw 12
+FIN_T1_16|matrix_sweep.py --net B2 --scheme taogrid_B2 --cond nominal --kw 16
+FIN_T2_16|hd90_tier2.py --net B2 --pkg B --kw 16
+FIN_T3_16|hd90_tier3.py --net B2 --pkg B --kw 16
+FIN_ISLAND|hd90_island.py --out x
+FIN_VEST_2021_8|../AI_Models/vest/gen_data_final.py --years 2021 --kw 8
+FIN_VEST_2021_12|../AI_Models/vest/gen_data_final.py --years 2021 --kw 12
+FIN_VEST_2021_16|../AI_Models/vest/gen_data_final.py --years 2021 --kw 16
+FIN_VEST_2022_8|../AI_Models/vest/gen_data_final.py --years 2022 --kw 8
+FIN_VEST_2022_12|../AI_Models/vest/gen_data_final.py --years 2022 --kw 12
+FIN_VEST_2022_16|../AI_Models/vest/gen_data_final.py --years 2022 --kw 16
+FIN_VEST_2023_8|../AI_Models/vest/gen_data_final.py --years 2023 --kw 8
+FIN_VEST_2023_12|../AI_Models/vest/gen_data_final.py --years 2023 --kw 12
+FIN_VEST_2023_16|../AI_Models/vest/gen_data_final.py --years 2023 --kw 16
+FIN_VEST_2024_8|../AI_Models/vest/gen_data_final.py --years 2024 --kw 8
+FIN_VEST_2024_12|../AI_Models/vest/gen_data_final.py --years 2024 --kw 12
+FIN_VEST_2024_16|../AI_Models/vest/gen_data_final.py --years 2024 --kw 16
+FIN_VEST_2025_8|../AI_Models/vest/gen_data_final.py --years 2025 --kw 8
+FIN_VEST_2025_12|../AI_Models/vest/gen_data_final.py --years 2025 --kw 12
+FIN_VEST_2025_16|../AI_Models/vest/gen_data_final.py --years 2025 --kw 16
+FIN_EMT_16_S1_S6|../EMT/hd90_emt.py --kw 16 S1 S6
+FIN_EMT_16_S2a_S2b|../EMT/hd90_emt.py --kw 16 S2a S2b
+FIN_EMT_16_S3_S4|../EMT/hd90_emt.py --kw 16 S3 S4
+FIN_EMT_16_S4g_S5|../EMT/hd90_emt.py --kw 16 S4g S5
+FIN_EMT_8_S1_S6|../EMT/hd90_emt.py --kw 8 S1 S6
+FIN_EMT_8_S2a_S2b|../EMT/hd90_emt.py --kw 8 S2a S2b
+FIN_EMT_8_S3_S4|../EMT/hd90_emt.py --kw 8 S3 S4
+FIN_EMT_8_S4g_S5|../EMT/hd90_emt.py --kw 8 S4g S5

@@ -1,0 +1,149 @@
+{
+ "note": "8 kWp per home, 2025: Tier 1 (matrix_sweep taogrid_B2, final controller) against the hand-lowered tap 2 x 2.5 % with inverter Volt-Watt 246-252 V (tap2_vw, from tap8kwp.json), B2, every home at 11 kV -5 %, nominal, +5 %, and half the homes (draws 1-3) at nominal.",
+ "cells": {
+  "B2_tier1_mv95": {
+   "ok": true,
+   "ov_community_h": 0.0,
+   "uv_community_h": 0.0,
+   "phase_overload_h": 0.0,
+   "transformer_overload_h": 0.0,
+   "vmax_V": 250.76447902174195,
+   "vmin_V": 227.97407601072987,
+   "pv_available_MWh": 871.686,
+   "pv_delivered_MWh": 871.686,
+   "curtailed_pct": 0.0
+  },
+  "B2_tap2_vw_mv95": {
+   "ok": true,
+   "ov_community_h": 0.0,
+   "uv_community_h": 0.0,
+   "phase_overload_h": 0.0,
+   "transformer_overload_h": 0.0,
+   "vmax_V": 240.03239904224696,
+   "vmin_V": 216.14878726131874,
+   "pv_available_MWh": 871.686,
+   "pv_delivered_MWh": 871.686,
+   "curtailed_pct": 0.0
+  },
+  "B2_tier1_nominal": {
+   "ok": true,
+   "ov_community_h": 0.0,
+   "uv_community_h": 0.0,
+   "phase_overload_h": 0.0,
+   "transformer_overload_h": 0.0,
+   "vmax_V": 251.9998551541449,
+   "vmin_V": 240.82615617814128,
+   "pv_available_MWh": 871.686,
+   "pv_delivered_MWh": 871.683,
+   "curtailed_pct": 0.0
+  },
+  "B2_tap2_vw_nominal": {
+   "ok": true,
+   "ov_community_h": 0.0,
+   "uv_community_h": 0.0,
+   "phase_overload_h": 0.0,
+   "transformer_overload_h": 0.0,
+   "vmax_V": 247.99023767625303,
+   "vmin_V": 228.59493604349302,
+   "pv_available_MWh": 871.686,
+   "pv_delivered_MWh": 869.745,
+   "curtailed_pct": 0.22
+  },
+  "B2_tier1_mv105": {
+   "ok": true,
+   "ov_community_h": 0.0,
+   "uv_community_h": 0.0,
+   "phase_overload_h": 0.0,
+   "transformer_overload_h": 0.0,
+   "vmax_V": 251.9998962969279,
+   "vmin_V": 241.7380345506143,
+   "pv_available_MWh": 871.686,
+   "pv_delivered_MWh": 871.239,
+   "curtailed_pct": 0.05
+  },
+  "B2_tap2_vw_mv105": {
+   "ok": true,
+   "ov_community_h": 0.0,
+   "uv_community_h": 0.0,
+   "phase_overload_h": 0.0,
+   "transformer_overload_h": 0.0,
+   "vmax_V": 251.47435277362965,
+   "vmin_V": 240.98365423145677,
+   "pv_available_MWh": 871.686,
+   "pv_delivered_MWh": 243.249,
+   "curtailed_pct": 72.09
+  },
+  "B2_tier1_half1": {
+   "ok": true,
+   "ov_community_h": 0.0,
+   "uv_community_h": 0.0,
+   "phase_overload_h": 0.0,
+   "transformer_overload_h": 0.0,
+   "vmax_V": 251.70209631949766,
+   "vmin_V": 240.0549120217096,
+   "pv_available_MWh": 435.843,
+   "pv_delivered_MWh": 435.843,
+   "curtailed_pct": 0.0
+  },
+  "B2_tap2_vw_half1": {
+   "ok": true,
+   "ov_community_h": 0.0,
+   "uv_community_h": 0.0,
+   "phase_overload_h": 0.0,
+   "transformer_overload_h": 0.0,
+   "vmax_V": 247.31388093729637,
+   "vmin_V": 228.59493604349302,
+   "pv_available_MWh": 435.843,
+   "pv_delivered_MWh": 435.716,
+   "curtailed_pct": 0.03
+  },
+  "B2_tier1_half2": {
+   "ok": true,
+   "ov_community_h": 0.0,
+   "uv_community_h": 0.0,
+   "phase_overload_h": 0.0,
+   "transformer_overload_h": 0.0,
+   "vmax_V": 251.81235186135885,
+   "vmin_V": 240.98365423145677,
+   "pv_available_MWh": 435.843,
+   "pv_delivered_MWh": 435.843,
+   "curtailed_pct": 0.0
+  },
+  "B2_tap2_vw_half2": {
+   "ok": true,
+   "ov_community_h": 0.0,
+   "uv_community_h": 0.0,
+   "phase_overload_h": 0.0,
+   "transformer_overload_h": 0.0,
+   "vmax_V": 247.57951183873865,
+   "vmin_V": 228.59493604349302,
+   "pv_available_MWh": 435.843,
+   "pv_delivered_MWh": 435.089,
+   "curtailed_pct": 0.17
+  },
+  "B2_tier1_half3": {
+   "ok": true,
+   "ov_community_h": 0.0,
+   "uv_community_h": 0.0,
+   "phase_overload_h": 0.0,
+   "transformer_overload_h": 0.0,
+   "vmax_V": 251.7845843046246,
+   "vmin_V": 238.30737428126662,
+   "pv_available_MWh": 435.843,
+   "pv_delivered_MWh": 435.843,
+   "curtailed_pct": 0.0
+  },
+  "B2_tap2_vw_half3": {
+   "ok": true,
+   "ov_community_h": 0.0,
+   "uv_community_h": 0.0,
+   "phase_overload_h": 0.0,
+   "transformer_overload_h": 0.0,
+   "vmax_V": 247.72783369491432,
+   "vmin_V": 228.59493604349302,
+   "pv_available_MWh": 435.843,
+   "pv_delivered_MWh": 435.225,
+   "curtailed_pct": 0.14
+  }
+ }
+}

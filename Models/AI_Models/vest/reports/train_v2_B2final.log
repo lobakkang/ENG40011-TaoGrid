@@ -1,0 +1,24 @@
+  epoch 1 val MAE on missing homes 0.476 V
+  epoch 2 val MAE on missing homes 0.378 V
+  epoch 3 val MAE on missing homes 0.338 V
+  epoch 4 val MAE on missing homes 0.286 V
+  epoch 5 val MAE on missing homes 0.232 V
+  epoch 6 val MAE on missing homes 0.204 V
+  epoch 7 val MAE on missing homes 0.205 V
+  epoch 8 val MAE on missing homes 0.183 V
+  epoch 9 val MAE on missing homes 0.157 V
+  epoch 10 val MAE on missing homes 0.173 V
+  epoch 11 val MAE on missing homes 0.235 V
+  epoch 12 val MAE on missing homes 0.148 V
+  epoch 13 val MAE on missing homes 0.536 V
+  epoch 14 val MAE on missing homes 0.492 V
+  epoch 15 val MAE on missing homes 0.468 V
+  epoch 16 val MAE on missing homes 0.473 V
+  epoch 17 val MAE on missing homes 0.339 V
+  epoch 18 val MAE on missing homes 0.326 V
+random interp MAE 0.158 V  RMSE 0.305  p99 1.09  max 10.95  phase-max MAE 0.053  phase-max underestimate p99 1.01 V
+random ridge  MAE 0.113 V  RMSE 0.187  p99 0.71  max 2.56  phase-max MAE 0.033  phase-max underestimate p99 0.31 V
+random mlp    MAE 0.129 V  RMSE 0.185  p99 0.62  max 2.22  phase-max MAE 0.046  phase-max underestimate p99 0.30 V
+group  interp MAE 1.168 V  RMSE 2.071  p99 7.73  max 12.74  phase-max MAE 0.113  phase-max underestimate p99 2.36 V
+group  ridge  MAE 0.115 V  RMSE 0.190  p99 0.72  max 2.62  phase-max MAE 0.028  phase-max underestimate p99 0.38 V
+group  mlp    MAE 0.155 V  RMSE 0.223  p99 0.75  max 2.32  phase-max MAE 0.039  phase-max underestimate p99 0.40 V

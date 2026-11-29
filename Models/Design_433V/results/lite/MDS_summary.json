@@ -1,0 +1,602 @@
+{
+ "net": "B2",
+ "year": 2025,
+ "adopt": 1.0,
+ "criterion": "0 h above 252 V, 0 h below 216 V, 0 h phase or transformer overload",
+ "model_B2A_ph1": {
+  "sizes": {
+   "0.5": {
+    "ok": true,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 251.5111014095624,
+    "pv_available_MWh": 54.48,
+    "pv_delivered_MWh": 54.48,
+    "curtailed_pct": 0.0
+   },
+   "1": {
+    "ok": true,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 251.55988395215795,
+    "pv_available_MWh": 108.961,
+    "pv_delivered_MWh": 108.961,
+    "curtailed_pct": 0.0
+   },
+   "1.5": {
+    "ok": true,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 251.87632687560045,
+    "pv_available_MWh": 163.441,
+    "pv_delivered_MWh": 163.441,
+    "curtailed_pct": 0.0
+   },
+   "2": {
+    "ok": false,
+    "ov_community_h": 2.5,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 252.18914779805166,
+    "pv_available_MWh": 217.921,
+    "pv_delivered_MWh": 217.921,
+    "curtailed_pct": 0.0
+   },
+   "2.5": {
+    "ok": false,
+    "ov_community_h": 6.25,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 252.1912327780513,
+    "pv_available_MWh": 272.402,
+    "pv_delivered_MWh": 272.394,
+    "curtailed_pct": 0.0
+   },
+   "3": {
+    "ok": false,
+    "ov_community_h": 15.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 252.17981366928683,
+    "pv_available_MWh": 326.882,
+    "pv_delivered_MWh": 326.829,
+    "curtailed_pct": 0.02
+   },
+   "3.5": {
+    "ok": false,
+    "ov_community_h": 46.25,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 252.37378559307567,
+    "pv_available_MWh": 381.362,
+    "pv_delivered_MWh": 381.137,
+    "curtailed_pct": 0.06
+   },
+   "4": {
+    "ok": false,
+    "ov_community_h": 105.25,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 252.50387841045332,
+    "pv_available_MWh": 435.843,
+    "pv_delivered_MWh": 435.165,
+    "curtailed_pct": 0.16
+   },
+   "4.5": {
+    "ok": false,
+    "ov_community_h": 210.25,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 252.8053256862476,
+    "pv_available_MWh": 490.323,
+    "pv_delivered_MWh": 488.754,
+    "curtailed_pct": 0.32
+   },
+   "5": {
+    "ok": false,
+    "ov_community_h": 371.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 253.1128835187154,
+    "pv_available_MWh": 544.803,
+    "pv_delivered_MWh": 541.744,
+    "curtailed_pct": 0.56
+   },
+   "5.5": {
+    "ok": false,
+    "ov_community_h": 611.75,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 253.42001805442675,
+    "pv_available_MWh": 599.284,
+    "pv_delivered_MWh": 593.99,
+    "curtailed_pct": 0.88
+   },
+   "6": {
+    "ok": false,
+    "ov_community_h": 904.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 253.72685457060174,
+    "pv_available_MWh": 653.764,
+    "pv_delivered_MWh": 645.398,
+    "curtailed_pct": 1.28
+   },
+   "6.5": {
+    "ok": false,
+    "ov_community_h": 1161.5,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 254.0354435897347,
+    "pv_available_MWh": 708.245,
+    "pv_delivered_MWh": 695.918,
+    "curtailed_pct": 1.74
+   },
+   "7": {
+    "ok": false,
+    "ov_community_h": 1384.5,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 254.04781836170844,
+    "pv_available_MWh": 762.725,
+    "pv_delivered_MWh": 745.446,
+    "curtailed_pct": 2.27
+   },
+   "7.5": {
+    "ok": false,
+    "ov_community_h": 1568.75,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 253.9977559996325,
+    "pv_available_MWh": 817.205,
+    "pv_delivered_MWh": 793.881,
+    "curtailed_pct": 2.85
+   },
+   "8": {
+    "ok": false,
+    "ov_community_h": 1728.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 254.01059920280423,
+    "pv_available_MWh": 871.686,
+    "pv_delivered_MWh": 840.827,
+    "curtailed_pct": 3.54
+   }
+  },
+  "largest_ok_kWp": 1.5,
+  "largest_ok_pv_delivered_MWh": 163.441,
+  "first_fail_kWp": 2.0,
+  "ok_above_first_fail": []
+ },
+ "model_B2B_ph1": {
+  "sizes": {
+   "0.5": {
+    "ok": true,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 251.41388696211996,
+    "pv_available_MWh": 54.48,
+    "pv_delivered_MWh": 54.48,
+    "curtailed_pct": 0.0
+   },
+   "1": {
+    "ok": true,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 251.46702846687924,
+    "pv_available_MWh": 108.961,
+    "pv_delivered_MWh": 108.961,
+    "curtailed_pct": 0.0
+   },
+   "1.5": {
+    "ok": true,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 251.83074116586778,
+    "pv_available_MWh": 163.441,
+    "pv_delivered_MWh": 163.441,
+    "curtailed_pct": 0.0
+   },
+   "2": {
+    "ok": true,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 251.9625882492502,
+    "pv_available_MWh": 217.921,
+    "pv_delivered_MWh": 217.921,
+    "curtailed_pct": 0.0
+   },
+   "2.5": {
+    "ok": false,
+    "ov_community_h": 3.5,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 252.45283924064276,
+    "pv_available_MWh": 272.402,
+    "pv_delivered_MWh": 272.402,
+    "curtailed_pct": 0.0
+   },
+   "3": {
+    "ok": false,
+    "ov_community_h": 20.5,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 252.49376134052778,
+    "pv_available_MWh": 326.882,
+    "pv_delivered_MWh": 326.882,
+    "curtailed_pct": 0.0
+   },
+   "3.5": {
+    "ok": false,
+    "ov_community_h": 162.75,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 252.76247130348435,
+    "pv_available_MWh": 381.362,
+    "pv_delivered_MWh": 381.362,
+    "curtailed_pct": 0.0
+   },
+   "4": {
+    "ok": false,
+    "ov_community_h": 424.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 252.7946183878879,
+    "pv_available_MWh": 435.843,
+    "pv_delivered_MWh": 435.843,
+    "curtailed_pct": 0.0
+   },
+   "4.5": {
+    "ok": false,
+    "ov_community_h": 700.5,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 252.8146152464526,
+    "pv_available_MWh": 490.323,
+    "pv_delivered_MWh": 490.323,
+    "curtailed_pct": 0.0
+   },
+   "5": {
+    "ok": false,
+    "ov_community_h": 954.5,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 252.96842687705433,
+    "pv_available_MWh": 544.803,
+    "pv_delivered_MWh": 544.803,
+    "curtailed_pct": 0.0
+   },
+   "5.5": {
+    "ok": false,
+    "ov_community_h": 1184.75,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 253.17495309160108,
+    "pv_available_MWh": 599.284,
+    "pv_delivered_MWh": 599.284,
+    "curtailed_pct": 0.0
+   },
+   "6": {
+    "ok": false,
+    "ov_community_h": 1368.25,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 253.38005066085762,
+    "pv_available_MWh": 653.764,
+    "pv_delivered_MWh": 653.764,
+    "curtailed_pct": 0.0
+   },
+   "6.5": {
+    "ok": false,
+    "ov_community_h": 1529.25,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 253.58376238142574,
+    "pv_available_MWh": 708.245,
+    "pv_delivered_MWh": 708.244,
+    "curtailed_pct": 0.0
+   },
+   "7": {
+    "ok": false,
+    "ov_community_h": 1685.5,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 253.78612838996858,
+    "pv_available_MWh": 762.725,
+    "pv_delivered_MWh": 762.723,
+    "curtailed_pct": 0.0
+   },
+   "7.5": {
+    "ok": false,
+    "ov_community_h": 1831.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 253.97232357252923,
+    "pv_available_MWh": 817.205,
+    "pv_delivered_MWh": 817.194,
+    "curtailed_pct": 0.0
+   },
+   "8": {
+    "ok": false,
+    "ov_community_h": 1956.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 254.16252817030662,
+    "pv_available_MWh": 871.686,
+    "pv_delivered_MWh": 871.653,
+    "curtailed_pct": 0.0
+   }
+  },
+  "largest_ok_kWp": 2.0,
+  "largest_ok_pv_delivered_MWh": 217.921,
+  "first_fail_kWp": 2.5,
+  "ok_above_first_fail": []
+ },
+ "vw_tap2": {
+  "sizes": {
+   "8": {
+    "ok": true,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 247.99023767625303,
+    "pv_available_MWh": 871.686,
+    "pv_delivered_MWh": 869.745,
+    "curtailed_pct": 0.22
+   },
+   "8.5": {
+    "ok": true,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 248.16849124385996,
+    "pv_available_MWh": 926.166,
+    "pv_delivered_MWh": 922.843,
+    "curtailed_pct": 0.36
+   },
+   "9": {
+    "ok": true,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 248.32979475012462,
+    "pv_available_MWh": 980.646,
+    "pv_delivered_MWh": 975.237,
+    "curtailed_pct": 0.55
+   },
+   "9.5": {
+    "ok": true,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 248.5097197325754,
+    "pv_available_MWh": 1035.127,
+    "pv_delivered_MWh": 1026.811,
+    "curtailed_pct": 0.8
+   },
+   "10": {
+    "ok": false,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 23.75,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 248.68282723414086,
+    "pv_available_MWh": 1089.607,
+    "pv_delivered_MWh": 1077.487,
+    "curtailed_pct": 1.11
+   },
+   "10.5": {
+    "ok": false,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 94.25,
+    "transformer_overload_h": 5.0,
+    "vmax_V": 248.84395183501883,
+    "pv_available_MWh": 1144.087,
+    "pv_delivered_MWh": 1127.181,
+    "curtailed_pct": 1.48
+   },
+   "11": {
+    "ok": false,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 232.5,
+    "transformer_overload_h": 49.75,
+    "vmax_V": 248.98839106228786,
+    "pv_available_MWh": 1198.568,
+    "pv_delivered_MWh": 1175.812,
+    "curtailed_pct": 1.9
+   },
+   "11.5": {
+    "ok": false,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 390.25,
+    "transformer_overload_h": 152.5,
+    "vmax_V": 249.1211767888042,
+    "pv_available_MWh": 1253.048,
+    "pv_delivered_MWh": 1223.288,
+    "curtailed_pct": 2.37
+   },
+   "12": {
+    "ok": false,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 536.75,
+    "transformer_overload_h": 287.5,
+    "vmax_V": 249.24496115374566,
+    "pv_available_MWh": 1307.528,
+    "pv_delivered_MWh": 1269.535,
+    "curtailed_pct": 2.91
+   }
+  },
+  "largest_ok_kWp": 9.5,
+  "largest_ok_pv_delivered_MWh": 1026.811,
+  "first_fail_kWp": 10.0,
+  "ok_above_first_fail": []
+ },
+ "ldc_vw": {
+  "sizes": {
+   "8": {
+    "ok": true,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 243.6422827630731,
+    "pv_available_MWh": 871.686,
+    "pv_delivered_MWh": 871.686,
+    "curtailed_pct": 0.0
+   },
+   "8.5": {
+    "ok": true,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 0.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 244.415744316832,
+    "pv_available_MWh": 926.166,
+    "pv_delivered_MWh": 926.166,
+    "curtailed_pct": 0.0
+   },
+   "9": {
+    "ok": false,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 20.0,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 245.18318591495438,
+    "pv_available_MWh": 980.646,
+    "pv_delivered_MWh": 980.646,
+    "curtailed_pct": 0.0
+   },
+   "9.5": {
+    "ok": false,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 91.75,
+    "transformer_overload_h": 0.0,
+    "vmax_V": 245.9447146461703,
+    "pv_available_MWh": 1035.127,
+    "pv_delivered_MWh": 1035.127,
+    "curtailed_pct": 0.0
+   },
+   "10": {
+    "ok": false,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 245.25,
+    "transformer_overload_h": 19.0,
+    "vmax_V": 246.34422095864323,
+    "pv_available_MWh": 1089.607,
+    "pv_delivered_MWh": 1089.606,
+    "curtailed_pct": 0.0
+   },
+   "10.5": {
+    "ok": false,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 414.0,
+    "transformer_overload_h": 92.5,
+    "vmax_V": 246.6247843836361,
+    "pv_available_MWh": 1144.087,
+    "pv_delivered_MWh": 1144.079,
+    "curtailed_pct": 0.0
+   },
+   "11": {
+    "ok": false,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 575.25,
+    "transformer_overload_h": 230.0,
+    "vmax_V": 246.85804531991283,
+    "pv_available_MWh": 1198.568,
+    "pv_delivered_MWh": 1198.532,
+    "curtailed_pct": 0.0
+   },
+   "11.5": {
+    "ok": false,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 751.75,
+    "transformer_overload_h": 383.5,
+    "vmax_V": 247.07596431160633,
+    "pv_available_MWh": 1253.048,
+    "pv_delivered_MWh": 1252.938,
+    "curtailed_pct": 0.01
+   },
+   "12": {
+    "ok": false,
+    "ov_community_h": 0.0,
+    "uv_community_h": 0.0,
+    "phase_overload_h": 913.25,
+    "transformer_overload_h": 531.5,
+    "vmax_V": 247.25833720783987,
+    "pv_available_MWh": 1307.528,
+    "pv_delivered_MWh": 1307.274,
+    "curtailed_pct": 0.02
+   }
+  },
+  "largest_ok_kWp": 8.5,
+  "largest_ok_pv_delivered_MWh": 926.166,
+  "first_fail_kWp": 9.0,
+  "ok_above_first_fail": []
+ },
+ "check_8kWp_vs_MD": {
+  "B2A": {
+   "old_ov_h": 1728.0,
+   "new_ov_h": 1728.0,
+   "old_MWh": 840.827,
+   "new_MWh": 840.827
+  },
+  "B2B": {
+   "old_ov_h": 1956.0,
+   "new_ov_h": 1956.0,
+   "old_MWh": 871.653,
+   "new_MWh": 871.653
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "note": "Causal probing with the inverters' local Volt-Watt and a 1-minute decision lag (report request, 28 November 2026).",
+ "rows": [
+  {
+   "case": "B1B",
+   "margin_V": 1.0,
+   "noise_V": 1.2,
+   "hist": 1,
+   "lag_min": 1,
+   "vw": 1,
+   "daylight_min_above_252": 86.0,
+   "daylight_min_below_216": 0.0,
+   "night_min_above_252": 0.0,
+   "night_min_below_216": 0.0,
+   "probing_vmax_V": 258.47,
+   "probing_vmin_V": 216.46,
+   "pv_available_MWh": 30.264,
+   "probing_pv_delivered_MWh": 4.492,
+   "vw_removed_MWh": 0.018,
+   "mean_share_daylight": 0.54,
+   "corr_3d": 0.8619,
+   "map_accuracy_3d": 0.914,
+   "corr_7d": 0.9924,
+   "map_accuracy_7d": 1.0
+  }
+ ]
+}

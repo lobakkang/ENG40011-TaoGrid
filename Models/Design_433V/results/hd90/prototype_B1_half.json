@@ -1,0 +1,267 @@
+{
+ "note": "Real-time prototype on B1 Package B with PV on half the homes, causal throughout (report request, 28 November 2026).\n\nThe demonstration's twin (twin.py: project power flow every simulated minute, 2025 loads and Kuching PV interpolated to\none minute) on network B1 at 433 V, Package B (series regulator), 16 kWp on a random half of the homes (seed 1, the same\n35 homes as lite.py --adopt 0.5 --seeds 1), the clearest day of 2025 for those homes, 07:00-19:00. Changes from the\nrecorded demonstration (server.py), all to remove knowledge a real controller does not have:\n  inverter Volt-Watt  the design's curve, 100 % at 251.5 V and 0 % at 254.5 V on the inverter's own terminal voltage,\n                      a static curve settled within the minute (no memory between minutes), instead of the twin's 253-259 V\n                      with slow recovery\n  table and map       learned by the causal commissioning week of Design_433V/hd90_causal_probing_vw.py on this twin's\n                      network and homes (7 days, one-minute decisions from the previous minute's readings, Volt-Watt,\n                      margin m, reading noise, load look-back hist), not by learn_s2.py (whose probing chooses each step\n                      from that step's own voltages). --table study keeps the learn_s2.py table for comparison\n  phase 1 probing     a day of the commissioning week acted out minute by minute with the causal rule: the share of each\n                      learned feeder is chosen from the previous minute's readings (home voltages with noise, reported\n                      inverter outputs, regulator ratio, feeder-head and transformer loading measured at the station),\n                      predicted with the learned rise per kW of feeder output, and kept to 216 + m to 252 - m V with a\n                      regulator ratio within its range and the heads and transformer at or below 98 %. The demonstration's\n                      probe.py chose the share by trial power flows of the current minute, which needs a network model.\n                      The on/off pattern, its 15-minute slots and the regulator rule are probe.py's. A share is a share of\n                      the inverter's own available output (an inverter-side setting)\n  phase 2 learned     l2.L2Adaptive with the learned table and map, through safety.py, once a minute, as server.py, timed\nReported per phase: minutes with any home outside 216-252 V, minutes with any conductor or the transformer over its\nrating, PV delivered and available (kWh), highest and lowest voltage, PV removed by the inverters' Volt-Watt, and for\nphase 2 the L2 computing time per one-minute decision (this laptop, Python).",
+ "script": "Models/Demo/hd90_proto_b1.py",
+ "rows": [
+  {
+   "net": "B1",
+   "package": "B",
+   "kw": 16.0,
+   "adopt": 0.5,
+   "seed": 1,
+   "date": "2025-10-15",
+   "n_pv": 35,
+   "hist": 1,
+   "noise_V": 0.5,
+   "margin_V": 1.0,
+   "table": "causal",
+   "vw_curve_V": [
+    251.5,
+    254.5
+   ],
+   "commissioning_week": {
+    "daylight_min_above_252": 58.0,
+    "daylight_min_below_216": 0.0,
+    "night_min_below_216": 0.0,
+    "vmax_V": 254.11,
+    "pv_delivered_MWh": 2.952,
+    "pv_available_MWh": 15.132,
+    "vw_removed_MWh": 0.013
+   },
+   "table_corr": 0.9947,
+   "map_accuracy": 1.0,
+   "phase1_probing": {
+    "minutes": 720,
+    "out_min": 3,
+    "ol_min": 0,
+    "kWh": 566.32,
+    "kWh_av": 3140.16,
+    "vmax": 252.66,
+    "vmin": 216.77,
+    "vw_removed_kWh": 576.38
+   },
+   "phase2_learned": {
+    "minutes": 720,
+    "out_min": 0,
+    "ol_min": 0,
+    "kWh": 2386.45,
+    "kWh_av": 3138.62,
+    "vmax": 251.49,
+    "vmin": 217.09,
+    "vw_removed_kWh": 0.01
+   },
+   "phase2_l2_ms_per_decision": {
+    "mean": 0.5,
+    "max": 1.1
+   },
+   "probing_share_of_learned_pct": 23.7,
+   "runtime_s": 497
+  },
+  {
+   "net": "B1",
+   "package": "B",
+   "kw": 16.0,
+   "adopt": 0.5,
+   "seed": 1,
+   "date": "2025-10-15",
+   "n_pv": 35,
+   "hist": 1,
+   "noise_V": 1.2,
+   "margin_V": 1.0,
+   "table": "causal",
+   "vw_curve_V": [
+    251.5,
+    254.5
+   ],
+   "commissioning_week": {
+    "daylight_min_above_252": 55.0,
+    "daylight_min_below_216": 0.0,
+    "night_min_below_216": 0.0,
+    "vmax_V": 253.874,
+    "pv_delivered_MWh": 2.574,
+    "pv_available_MWh": 15.132,
+    "vw_removed_MWh": 0.01
+   },
+   "table_corr": 0.9905,
+   "map_accuracy": 1.0,
+   "phase1_probing": {
+    "minutes": 720,
+    "out_min": 2,
+    "ol_min": 0,
+    "kWh": 496.76,
+    "kWh_av": 3140.16,
+    "vmax": 252.19,
+    "vmin": 214.91,
+    "vw_removed_kWh": 330.14
+   },
+   "phase2_learned": {
+    "minutes": 720,
+    "out_min": 0,
+    "ol_min": 0,
+    "kWh": 2384.41,
+    "kWh_av": 3138.62,
+    "vmax": 251.5,
+    "vmin": 217.28,
+    "vw_removed_kWh": 0.0
+   },
+   "phase2_l2_ms_per_decision": {
+    "mean": 0.5,
+    "max": 1.0
+   },
+   "probing_share_of_learned_pct": 20.8,
+   "runtime_s": 491
+  },
+  {
+   "net": "B1",
+   "package": "B",
+   "kw": 16.0,
+   "adopt": 0.5,
+   "seed": 1,
+   "date": "2025-10-15",
+   "n_pv": 35,
+   "hist": 8,
+   "noise_V": 0.5,
+   "margin_V": 1.0,
+   "table": "causal",
+   "vw_curve_V": [
+    251.5,
+    254.5
+   ],
+   "commissioning_week": {
+    "daylight_min_above_252": 8.0,
+    "daylight_min_below_216": 0.0,
+    "night_min_below_216": 0.0,
+    "vmax_V": 253.351,
+    "pv_delivered_MWh": 1.074,
+    "pv_available_MWh": 15.132,
+    "vw_removed_MWh": 0.002
+   },
+   "table_corr": 0.9417,
+   "map_accuracy": 0.971,
+   "phase1_probing": {
+    "minutes": 720,
+    "out_min": 3,
+    "ol_min": 0,
+    "kWh": 238.63,
+    "kWh_av": 3140.16,
+    "vmax": 252.79,
+    "vmin": 216.77,
+    "vw_removed_kWh": 361.16
+   },
+   "phase2_learned": {
+    "minutes": 720,
+    "out_min": 0,
+    "ol_min": 0,
+    "kWh": 2368.07,
+    "kWh_av": 3138.62,
+    "vmax": 251.5,
+    "vmin": 217.09,
+    "vw_removed_kWh": 0.01
+   },
+   "phase2_l2_ms_per_decision": {
+    "mean": 0.6,
+    "max": 1.2
+   },
+   "probing_share_of_learned_pct": 10.1,
+   "runtime_s": 349
+  },
+  {
+   "net": "B1",
+   "package": "B",
+   "kw": 16.0,
+   "adopt": 0.5,
+   "seed": 1,
+   "date": "2025-10-15",
+   "n_pv": 35,
+   "hist": 8,
+   "noise_V": 1.2,
+   "margin_V": 1.0,
+   "table": "causal",
+   "vw_curve_V": [
+    251.5,
+    254.5
+   ],
+   "commissioning_week": {
+    "daylight_min_above_252": 3.0,
+    "daylight_min_below_216": 0.0,
+    "night_min_below_216": 0.0,
+    "vmax_V": 253.351,
+    "pv_delivered_MWh": 0.851,
+    "pv_available_MWh": 15.132,
+    "vw_removed_MWh": 0.001
+   },
+   "table_corr": 0.9638,
+   "map_accuracy": 1.0,
+   "phase1_probing": {
+    "minutes": 720,
+    "out_min": 1,
+    "ol_min": 0,
+    "kWh": 167.2,
+    "kWh_av": 3140.16,
+    "vmax": 252.54,
+    "vmin": 216.07,
+    "vw_removed_kWh": 189.61
+   },
+   "phase2_learned": {
+    "minutes": 720,
+    "out_min": 0,
+    "ol_min": 0,
+    "kWh": 2387.72,
+    "kWh_av": 3138.62,
+    "vmax": 251.49,
+    "vmin": 217.09,
+    "vw_removed_kWh": 0.0
+   },
+   "phase2_l2_ms_per_decision": {
+    "mean": 0.7,
+    "max": 1.3
+   },
+   "probing_share_of_learned_pct": 7.0,
+   "runtime_s": 311
+  },
+  {
+   "net": "B1",
+   "package": "B",
+   "kw": 16.0,
+   "adopt": 0.5,
+   "seed": 1,
+   "date": "2025-10-15",
+   "n_pv": 35,
+   "hist": 1,
+   "noise_V": 0.5,
+   "margin_V": 1.0,
+   "table": "study",
+   "vw_curve_V": [
+    251.5,
+    254.5
+   ],
+   "table_corr": 0.9963,
+   "map_accuracy": 1.0,
+   "phase1_probing": {
+    "minutes": 720,
+    "out_min": 3,
+    "ol_min": 0,
+    "kWh": 566.32,
+    "kWh_av": 3140.16,
+    "vmax": 252.66,
+    "vmin": 216.77,
+    "vw_removed_kWh": 576.38
+   },
+   "phase2_learned": {
+    "minutes": 720,
+    "out_min": 0,
+    "ol_min": 0,
+    "kWh": 2380.24,
+    "kWh_av": 3138.62,
+    "vmax": 251.5,
+    "vmin": 217.09,
+    "vw_removed_kWh": 0.0
+   },
+   "phase2_l2_ms_per_decision": {
+    "mean": 0.7,
+    "max": 3.2
+   },
+   "probing_share_of_learned_pct": 23.8,
+   "runtime_s": 22
+  }
+ ]
+}

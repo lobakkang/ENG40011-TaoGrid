@@ -1,0 +1,130 @@
+{
+ "note": "Safety arbitration on the FINAL rule (T27 rerun for FS10, review r17, 28 November 2026).",
+ "fallback": "stop (0 W) after 3 min",
+ "part_a": {
+  "R1_range": {
+   "ok": true,
+   "k_out": [
+    1.025,
+    0.9,
+    1.0
+   ],
+   "caps_min": 0.0,
+   "caps_max": 16000.0
+  },
+  "R2_rate": {
+   "ok": true,
+   "k_out": [
+    1.025,
+    0.925,
+    1.0
+   ],
+   "requested": [
+    1.075,
+    0.925,
+    1.0
+   ]
+  },
+  "R3_data_age": {
+   "ok": true,
+   "k_out": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "caps_max": 8000.0
+  },
+  "R4_expiry_final_rule": {
+   "ok": true,
+   "within_3_min_W": 9000.0,
+   "after_3_min_W": 0.0,
+   "after_renewal_W": 9000.0
+  },
+  "R5_rollback": {
+   "ok": true,
+   "after_step_up": [
+    1.025,
+    1.0,
+    1.0
+   ],
+   "after_rollback": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "logging": {
+   "ok": true,
+   "entries": 3
+  },
+  "all_ok": true
+ },
+ "part_b": [
+  {
+   "minutes": 840,
+   "out_min": 0,
+   "ol_min": 0,
+   "kWh": 4480.74,
+   "kWh_av": 6310.85,
+   "vmax": 251.1,
+   "vmin": 237.54,
+   "stopped_inverter_min": 0,
+   "rules": {
+    "OK:approved": 14
+   },
+   "date": "2025-10-15",
+   "events": false,
+   "day": "clear"
+  },
+  {
+   "minutes": 840,
+   "out_min": 1,
+   "ol_min": 1,
+   "kWh": 3989.14,
+   "kWh_av": 6282.03,
+   "vmax": 252.61,
+   "vmin": 227.78,
+   "stopped_inverter_min": 237,
+   "rules": {
+    "OK:approved": 22,
+    "R4:fallback": 1
+   },
+   "date": "2025-10-15",
+   "events": true,
+   "day": "clear"
+  },
+  {
+   "minutes": 840,
+   "out_min": 0,
+   "ol_min": 0,
+   "kWh": 1006.14,
+   "kWh_av": 1057.0,
+   "vmax": 250.91,
+   "vmin": 241.77,
+   "stopped_inverter_min": 0,
+   "rules": {
+    "OK:approved": 14
+   },
+   "date": "2025-12-08",
+   "events": false,
+   "day": "cloudy"
+  },
+  {
+   "minutes": 840,
+   "out_min": 0,
+   "ol_min": 0,
+   "kWh": 855.27,
+   "kWh_av": 1051.71,
+   "vmax": 250.94,
+   "vmin": 239.47,
+   "stopped_inverter_min": 237,
+   "rules": {
+    "OK:approved": 12,
+    "R4:fallback": 1
+   },
+   "date": "2025-12-08",
+   "events": true,
+   "day": "cloudy"
+  }
+ ]
+}

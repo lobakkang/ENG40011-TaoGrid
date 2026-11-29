@@ -1,0 +1,94 @@
+{
+ "scenario": "S6",
+ "events": [
+  [
+   0.3,
+   "phase-A-to-neutral fault (0.01 ohm) at the end of feeder 1"
+  ],
+  [
+   0.4039,
+   "1 inverters trip on voltage"
+  ],
+  [
+   0.404,
+   "1 inverters trip on voltage"
+  ],
+  [
+   0.4043,
+   "1 inverters trip on voltage"
+  ],
+  [
+   0.4047,
+   "1 inverters trip on voltage"
+  ],
+  [
+   0.4249,
+   "1 inverters trip on voltage"
+  ],
+  [
+   0.6039,
+   "F1 relay trip (grid group, 1837 A)"
+  ],
+  [
+   0.6473,
+   "5 inverters trip on voltage"
+  ],
+  [
+   0.6526,
+   "F1 breaker open"
+  ],
+  [
+   0.6528,
+   "1 inverters trip on voltage"
+  ],
+  [
+   0.6529,
+   "1 inverters trip on voltage"
+  ],
+  [
+   0.6529,
+   "2 inverters trip on voltage"
+  ],
+  [
+   0.654,
+   "1 inverters trip on voltage"
+  ],
+  [
+   0.6556,
+   "1 inverters trip on voltage"
+  ],
+  [
+   0.6567,
+   "1 inverters trip on voltage"
+  ],
+  [
+   0.7027,
+   "1 inverters trip on voltage"
+  ],
+  [
+   0.7028,
+   "1 inverters trip on voltage"
+  ],
+  [
+   0.7029,
+   "1 inverters trip on voltage"
+  ],
+  [
+   0.7523,
+   "1 inverters trip on voltage"
+  ],
+  [
+   0.9959,
+   "3 inverters trip on voltage"
+  ]
+ ],
+ "trip_time_after_fault_s": 0.3039499999999417,
+ "healthy_feeders_tripped": 0,
+ "F1_current_first_100ms_A": 1785.6278264239131,
+ "pv_tripped": 24,
+ "breaker_open_s": 0.6526499999999363,
+ "vinst_peak_after_open_V": 4239.01312528561,
+ "vrms_peak_after_open_V": 672.5507364722472,
+ "last_inverter_trip_after_open_s": 0.3432499999999622,
+ "inverter_bridge_limit_reached": true
+}

@@ -1,0 +1,216 @@
+{
+ "note": "OpenDSS cross-check of the Tier 1 regulator with a different ratio on each phase (review r16, 28 November 2026).",
+ "summary": {
+  "dv_max_V": 6.116100337294483e-07,
+  "di_max_rel": 3.0323598625105814e-08,
+  "all_converged": true
+ },
+ "rows": [
+  {
+   "case": "controlled, highest PV",
+   "adopt": 1.0,
+   "time": "2025-03-09 12:00:00+08:00",
+   "learn_map_accuracy": 1.0,
+   "ratio": [
+    0.9584376013041763,
+    0.9623894580737185,
+    0.9693580043271292
+   ],
+   "opendss_algorithm": "normal",
+   "opendss_iterations": 14,
+   "pv_kW": 514.6123269770125,
+   "load_kW": 33.14140663591746,
+   "bus_V_taogrid": [
+    241.738,
+    242.74,
+    244.459
+   ],
+   "bus_V_opendss": [
+    241.738,
+    242.74,
+    244.459
+   ],
+   "v_min_V": 242.82246515190354,
+   "v_max_V": 251.01554403572132,
+   "dv_max_V": 4.3674029370777134e-07,
+   "dv_mean_V": 4.2073550698010616e-07,
+   "dvn_max_V": 4.8653260309450275e-09,
+   "di_max_rel": 1.638788352379707e-08,
+   "di_max_A": 1.20479705856269e-06,
+   "i_max_A": 649.4424597017901,
+   "loss_W_taogrid": 14398.36763772031,
+   "loss_W_opendss": 14398.367585731921
+  },
+  {
+   "case": "forced ratios, highest PV, controller's PV",
+   "adopt": 1.0,
+   "time": "2025-03-09 12:00:00+08:00",
+   "ratio": [
+    0.95,
+    0.975,
+    1.0
+   ],
+   "opendss_algorithm": "normal",
+   "opendss_iterations": 15,
+   "pv_kW": 514.6123269770125,
+   "load_kW": 33.14140663591746,
+   "bus_V_taogrid": [
+    239.643,
+    245.866,
+    252.078
+   ],
+   "bus_V_opendss": [
+    239.643,
+    245.866,
+    252.078
+   ],
+   "v_min_V": 240.7534845784588,
+   "v_max_V": 258.1605686334683,
+   "dv_max_V": 4.383389580198127e-07,
+   "dv_mean_V": 4.2649510468046565e-07,
+   "dvn_max_V": 1.8817776226143224e-08,
+   "di_max_rel": 6.7238019372846765e-09,
+   "di_max_A": 1.1884716286658659e-06,
+   "i_max_A": 651.1494425017864,
+   "loss_W_taogrid": 14074.009160187226,
+   "loss_W_opendss": 14074.009109620429
+  },
+  {
+   "case": "forced ratios, evening peak, no PV",
+   "adopt": 1.0,
+   "time": "2025-01-04 22:45:00+08:00",
+   "ratio": [
+    0.95,
+    0.975,
+    1.0
+   ],
+   "opendss_algorithm": "normal",
+   "opendss_iterations": 9,
+   "pv_kW": 0.0,
+   "load_kW": 82.71336018980108,
+   "bus_V_taogrid": [
+    236.706,
+    243.02,
+    248.493
+   ],
+   "bus_V_opendss": [
+    236.706,
+    243.02,
+    248.493
+   ],
+   "v_min_V": 235.5740626191688,
+   "v_max_V": 248.34402599075446,
+   "dv_max_V": 5.183141809084191e-07,
+   "dv_mean_V": 4.4029244341865186e-07,
+   "dvn_max_V": 9.084970023498506e-08,
+   "di_max_rel": 2.8166824650639465e-08,
+   "di_max_A": 1.1213028301426675e-06,
+   "i_max_A": 179.5426701873649,
+   "loss_W_taogrid": 978.6337343798357,
+   "loss_W_opendss": 978.633731821946
+  },
+  {
+   "case": "forced ratios, highest PV, controller's PV",
+   "adopt": 1.0,
+   "time": "2025-03-09 12:00:00+08:00",
+   "ratio": [
+    1.025,
+    1.0,
+    0.975
+   ],
+   "opendss_algorithm": "normal",
+   "opendss_iterations": 15,
+   "pv_kW": 514.6123269770125,
+   "load_kW": 33.14140663591746,
+   "bus_V_taogrid": [
+    258.273,
+    252.094,
+    245.85
+   ],
+   "bus_V_opendss": [
+    258.273,
+    252.094,
+    245.85
+   ],
+   "v_min_V": 247.23552197242398,
+   "v_max_V": 266.502003615851,
+   "dv_max_V": 4.5818603666702984e-07,
+   "dv_mean_V": 4.3713402452080375e-07,
+   "dvn_max_V": 3.5129242792475424e-08,
+   "di_max_rel": 4.727796258344995e-09,
+   "di_max_A": 1.2459393019526033e-06,
+   "i_max_A": 644.0945053540524,
+   "loss_W_taogrid": 13467.654501616793,
+   "loss_W_opendss": 13467.6544538168
+  },
+  {
+   "case": "forced ratios, evening peak, no PV",
+   "adopt": 1.0,
+   "time": "2025-01-04 22:45:00+08:00",
+   "ratio": [
+    1.025,
+    1.0,
+    0.975
+   ],
+   "opendss_algorithm": "normal",
+   "opendss_iterations": 10,
+   "pv_kW": 0.0,
+   "load_kW": 82.71336018980108,
+   "bus_V_taogrid": [
+    255.514,
+    249.288,
+    242.201
+   ],
+   "bus_V_opendss": [
+    255.514,
+    249.288,
+    242.201
+   ],
+   "v_min_V": 234.98414366139244,
+   "v_max_V": 255.43926488121286,
+   "dv_max_V": 5.337918764780625e-07,
+   "dv_mean_V": 4.5143678529971764e-07,
+   "dvn_max_V": 9.932500694143087e-08,
+   "di_max_rel": 2.8156938067480265e-08,
+   "di_max_A": 1.1432931898980314e-06,
+   "i_max_A": 184.44925079999337,
+   "loss_W_taogrid": 1017.9165013207524,
+   "loss_W_opendss": 1017.9165005628709
+  },
+  {
+   "case": "controlled, highest PV",
+   "adopt": 0.5,
+   "time": "2025-03-09 12:00:00+08:00",
+   "learn_map_accuracy": 0.9857142857142858,
+   "ratio": [
+    0.9335583606831395,
+    0.9626196646550317,
+    0.9686342124108853
+   ],
+   "opendss_algorithm": "normal",
+   "opendss_iterations": 12,
+   "pv_kW": 425.7354583053112,
+   "load_kW": 33.14140663591746,
+   "bus_V_taogrid": [
+    235.343,
+    242.689,
+    243.311
+   ],
+   "bus_V_opendss": [
+    235.343,
+    242.689,
+    243.311
+   ],
+   "v_min_V": 235.1157240334783,
+   "v_max_V": 251.01619618328087,
+   "dv_max_V": 6.116100337294483e-07,
+   "dv_mean_V": 4.293195234237958e-07,
+   "dvn_max_V": 2.475851990091371e-07,
+   "di_max_rel": 3.0323598625105814e-08,
+   "di_max_A": 1.327323275290837e-06,
+   "i_max_A": 649.868505402476,
+   "loss_W_taogrid": 13911.054889624123,
+   "loss_W_opendss": 13911.05491693875
+  }
+ ]
+}

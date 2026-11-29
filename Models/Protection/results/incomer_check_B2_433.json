@@ -1,0 +1,22 @@
+{
+ "bus_fault_max_A": 15923.147468237135,
+ "full_load_A": 666.6862230827088,
+ "settings": {
+  "In_A": 1000.0,
+  "I1_A": 680.0,
+  "t1_at_3xI1_s": 12.0,
+  "I2_A": 10000.0,
+  "t2_s": 0.2
+ },
+ "check_s_above_high_set": true,
+ "check_i1_above_full_load": true,
+ "l_time_at_high_set_s": 0.6177682520692197,
+ "grading_margin_min_s": 0.2679056942518012,
+ "grading_ok": true,
+ "bus_fault_clear_s": 0.2469625899845892,
+ "regulator_allowed_s": 0.8874107463982716,
+ "regulator_i2t_share_max": 0.27829569451005043,
+ "regulator_ok": true,
+ "l_i2t_A2s": 49939200.0,
+ "regulator_i2t_A2s": 225000000.0
+}

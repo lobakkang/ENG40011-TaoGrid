@@ -1,0 +1,11 @@
+PROTO_B1half_h1_n0.5|../Demo/hd90_proto_b1.py --hist 1 --noise 0.5 --margin 1 --table causal
+PROTO_B1half_h1_n1.2|../Demo/hd90_proto_b1.py --hist 1 --noise 1.2 --margin 1 --table causal
+PROTO_B1half_h8_n0.5|../Demo/hd90_proto_b1.py --hist 8 --noise 0.5 --margin 1 --table causal
+PROTO_B1half_h8_n1.2|../Demo/hd90_proto_b1.py --hist 8 --noise 1.2 --margin 1 --table causal
+PROTO_B1half_study|../Demo/hd90_proto_b1.py --hist 1 --noise 0.5 --margin 1 --table study
+PQ_B2A_all_pf0.9_n0.5|hd90_pkgA_commission.py --case B2A --mode q --pf_probe 0.9 --noise 0.5 --margin 1 --hist 1 --days 7 14 28
+PQ_B2A_half1_pf0.9_n0.5|hd90_pkgA_commission.py --case B2A --mode q --pf_probe 0.9 --noise 0.5 --margin 1 --hist 1 --days 7 14 28 --adopt 0.5 --seed 1
+PQ_B2A_all_pf0.85_n0.5|hd90_pkgA_commission.py --case B2A --mode q --pf_probe 0.85 --noise 0.5 --margin 1 --hist 1 --days 7 14 28
+PQ_B2A_half1_pf0.85_n0.5|hd90_pkgA_commission.py --case B2A --mode q --pf_probe 0.85 --noise 0.5 --margin 1 --hist 1 --days 7 14 28 --adopt 0.5 --seed 1
+PQ_B2A_all_pf0.85_n1.2|hd90_pkgA_commission.py --case B2A --mode q --pf_probe 0.85 --noise 1.2 --margin 1 --hist 1 --days 7 14 28
+PQ_B2A_half1_pf0.85_n1.2|hd90_pkgA_commission.py --case B2A --mode q --pf_probe 0.85 --noise 1.2 --margin 1 --hist 1 --days 7 14 28 --adopt 0.5 --seed 1

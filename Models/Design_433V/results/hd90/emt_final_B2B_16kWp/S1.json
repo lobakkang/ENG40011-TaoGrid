@@ -1,0 +1,22 @@
+{
+ "scenario": "S1",
+ "events": [
+  [
+   0.25,
+   "phase A one step up (+2.5 %)"
+  ],
+  [
+   0.55,
+   "phase A back"
+  ]
+ ],
+ "k_start": [
+  0.95,
+  0.95,
+  0.95
+ ],
+ "vmax_before": 250.1103576877166,
+ "vmax_after_step": 255.77740042771018,
+ "step_V": 5.667042739993576,
+ "pv_tripped": 0
+}

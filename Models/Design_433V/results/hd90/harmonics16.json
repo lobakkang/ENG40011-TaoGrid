@@ -1,0 +1,1393 @@
+{
+ "note": "T28 harmonic study at 16 kWp per home on both 433 V networks (report request, 28 November 2026).",
+ "U0_V": 240.0,
+ "compatibility_IEC_61000_2_2_pct": {
+  "3": 5.0,
+  "5": 6.0,
+  "7": 5.0,
+  "9": 1.5,
+  "11": 3.5,
+  "13": 3.0,
+  "15": 0.4,
+  "21": 0.3,
+  "27": 0.2,
+  "33": 0.2,
+  "17": 2.0,
+  "19": 1.761,
+  "23": 1.408,
+  "25": 1.274,
+  "29": 1.061,
+  "31": 0.975
+ },
+ "B1": {
+  "4kWp_datasheet_summation": {
+   "thd_max_pct": 1.04,
+   "thd_mean_pct": 0.73,
+   "worst_h_pct": {
+    "3": 0.655,
+    "5": 0.315,
+    "7": 0.38,
+    "9": 0.451,
+    "11": 0.138,
+    "13": 0.158,
+    "15": 0.179,
+    "17": 0.15,
+    "19": 0.166,
+    "21": 0.182,
+    "23": 0.079,
+    "25": 0.086,
+    "27": 0.092,
+    "29": 0.099,
+    "31": 0.106,
+    "33": 0.112
+   },
+   "above_compatibility": {},
+   "homes_above_thd_8": 0
+  },
+  "4kWp_datasheet_arithmetic": {
+   "thd_max_pct": 2.98,
+   "thd_mean_pct": 2.16,
+   "worst_h_pct": {
+    "3": 0.655,
+    "5": 0.807,
+    "7": 0.983,
+    "9": 1.175,
+    "11": 0.688,
+    "13": 0.792,
+    "15": 0.898,
+    "17": 0.754,
+    "19": 0.835,
+    "21": 0.917,
+    "23": 0.4,
+    "25": 0.433,
+    "27": 0.466,
+    "29": 0.499,
+    "31": 0.533,
+    "33": 0.566
+   },
+   "above_compatibility": {
+    "15": {
+     "level_pct": 0.4,
+     "worst_pct": 0.898,
+     "homes_above": 67
+    },
+    "21": {
+     "level_pct": 0.3,
+     "worst_pct": 0.917,
+     "homes_above": 70
+    },
+    "27": {
+     "level_pct": 0.2,
+     "worst_pct": 0.466,
+     "homes_above": 69
+    },
+    "33": {
+     "level_pct": 0.2,
+     "worst_pct": 0.566,
+     "homes_above": 70
+    }
+   },
+   "homes_above_thd_8": 0
+  },
+  "4kWp_limit_summation": {
+   "thd_max_pct": 3.21,
+   "thd_mean_pct": 2.25,
+   "worst_h_pct": {
+    "3": 2.013,
+    "5": 0.968,
+    "7": 1.166,
+    "9": 1.386,
+    "11": 0.424,
+    "13": 0.486,
+    "15": 0.55,
+    "17": 0.461,
+    "19": 0.51,
+    "21": 0.56,
+    "23": 0.244,
+    "25": 0.264,
+    "27": 0.284,
+    "29": 0.304,
+    "31": 0.324,
+    "33": 0.345
+   },
+   "above_compatibility": {
+    "15": {
+     "level_pct": 0.4,
+     "worst_pct": 0.55,
+     "homes_above": 33
+    },
+    "21": {
+     "level_pct": 0.3,
+     "worst_pct": 0.56,
+     "homes_above": 56
+    },
+    "27": {
+     "level_pct": 0.2,
+     "worst_pct": 0.284,
+     "homes_above": 34
+    },
+    "33": {
+     "level_pct": 0.2,
+     "worst_pct": 0.345,
+     "homes_above": 49
+    }
+   },
+   "homes_above_thd_8": 0
+  },
+  "4kWp_limit_arithmetic": {
+   "thd_max_pct": 9.14,
+   "thd_mean_pct": 6.63,
+   "worst_h_pct": {
+    "3": 2.013,
+    "5": 2.479,
+    "7": 3.021,
+    "9": 3.609,
+    "11": 2.114,
+    "13": 2.432,
+    "15": 2.757,
+    "17": 2.315,
+    "19": 2.565,
+    "21": 2.816,
+    "23": 1.228,
+    "25": 1.329,
+    "27": 1.431,
+    "29": 1.533,
+    "31": 1.636,
+    "33": 1.738
+   },
+   "above_compatibility": {
+    "9": {
+     "level_pct": 1.5,
+     "worst_pct": 3.609,
+     "homes_above": 67
+    },
+    "15": {
+     "level_pct": 0.4,
+     "worst_pct": 2.757,
+     "homes_above": 70
+    },
+    "17": {
+     "level_pct": 2.0,
+     "worst_pct": 2.315,
+     "homes_above": 13
+    },
+    "19": {
+     "level_pct": 1.761,
+     "worst_pct": 2.565,
+     "homes_above": 45
+    },
+    "21": {
+     "level_pct": 0.3,
+     "worst_pct": 2.816,
+     "homes_above": 70
+    },
+    "25": {
+     "level_pct": 1.274,
+     "worst_pct": 1.329,
+     "homes_above": 3
+    },
+    "27": {
+     "level_pct": 0.2,
+     "worst_pct": 1.431,
+     "homes_above": 70
+    },
+    "29": {
+     "level_pct": 1.061,
+     "worst_pct": 1.533,
+     "homes_above": 45
+    },
+    "31": {
+     "level_pct": 0.975,
+     "worst_pct": 1.636,
+     "homes_above": 55
+    },
+    "33": {
+     "level_pct": 0.2,
+     "worst_pct": 1.738,
+     "homes_above": 70
+    }
+   },
+   "homes_above_thd_8": 12
+  },
+  "8kWp_datasheet_summation": {
+   "thd_max_pct": 2.09,
+   "thd_mean_pct": 1.46,
+   "worst_h_pct": {
+    "3": 1.311,
+    "5": 0.63,
+    "7": 0.759,
+    "9": 0.902,
+    "11": 0.276,
+    "13": 0.316,
+    "15": 0.358,
+    "17": 0.3,
+    "19": 0.332,
+    "21": 0.364,
+    "23": 0.159,
+    "25": 0.172,
+    "27": 0.185,
+    "29": 0.198,
+    "31": 0.211,
+    "33": 0.224
+   },
+   "above_compatibility": {
+    "21": {
+     "level_pct": 0.3,
+     "worst_pct": 0.364,
+     "homes_above": 15
+    },
+    "33": {
+     "level_pct": 0.2,
+     "worst_pct": 0.224,
+     "homes_above": 7
+    }
+   },
+   "homes_above_thd_8": 0
+  },
+  "8kWp_datasheet_arithmetic": {
+   "thd_max_pct": 5.95,
+   "thd_mean_pct": 4.32,
+   "worst_h_pct": {
+    "3": 1.311,
+    "5": 1.614,
+    "7": 1.967,
+    "9": 2.35,
+    "11": 1.376,
+    "13": 1.584,
+    "15": 1.795,
+    "17": 1.507,
+    "19": 1.67,
+    "21": 1.834,
+    "23": 0.799,
+    "25": 0.865,
+    "27": 0.932,
+    "29": 0.998,
+    "31": 1.065,
+    "33": 1.132
+   },
+   "above_compatibility": {
+    "9": {
+     "level_pct": 1.5,
+     "worst_pct": 2.35,
+     "homes_above": 49
+    },
+    "15": {
+     "level_pct": 0.4,
+     "worst_pct": 1.795,
+     "homes_above": 70
+    },
+    "21": {
+     "level_pct": 0.3,
+     "worst_pct": 1.834,
+     "homes_above": 70
+    },
+    "27": {
+     "level_pct": 0.2,
+     "worst_pct": 0.932,
+     "homes_above": 70
+    },
+    "31": {
+     "level_pct": 0.975,
+     "worst_pct": 1.065,
+     "homes_above": 7
+    },
+    "33": {
+     "level_pct": 0.2,
+     "worst_pct": 1.132,
+     "homes_above": 70
+    }
+   },
+   "homes_above_thd_8": 0
+  },
+  "8kWp_limit_summation": {
+   "thd_max_pct": 6.42,
+   "thd_mean_pct": 4.49,
+   "worst_h_pct": {
+    "3": 4.025,
+    "5": 1.935,
+    "7": 2.332,
+    "9": 2.771,
+    "11": 0.848,
+    "13": 0.972,
+    "15": 1.099,
+    "17": 0.922,
+    "19": 1.02,
+    "21": 1.119,
+    "23": 0.488,
+    "25": 0.528,
+    "27": 0.568,
+    "29": 0.608,
+    "31": 0.649,
+    "33": 0.689
+   },
+   "above_compatibility": {
+    "9": {
+     "level_pct": 1.5,
+     "worst_pct": 2.771,
+     "homes_above": 55
+    },
+    "15": {
+     "level_pct": 0.4,
+     "worst_pct": 1.099,
+     "homes_above": 70
+    },
+    "21": {
+     "level_pct": 0.3,
+     "worst_pct": 1.119,
+     "homes_above": 70
+    },
+    "27": {
+     "level_pct": 0.2,
+     "worst_pct": 0.568,
+     "homes_above": 70
+    },
+    "33": {
+     "level_pct": 0.2,
+     "worst_pct": 0.689,
+     "homes_above": 70
+    }
+   },
+   "homes_above_thd_8": 0
+  },
+  "8kWp_limit_arithmetic": {
+   "thd_max_pct": 18.28,
+   "thd_mean_pct": 13.26,
+   "worst_h_pct": {
+    "3": 4.025,
+    "5": 4.958,
+    "7": 6.042,
+    "9": 7.219,
+    "11": 4.227,
+    "13": 4.864,
+    "15": 5.514,
+    "17": 4.63,
+    "19": 5.129,
+    "21": 5.632,
+    "23": 2.455,
+    "25": 2.658,
+    "27": 2.862,
+    "29": 3.067,
+    "31": 3.271,
+    "33": 3.477
+   },
+   "above_compatibility": {
+    "7": {
+     "level_pct": 5.0,
+     "worst_pct": 6.042,
+     "homes_above": 28
+    },
+    "9": {
+     "level_pct": 1.5,
+     "worst_pct": 7.219,
+     "homes_above": 70
+    },
+    "11": {
+     "level_pct": 3.5,
+     "worst_pct": 4.227,
+     "homes_above": 25
+    },
+    "13": {
+     "level_pct": 3.0,
+     "worst_pct": 4.864,
+     "homes_above": 51
+    },
+    "15": {
+     "level_pct": 0.4,
+     "worst_pct": 5.514,
+     "homes_above": 70
+    },
+    "17": {
+     "level_pct": 2.0,
+     "worst_pct": 4.63,
+     "homes_above": 67
+    },
+    "19": {
+     "level_pct": 1.761,
+     "worst_pct": 5.129,
+     "homes_above": 70
+    },
+    "21": {
+     "level_pct": 0.3,
+     "worst_pct": 5.632,
+     "homes_above": 70
+    },
+    "23": {
+     "level_pct": 1.408,
+     "worst_pct": 2.455,
+     "homes_above": 57
+    },
+    "25": {
+     "level_pct": 1.274,
+     "worst_pct": 2.658,
+     "homes_above": 64
+    },
+    "27": {
+     "level_pct": 0.2,
+     "worst_pct": 2.862,
+     "homes_above": 70
+    },
+    "29": {
+     "level_pct": 1.061,
+     "worst_pct": 3.067,
+     "homes_above": 70
+    },
+    "31": {
+     "level_pct": 0.975,
+     "worst_pct": 3.271,
+     "homes_above": 70
+    },
+    "33": {
+     "level_pct": 0.2,
+     "worst_pct": 3.477,
+     "homes_above": 70
+    }
+   },
+   "homes_above_thd_8": 66
+  },
+  "16kWp_datasheet_summation": {
+   "thd_max_pct": 4.18,
+   "thd_mean_pct": 2.93,
+   "worst_h_pct": {
+    "3": 2.621,
+    "5": 1.26,
+    "7": 1.519,
+    "9": 1.804,
+    "11": 0.552,
+    "13": 0.633,
+    "15": 0.716,
+    "17": 0.6,
+    "19": 0.664,
+    "21": 0.729,
+    "23": 0.318,
+    "25": 0.344,
+    "27": 0.37,
+    "29": 0.396,
+    "31": 0.423,
+    "33": 0.449
+   },
+   "above_compatibility": {
+    "9": {
+     "level_pct": 1.5,
+     "worst_pct": 1.804,
+     "homes_above": 22
+    },
+    "15": {
+     "level_pct": 0.4,
+     "worst_pct": 0.716,
+     "homes_above": 50
+    },
+    "21": {
+     "level_pct": 0.3,
+     "worst_pct": 0.729,
+     "homes_above": 67
+    },
+    "27": {
+     "level_pct": 0.2,
+     "worst_pct": 0.37,
+     "homes_above": 55
+    },
+    "33": {
+     "level_pct": 0.2,
+     "worst_pct": 0.449,
+     "homes_above": 66
+    }
+   },
+   "homes_above_thd_8": 0
+  },
+  "16kWp_datasheet_arithmetic": {
+   "thd_max_pct": 11.91,
+   "thd_mean_pct": 8.63,
+   "worst_h_pct": {
+    "3": 2.621,
+    "5": 3.228,
+    "7": 3.934,
+    "9": 4.7,
+    "11": 2.753,
+    "13": 3.167,
+    "15": 3.591,
+    "17": 3.015,
+    "19": 3.34,
+    "21": 3.667,
+    "23": 1.599,
+    "25": 1.731,
+    "27": 1.864,
+    "29": 1.997,
+    "31": 2.13,
+    "33": 2.264
+   },
+   "above_compatibility": {
+    "9": {
+     "level_pct": 1.5,
+     "worst_pct": 4.7,
+     "homes_above": 70
+    },
+    "13": {
+     "level_pct": 3.0,
+     "worst_pct": 3.167,
+     "homes_above": 4
+    },
+    "15": {
+     "level_pct": 0.4,
+     "worst_pct": 3.591,
+     "homes_above": 70
+    },
+    "17": {
+     "level_pct": 2.0,
+     "worst_pct": 3.015,
+     "homes_above": 47
+    },
+    "19": {
+     "level_pct": 1.761,
+     "worst_pct": 3.34,
+     "homes_above": 60
+    },
+    "21": {
+     "level_pct": 0.3,
+     "worst_pct": 3.667,
+     "homes_above": 70
+    },
+    "23": {
+     "level_pct": 1.408,
+     "worst_pct": 1.599,
+     "homes_above": 9
+    },
+    "25": {
+     "level_pct": 1.274,
+     "worst_pct": 1.731,
+     "homes_above": 37
+    },
+    "27": {
+     "level_pct": 0.2,
+     "worst_pct": 1.864,
+     "homes_above": 70
+    },
+    "29": {
+     "level_pct": 1.061,
+     "worst_pct": 1.997,
+     "homes_above": 60
+    },
+    "31": {
+     "level_pct": 0.975,
+     "worst_pct": 2.13,
+     "homes_above": 67
+    },
+    "33": {
+     "level_pct": 0.2,
+     "worst_pct": 2.264,
+     "homes_above": 70
+    }
+   },
+   "homes_above_thd_8": 47
+  },
+  "16kWp_limit_summation": {
+   "thd_max_pct": 12.84,
+   "thd_mean_pct": 8.99,
+   "worst_h_pct": {
+    "3": 8.051,
+    "5": 3.871,
+    "7": 4.664,
+    "9": 5.542,
+    "11": 1.695,
+    "13": 1.944,
+    "15": 2.199,
+    "17": 1.844,
+    "19": 2.04,
+    "21": 2.239,
+    "23": 0.975,
+    "25": 1.055,
+    "27": 1.136,
+    "29": 1.217,
+    "31": 1.298,
+    "33": 1.379
+   },
+   "above_compatibility": {
+    "3": {
+     "level_pct": 5.0,
+     "worst_pct": 8.051,
+     "homes_above": 47
+    },
+    "9": {
+     "level_pct": 1.5,
+     "worst_pct": 5.542,
+     "homes_above": 70
+    },
+    "15": {
+     "level_pct": 0.4,
+     "worst_pct": 2.199,
+     "homes_above": 70
+    },
+    "19": {
+     "level_pct": 1.761,
+     "worst_pct": 2.04,
+     "homes_above": 9
+    },
+    "21": {
+     "level_pct": 0.3,
+     "worst_pct": 2.239,
+     "homes_above": 70
+    },
+    "27": {
+     "level_pct": 0.2,
+     "worst_pct": 1.136,
+     "homes_above": 70
+    },
+    "29": {
+     "level_pct": 1.061,
+     "worst_pct": 1.217,
+     "homes_above": 9
+    },
+    "31": {
+     "level_pct": 0.975,
+     "worst_pct": 1.298,
+     "homes_above": 31
+    },
+    "33": {
+     "level_pct": 0.2,
+     "worst_pct": 1.379,
+     "homes_above": 70
+    }
+   },
+   "homes_above_thd_8": 47
+  },
+  "16kWp_limit_arithmetic": {
+   "thd_max_pct": 36.57,
+   "thd_mean_pct": 26.51,
+   "worst_h_pct": {
+    "3": 8.051,
+    "5": 9.915,
+    "7": 12.083,
+    "9": 14.438,
+    "11": 8.455,
+    "13": 9.729,
+    "15": 11.029,
+    "17": 9.26,
+    "19": 10.259,
+    "21": 11.265,
+    "23": 4.91,
+    "25": 5.317,
+    "27": 5.724,
+    "29": 6.133,
+    "31": 6.543,
+    "33": 6.953
+   },
+   "above_compatibility": {
+    "3": {
+     "level_pct": 5.0,
+     "worst_pct": 8.051,
+     "homes_above": 47
+    },
+    "5": {
+     "level_pct": 6.0,
+     "worst_pct": 9.915,
+     "homes_above": 49
+    },
+    "7": {
+     "level_pct": 5.0,
+     "worst_pct": 12.083,
+     "homes_above": 64
+    },
+    "9": {
+     "level_pct": 1.5,
+     "worst_pct": 14.438,
+     "homes_above": 70
+    },
+    "11": {
+     "level_pct": 3.5,
+     "worst_pct": 8.455,
+     "homes_above": 67
+    },
+    "13": {
+     "level_pct": 3.0,
+     "worst_pct": 9.729,
+     "homes_above": 70
+    },
+    "15": {
+     "level_pct": 0.4,
+     "worst_pct": 11.029,
+     "homes_above": 70
+    },
+    "17": {
+     "level_pct": 2.0,
+     "worst_pct": 9.26,
+     "homes_above": 70
+    },
+    "19": {
+     "level_pct": 1.761,
+     "worst_pct": 10.259,
+     "homes_above": 70
+    },
+    "21": {
+     "level_pct": 0.3,
+     "worst_pct": 11.265,
+     "homes_above": 70
+    },
+    "23": {
+     "level_pct": 1.408,
+     "worst_pct": 4.91,
+     "homes_above": 70
+    },
+    "25": {
+     "level_pct": 1.274,
+     "worst_pct": 5.317,
+     "homes_above": 70
+    },
+    "27": {
+     "level_pct": 0.2,
+     "worst_pct": 5.724,
+     "homes_above": 70
+    },
+    "29": {
+     "level_pct": 1.061,
+     "worst_pct": 6.133,
+     "homes_above": 70
+    },
+    "31": {
+     "level_pct": 0.975,
+     "worst_pct": 6.543,
+     "homes_above": 70
+    },
+    "33": {
+     "level_pct": 0.2,
+     "worst_pct": 6.953,
+     "homes_above": 70
+    }
+   },
+   "homes_above_thd_8": 70
+  }
+ },
+ "B2": {
+  "4kWp_datasheet_summation": {
+   "thd_max_pct": 0.59,
+   "thd_mean_pct": 0.4,
+   "worst_h_pct": {
+    "3": 0.302,
+    "5": 0.167,
+    "7": 0.223,
+    "9": 0.28,
+    "11": 0.087,
+    "13": 0.102,
+    "15": 0.118,
+    "17": 0.1,
+    "19": 0.111,
+    "21": 0.123,
+    "23": 0.054,
+    "25": 0.058,
+    "27": 0.063,
+    "29": 0.068,
+    "31": 0.072,
+    "33": 0.077
+   },
+   "above_compatibility": {},
+   "homes_above_thd_8": 0
+  },
+  "4kWp_datasheet_arithmetic": {
+   "thd_max_pct": 1.94,
+   "thd_mean_pct": 1.37,
+   "worst_h_pct": {
+    "3": 0.302,
+    "5": 0.443,
+    "7": 0.593,
+    "9": 0.748,
+    "11": 0.452,
+    "13": 0.531,
+    "15": 0.61,
+    "17": 0.517,
+    "19": 0.577,
+    "21": 0.637,
+    "23": 0.279,
+    "25": 0.303,
+    "27": 0.327,
+    "29": 0.351,
+    "31": 0.375,
+    "33": 0.399
+   },
+   "above_compatibility": {
+    "15": {
+     "level_pct": 0.4,
+     "worst_pct": 0.61,
+     "homes_above": 46
+    },
+    "21": {
+     "level_pct": 0.3,
+     "worst_pct": 0.637,
+     "homes_above": 70
+    },
+    "27": {
+     "level_pct": 0.2,
+     "worst_pct": 0.327,
+     "homes_above": 53
+    },
+    "33": {
+     "level_pct": 0.2,
+     "worst_pct": 0.399,
+     "homes_above": 65
+    }
+   },
+   "homes_above_thd_8": 0
+  },
+  "4kWp_limit_summation": {
+   "thd_max_pct": 1.8,
+   "thd_mean_pct": 1.24,
+   "worst_h_pct": {
+    "3": 0.928,
+    "5": 0.511,
+    "7": 0.684,
+    "9": 0.861,
+    "11": 0.268,
+    "13": 0.314,
+    "15": 0.361,
+    "17": 0.306,
+    "19": 0.341,
+    "21": 0.377,
+    "23": 0.165,
+    "25": 0.179,
+    "27": 0.193,
+    "29": 0.208,
+    "31": 0.222,
+    "33": 0.236
+   },
+   "above_compatibility": {
+    "21": {
+     "level_pct": 0.3,
+     "worst_pct": 0.377,
+     "homes_above": 15
+    },
+    "33": {
+     "level_pct": 0.2,
+     "worst_pct": 0.236,
+     "homes_above": 11
+    }
+   },
+   "homes_above_thd_8": 0
+  },
+  "4kWp_limit_arithmetic": {
+   "thd_max_pct": 5.96,
+   "thd_mean_pct": 4.21,
+   "worst_h_pct": {
+    "3": 0.928,
+    "5": 1.361,
+    "7": 1.822,
+    "9": 2.297,
+    "11": 1.389,
+    "13": 1.631,
+    "15": 1.875,
+    "17": 1.589,
+    "19": 1.773,
+    "21": 1.957,
+    "23": 0.856,
+    "25": 0.93,
+    "27": 1.004,
+    "29": 1.078,
+    "31": 1.151,
+    "33": 1.225
+   },
+   "above_compatibility": {
+    "9": {
+     "level_pct": 1.5,
+     "worst_pct": 2.297,
+     "homes_above": 46
+    },
+    "15": {
+     "level_pct": 0.4,
+     "worst_pct": 1.875,
+     "homes_above": 70
+    },
+    "19": {
+     "level_pct": 1.761,
+     "worst_pct": 1.773,
+     "homes_above": 1
+    },
+    "21": {
+     "level_pct": 0.3,
+     "worst_pct": 1.957,
+     "homes_above": 70
+    },
+    "27": {
+     "level_pct": 0.2,
+     "worst_pct": 1.004,
+     "homes_above": 70
+    },
+    "29": {
+     "level_pct": 1.061,
+     "worst_pct": 1.078,
+     "homes_above": 1
+    },
+    "31": {
+     "level_pct": 0.975,
+     "worst_pct": 1.151,
+     "homes_above": 12
+    },
+    "33": {
+     "level_pct": 0.2,
+     "worst_pct": 1.225,
+     "homes_above": 70
+    }
+   },
+   "homes_above_thd_8": 0
+  },
+  "8kWp_datasheet_summation": {
+   "thd_max_pct": 1.17,
+   "thd_mean_pct": 0.81,
+   "worst_h_pct": {
+    "3": 0.604,
+    "5": 0.333,
+    "7": 0.445,
+    "9": 0.561,
+    "11": 0.174,
+    "13": 0.205,
+    "15": 0.235,
+    "17": 0.199,
+    "19": 0.222,
+    "21": 0.245,
+    "23": 0.107,
+    "25": 0.117,
+    "27": 0.126,
+    "29": 0.135,
+    "31": 0.144,
+    "33": 0.154
+   },
+   "above_compatibility": {},
+   "homes_above_thd_8": 0
+  },
+  "8kWp_datasheet_arithmetic": {
+   "thd_max_pct": 3.88,
+   "thd_mean_pct": 2.74,
+   "worst_h_pct": {
+    "3": 0.604,
+    "5": 0.886,
+    "7": 1.187,
+    "9": 1.495,
+    "11": 0.904,
+    "13": 1.062,
+    "15": 1.221,
+    "17": 1.035,
+    "19": 1.154,
+    "21": 1.274,
+    "23": 0.558,
+    "25": 0.606,
+    "27": 0.654,
+    "29": 0.702,
+    "31": 0.75,
+    "33": 0.798
+   },
+   "above_compatibility": {
+    "15": {
+     "level_pct": 0.4,
+     "worst_pct": 1.221,
+     "homes_above": 70
+    },
+    "21": {
+     "level_pct": 0.3,
+     "worst_pct": 1.274,
+     "homes_above": 70
+    },
+    "27": {
+     "level_pct": 0.2,
+     "worst_pct": 0.654,
+     "homes_above": 70
+    },
+    "33": {
+     "level_pct": 0.2,
+     "worst_pct": 0.798,
+     "homes_above": 70
+    }
+   },
+   "homes_above_thd_8": 0
+  },
+  "8kWp_limit_summation": {
+   "thd_max_pct": 3.59,
+   "thd_mean_pct": 2.48,
+   "worst_h_pct": {
+    "3": 1.856,
+    "5": 1.023,
+    "7": 1.367,
+    "9": 1.722,
+    "11": 0.535,
+    "13": 0.628,
+    "15": 0.722,
+    "17": 0.612,
+    "19": 0.683,
+    "21": 0.754,
+    "23": 0.33,
+    "25": 0.358,
+    "27": 0.387,
+    "29": 0.415,
+    "31": 0.443,
+    "33": 0.472
+   },
+   "above_compatibility": {
+    "9": {
+     "level_pct": 1.5,
+     "worst_pct": 1.722,
+     "homes_above": 10
+    },
+    "15": {
+     "level_pct": 0.4,
+     "worst_pct": 0.722,
+     "homes_above": 55
+    },
+    "21": {
+     "level_pct": 0.3,
+     "worst_pct": 0.754,
+     "homes_above": 70
+    },
+    "27": {
+     "level_pct": 0.2,
+     "worst_pct": 0.387,
+     "homes_above": 63
+    },
+    "33": {
+     "level_pct": 0.2,
+     "worst_pct": 0.472,
+     "homes_above": 70
+    }
+   },
+   "homes_above_thd_8": 0
+  },
+  "8kWp_limit_arithmetic": {
+   "thd_max_pct": 11.92,
+   "thd_mean_pct": 8.42,
+   "worst_h_pct": {
+    "3": 1.856,
+    "5": 2.722,
+    "7": 3.645,
+    "9": 4.593,
+    "11": 2.777,
+    "13": 3.262,
+    "15": 3.749,
+    "17": 3.178,
+    "19": 3.545,
+    "21": 3.913,
+    "23": 1.713,
+    "25": 1.86,
+    "27": 2.007,
+    "29": 2.155,
+    "31": 2.303,
+    "33": 2.451
+   },
+   "above_compatibility": {
+    "9": {
+     "level_pct": 1.5,
+     "worst_pct": 4.593,
+     "homes_above": 70
+    },
+    "13": {
+     "level_pct": 3.0,
+     "worst_pct": 3.262,
+     "homes_above": 3
+    },
+    "15": {
+     "level_pct": 0.4,
+     "worst_pct": 3.749,
+     "homes_above": 70
+    },
+    "17": {
+     "level_pct": 2.0,
+     "worst_pct": 3.178,
+     "homes_above": 49
+    },
+    "19": {
+     "level_pct": 1.761,
+     "worst_pct": 3.545,
+     "homes_above": 66
+    },
+    "21": {
+     "level_pct": 0.3,
+     "worst_pct": 3.913,
+     "homes_above": 70
+    },
+    "23": {
+     "level_pct": 1.408,
+     "worst_pct": 1.713,
+     "homes_above": 15
+    },
+    "25": {
+     "level_pct": 1.274,
+     "worst_pct": 1.86,
+     "homes_above": 41
+    },
+    "27": {
+     "level_pct": 0.2,
+     "worst_pct": 2.007,
+     "homes_above": 70
+    },
+    "29": {
+     "level_pct": 1.061,
+     "worst_pct": 2.155,
+     "homes_above": 67
+    },
+    "31": {
+     "level_pct": 0.975,
+     "worst_pct": 2.303,
+     "homes_above": 70
+    },
+    "33": {
+     "level_pct": 0.2,
+     "worst_pct": 2.451,
+     "homes_above": 70
+    }
+   },
+   "homes_above_thd_8": 42
+  },
+  "16kWp_datasheet_summation": {
+   "thd_max_pct": 2.34,
+   "thd_mean_pct": 1.61,
+   "worst_h_pct": {
+    "3": 1.209,
+    "5": 0.666,
+    "7": 0.89,
+    "9": 1.121,
+    "11": 0.348,
+    "13": 0.409,
+    "15": 0.47,
+    "17": 0.399,
+    "19": 0.445,
+    "21": 0.491,
+    "23": 0.215,
+    "25": 0.233,
+    "27": 0.252,
+    "29": 0.27,
+    "31": 0.289,
+    "33": 0.307
+   },
+   "above_compatibility": {
+    "15": {
+     "level_pct": 0.4,
+     "worst_pct": 0.47,
+     "homes_above": 11
+    },
+    "21": {
+     "level_pct": 0.3,
+     "worst_pct": 0.491,
+     "homes_above": 47
+    },
+    "27": {
+     "level_pct": 0.2,
+     "worst_pct": 0.252,
+     "homes_above": 15
+    },
+    "33": {
+     "level_pct": 0.2,
+     "worst_pct": 0.307,
+     "homes_above": 40
+    }
+   },
+   "homes_above_thd_8": 0
+  },
+  "16kWp_datasheet_arithmetic": {
+   "thd_max_pct": 7.76,
+   "thd_mean_pct": 5.48,
+   "worst_h_pct": {
+    "3": 1.209,
+    "5": 1.772,
+    "7": 2.373,
+    "9": 2.991,
+    "11": 1.808,
+    "13": 2.124,
+    "15": 2.441,
+    "17": 2.069,
+    "19": 2.309,
+    "21": 2.548,
+    "23": 1.115,
+    "25": 1.211,
+    "27": 1.307,
+    "29": 1.403,
+    "31": 1.499,
+    "33": 1.596
+   },
+   "above_compatibility": {
+    "9": {
+     "level_pct": 1.5,
+     "worst_pct": 2.991,
+     "homes_above": 65
+    },
+    "15": {
+     "level_pct": 0.4,
+     "worst_pct": 2.441,
+     "homes_above": 70
+    },
+    "17": {
+     "level_pct": 2.0,
+     "worst_pct": 2.069,
+     "homes_above": 2
+    },
+    "19": {
+     "level_pct": 1.761,
+     "worst_pct": 2.309,
+     "homes_above": 26
+    },
+    "21": {
+     "level_pct": 0.3,
+     "worst_pct": 2.548,
+     "homes_above": 70
+    },
+    "27": {
+     "level_pct": 0.2,
+     "worst_pct": 1.307,
+     "homes_above": 70
+    },
+    "29": {
+     "level_pct": 1.061,
+     "worst_pct": 1.403,
+     "homes_above": 26
+    },
+    "31": {
+     "level_pct": 0.975,
+     "worst_pct": 1.499,
+     "homes_above": 47
+    },
+    "33": {
+     "level_pct": 0.2,
+     "worst_pct": 1.596,
+     "homes_above": 70
+    }
+   },
+   "homes_above_thd_8": 0
+  },
+  "16kWp_limit_summation": {
+   "thd_max_pct": 7.19,
+   "thd_mean_pct": 4.95,
+   "worst_h_pct": {
+    "3": 3.712,
+    "5": 2.046,
+    "7": 2.735,
+    "9": 3.445,
+    "11": 1.07,
+    "13": 1.257,
+    "15": 1.444,
+    "17": 1.224,
+    "19": 1.366,
+    "21": 1.507,
+    "23": 0.66,
+    "25": 0.716,
+    "27": 0.773,
+    "29": 0.83,
+    "31": 0.887,
+    "33": 0.944
+   },
+   "above_compatibility": {
+    "9": {
+     "level_pct": 1.5,
+     "worst_pct": 3.445,
+     "homes_above": 70
+    },
+    "15": {
+     "level_pct": 0.4,
+     "worst_pct": 1.444,
+     "homes_above": 70
+    },
+    "21": {
+     "level_pct": 0.3,
+     "worst_pct": 1.507,
+     "homes_above": 70
+    },
+    "27": {
+     "level_pct": 0.2,
+     "worst_pct": 0.773,
+     "homes_above": 70
+    },
+    "33": {
+     "level_pct": 0.2,
+     "worst_pct": 0.944,
+     "homes_above": 70
+    }
+   },
+   "homes_above_thd_8": 0
+  },
+  "16kWp_limit_arithmetic": {
+   "thd_max_pct": 23.83,
+   "thd_mean_pct": 16.83,
+   "worst_h_pct": {
+    "3": 3.712,
+    "5": 5.443,
+    "7": 7.289,
+    "9": 9.186,
+    "11": 5.555,
+    "13": 6.524,
+    "15": 7.498,
+    "17": 6.356,
+    "19": 7.091,
+    "21": 7.826,
+    "23": 3.425,
+    "25": 3.72,
+    "27": 4.015,
+    "29": 4.31,
+    "31": 4.606,
+    "33": 4.901
+   },
+   "above_compatibility": {
+    "7": {
+     "level_pct": 5.0,
+     "worst_pct": 7.289,
+     "homes_above": 40
+    },
+    "9": {
+     "level_pct": 1.5,
+     "worst_pct": 9.186,
+     "homes_above": 70
+    },
+    "11": {
+     "level_pct": 3.5,
+     "worst_pct": 5.555,
+     "homes_above": 49
+    },
+    "13": {
+     "level_pct": 3.0,
+     "worst_pct": 6.524,
+     "homes_above": 70
+    },
+    "15": {
+     "level_pct": 0.4,
+     "worst_pct": 7.498,
+     "homes_above": 70
+    },
+    "17": {
+     "level_pct": 2.0,
+     "worst_pct": 6.356,
+     "homes_above": 70
+    },
+    "19": {
+     "level_pct": 1.761,
+     "worst_pct": 7.091,
+     "homes_above": 70
+    },
+    "21": {
+     "level_pct": 0.3,
+     "worst_pct": 7.826,
+     "homes_above": 70
+    },
+    "23": {
+     "level_pct": 1.408,
+     "worst_pct": 3.425,
+     "homes_above": 70
+    },
+    "25": {
+     "level_pct": 1.274,
+     "worst_pct": 3.72,
+     "homes_above": 70
+    },
+    "27": {
+     "level_pct": 0.2,
+     "worst_pct": 4.015,
+     "homes_above": 70
+    },
+    "29": {
+     "level_pct": 1.061,
+     "worst_pct": 4.31,
+     "homes_above": 70
+    },
+    "31": {
+     "level_pct": 0.975,
+     "worst_pct": 4.606,
+     "homes_above": 70
+    },
+    "33": {
+     "level_pct": 0.2,
+     "worst_pct": 4.901,
+     "homes_above": 70
+    }
+   },
+   "homes_above_thd_8": 70
+  }
+ }
+}

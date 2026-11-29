@@ -1,0 +1,29 @@
+WKS_sun_e0_m1_n0.5|../Demo/hd90_proto_week.py --net B2 --safe 1 --start -1 --every 0 --margin 1 --noise 0.5 --hist 4 --days 14 --save results/hd90/tables_safe/WKS_sun_e0_m1_n0.5.npz
+WKS_sun_e0_m1_n1.2|../Demo/hd90_proto_week.py --net B2 --safe 1 --start -1 --every 0 --margin 1 --noise 1.2 --hist 4 --days 14 --save results/hd90/tables_safe/WKS_sun_e0_m1_n1.2.npz
+WKS_sun_e0_m2_n0.5|../Demo/hd90_proto_week.py --net B2 --safe 1 --start -1 --every 0 --margin 2 --noise 0.5 --hist 4 --days 14 --save results/hd90/tables_safe/WKS_sun_e0_m2_n0.5.npz
+WKS_sun_e0_m2_n1.2|../Demo/hd90_proto_week.py --net B2 --safe 1 --start -1 --every 0 --margin 2 --noise 1.2 --hist 4 --days 14 --save results/hd90/tables_safe/WKS_sun_e0_m2_n1.2.npz
+WKS_sun_e1_m1_n0.5|../Demo/hd90_proto_week.py --net B2 --safe 1 --start -1 --every 1 --margin 1 --noise 0.5 --hist 4 --days 14 --save results/hd90/tables_safe/WKS_sun_e1_m1_n0.5.npz
+WKS_sun_e1_m1_n1.2|../Demo/hd90_proto_week.py --net B2 --safe 1 --start -1 --every 1 --margin 1 --noise 1.2 --hist 4 --days 14 --save results/hd90/tables_safe/WKS_sun_e1_m1_n1.2.npz
+WKS_sun_e1_m2_n0.5|../Demo/hd90_proto_week.py --net B2 --safe 1 --start -1 --every 1 --margin 2 --noise 0.5 --hist 4 --days 14 --save results/hd90/tables_safe/WKS_sun_e1_m2_n0.5.npz
+WKS_sun_e1_m2_n1.2|../Demo/hd90_proto_week.py --net B2 --safe 1 --start -1 --every 1 --margin 2 --noise 1.2 --hist 4 --days 14 --save results/hd90/tables_safe/WKS_sun_e1_m2_n1.2.npz
+WKS_jan_e0_m1_n0.5|../Demo/hd90_proto_week.py --net B2 --safe 1 --start 0 --every 0 --margin 1 --noise 0.5 --hist 4 --days 14 --save results/hd90/tables_safe/WKS_jan_e0_m1_n0.5.npz
+WKS_jan_e0_m1_n1.2|../Demo/hd90_proto_week.py --net B2 --safe 1 --start 0 --every 0 --margin 1 --noise 1.2 --hist 4 --days 14 --save results/hd90/tables_safe/WKS_jan_e0_m1_n1.2.npz
+WKS_jan_e0_m2_n0.5|../Demo/hd90_proto_week.py --net B2 --safe 1 --start 0 --every 0 --margin 2 --noise 0.5 --hist 4 --days 14 --save results/hd90/tables_safe/WKS_jan_e0_m2_n0.5.npz
+WKS_jan_e0_m2_n1.2|../Demo/hd90_proto_week.py --net B2 --safe 1 --start 0 --every 0 --margin 2 --noise 1.2 --hist 4 --days 14 --save results/hd90/tables_safe/WKS_jan_e0_m2_n1.2.npz
+WKS_jan_e1_m1_n0.5|../Demo/hd90_proto_week.py --net B2 --safe 1 --start 0 --every 1 --margin 1 --noise 0.5 --hist 4 --days 14 --save results/hd90/tables_safe/WKS_jan_e1_m1_n0.5.npz
+WKS_jan_e1_m1_n1.2|../Demo/hd90_proto_week.py --net B2 --safe 1 --start 0 --every 1 --margin 1 --noise 1.2 --hist 4 --days 14 --save results/hd90/tables_safe/WKS_jan_e1_m1_n1.2.npz
+WKS_jan_e1_m2_n0.5|../Demo/hd90_proto_week.py --net B2 --safe 1 --start 0 --every 1 --margin 2 --noise 0.5 --hist 4 --days 14 --save results/hd90/tables_safe/WKS_jan_e1_m2_n0.5.npz
+WKS_jan_e1_m2_n1.2|../Demo/hd90_proto_week.py --net B2 --safe 1 --start 0 --every 1 --margin 2 --noise 1.2 --hist 4 --days 14 --save results/hd90/tables_safe/WKS_jan_e1_m2_n1.2.npz
+PRS_e0_clear_n0.5|../Demo/hd90_proto_b1.py --net B2 --every 0 --day clear --hist 4 --noise 0.5 --margin 1 --table causal --safe 1
+PRS_e0_clear_n1.2|../Demo/hd90_proto_b1.py --net B2 --every 0 --day clear --hist 4 --noise 1.2 --margin 1 --table causal --safe 1
+PRS_e1_clear_n0.5|../Demo/hd90_proto_b1.py --net B2 --every 1 --day clear --hist 4 --noise 0.5 --margin 1 --table causal --safe 1
+PRS_e1_clear_n1.2|../Demo/hd90_proto_b1.py --net B2 --every 1 --day clear --hist 4 --noise 1.2 --margin 1 --table causal --safe 1
+FIN_EMT_16_long|../EMT/hd90_emt.py --kw 16 --dur 30 S2a S2b
+CL_base_all|hd90_closed_loop.py 
+CL_noise12_all|hd90_closed_loop.py  --vnoise 1.2 --learn_noise 1.2
+CL_delay_all|hd90_closed_loop.py  --delay 1
+CL_noise12_delay_all|hd90_closed_loop.py  --vnoise 1.2 --learn_noise 1.2 --delay 1
+CL_base_half1|hd90_closed_loop.py --adopt 0.5 --seed 1
+CL_noise12_half1|hd90_closed_loop.py --adopt 0.5 --seed 1 --vnoise 1.2 --learn_noise 1.2
+CL_delay_half1|hd90_closed_loop.py --adopt 0.5 --seed 1 --delay 1
+CL_noise12_delay_half1|hd90_closed_loop.py --adopt 0.5 --seed 1 --vnoise 1.2 --learn_noise 1.2 --delay 1

@@ -1,0 +1,9 @@
+PA_PAS_B2A_half1|hd90_pkgA_commission.py --case B2A --mode passive --noise 0.5 --days 7 28 --adopt 0.5 --seed 1
+PA_PAS_B2A_half2|hd90_pkgA_commission.py --case B2A --mode passive --noise 0.5 --days 7 28 --adopt 0.5 --seed 2
+PA_PAS_B2A_half3|hd90_pkgA_commission.py --case B2A --mode passive --noise 0.5 --days 7 28 --adopt 0.5 --seed 3
+PA_PAS_B2B_half1|hd90_pkgA_commission.py --case B2B --mode passive --noise 0.5 --days 7 28 --adopt 0.5 --seed 1
+PA_PAS_B2B_half2|hd90_pkgA_commission.py --case B2B --mode passive --noise 0.5 --days 7 28 --adopt 0.5 --seed 2
+PA_PAS_B2B_half3|hd90_pkgA_commission.py --case B2B --mode passive --noise 0.5 --days 7 28 --adopt 0.5 --seed 3
+PA_PAS_B2B_all|hd90_pkgA_commission.py --case B2B --mode passive --noise 0.5 --days 7 28
+PA_PAS_B1B_all|hd90_pkgA_commission.py --case B1B --mode passive --noise 0.5 --days 7 28
+PA_PAS_B1B_half1|hd90_pkgA_commission.py --case B1B --mode passive --noise 0.5 --days 7 28 --adopt 0.5 --seed 1

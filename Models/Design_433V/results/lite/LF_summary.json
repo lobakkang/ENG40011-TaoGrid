@@ -1,0 +1,1965 @@
+{
+ "cases": [
+  {
+   "file": "LF_B1_16_all0",
+   "net": "B1",
+   "kw": 16.0,
+   "adopt": 1.0,
+   "seed": 0,
+   "link_up": {
+    "uv_h": 0.0,
+    "ov_h": 0.0,
+    "overload_h": 0.0,
+    "pv_delivered_MWh": 1121.09
+   },
+   "rules": {
+    "ldc": {
+     "worst_start_h": 17,
+     "out_h": 7.5,
+     "uv_h": 7.5,
+     "ov_h": 0.0,
+     "days": 30,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 214.89,
+     "vmax_V": 249.08,
+     "sum_out_h": 8.0,
+     "pv_MWh": {
+      "8": 371.65,
+      "11": 393.27,
+      "14": 332.8,
+      "17": 49.71
+     },
+     "ref_out_h": 0.0
+    },
+    "hold": {
+     "worst_start_h": 14,
+     "out_h": 7.75,
+     "uv_h": 7.75,
+     "ov_h": 0.0,
+     "days": 28,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 209.05,
+     "vmax_V": 252.5,
+     "sum_out_h": 12.25,
+     "pv_MWh": {
+      "8": 352.86,
+      "11": 417.69,
+      "14": 348.49,
+      "17": 44.25
+     },
+     "ref_out_h": 0.0
+    },
+    "return": {
+     "worst_start_h": 17,
+     "out_h": 18.0,
+     "uv_h": 0.0,
+     "ov_h": 18.0,
+     "days": 72,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 226.52,
+     "vmax_V": 252.5,
+     "sum_out_h": 23.75,
+     "pv_MWh": {
+      "8": 134.96,
+      "11": 165.19,
+      "14": 162.6,
+      "17": 33.64
+     },
+     "ref_out_h": 0.0
+    },
+    "neutral": {
+     "worst_start_h": 17,
+     "out_h": 18.0,
+     "uv_h": 0.0,
+     "ov_h": 18.0,
+     "days": 72,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 226.52,
+     "vmax_V": 252.5,
+     "sum_out_h": 29.25,
+     "pv_MWh": {
+      "8": 80.34,
+      "11": 84.53,
+      "14": 82.86,
+      "17": 18.68
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_ldc": {
+     "worst_start_h": 17,
+     "out_h": 7.5,
+     "uv_h": 7.5,
+     "ov_h": 0.0,
+     "days": 30,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 215.3,
+     "vmax_V": 244.59,
+     "sum_out_h": 7.5,
+     "pv_MWh": {
+      "8": 45.23,
+      "11": 47.59,
+      "14": 54.11,
+      "17": 16.42
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_return": {
+     "worst_start_h": 17,
+     "out_h": 18.25,
+     "uv_h": 0.0,
+     "ov_h": 18.25,
+     "days": 73,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 216.31,
+     "vmax_V": 252.56,
+     "sum_out_h": 19.5,
+     "pv_MWh": {
+      "8": 30.45,
+      "11": 32.85,
+      "14": 38.45,
+      "17": 13.43
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_hold": {
+     "worst_start_h": 14,
+     "out_h": 62.0,
+     "uv_h": 62.0,
+     "ov_h": 0.0,
+     "days": 164,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 206.98,
+     "vmax_V": 252.56,
+     "sum_out_h": 67.25,
+     "pv_MWh": {
+      "8": 44.88,
+      "11": 47.59,
+      "14": 54.1,
+      "17": 16.09
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_ldc12s": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 219.41,
+     "vmax_V": 247.37,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 45.23,
+      "11": 47.59,
+      "14": 54.11,
+      "17": 16.42
+     },
+     "ref_out_h": 0.0
+    }
+   },
+   "starts": [
+    8,
+    11,
+    14,
+    17
+   ]
+  },
+  {
+   "file": "LF_B1_16_half1",
+   "net": "B1",
+   "kw": 16.0,
+   "adopt": 0.5,
+   "seed": 1,
+   "link_up": {
+    "uv_h": 0.0,
+    "ov_h": 0.0,
+    "overload_h": 0.0,
+    "pv_delivered_MWh": 709.845
+   },
+   "rules": {
+    "ldc": {
+     "worst_start_h": 8,
+     "out_h": 223.0,
+     "uv_h": 223.0,
+     "ov_h": 0.0,
+     "days": 338,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 204.6,
+     "vmax_V": 248.73,
+     "sum_out_h": 464.0,
+     "pv_MWh": {
+      "8": 199.46,
+      "11": 212.19,
+      "14": 176.0,
+      "17": 24.86
+     },
+     "ref_out_h": 0.0
+    },
+    "hold": {
+     "worst_start_h": 14,
+     "out_h": 36.0,
+     "uv_h": 36.0,
+     "ov_h": 0.0,
+     "days": 99,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 203.38,
+     "vmax_V": 252.68,
+     "sum_out_h": 79.25,
+     "pv_MWh": {
+      "8": 173.24,
+      "11": 210.29,
+      "14": 174.36,
+      "17": 20.65
+     },
+     "ref_out_h": 0.0
+    },
+    "return": {
+     "worst_start_h": 11,
+     "out_h": 52.75,
+     "uv_h": 12.75,
+     "ov_h": 40.0,
+     "days": 134,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 213.36,
+     "vmax_V": 253.64,
+     "sum_out_h": 109.0,
+     "pv_MWh": {
+      "8": 73.63,
+      "11": 94.29,
+      "14": 90.16,
+      "17": 16.13
+     },
+     "ref_out_h": 0.0
+    },
+    "neutral": {
+     "worst_start_h": 8,
+     "out_h": 40.25,
+     "uv_h": 0.0,
+     "ov_h": 40.25,
+     "days": 84,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 226.52,
+     "vmax_V": 253.64,
+     "sum_out_h": 111.0,
+     "pv_MWh": {
+      "8": 53.12,
+      "11": 56.73,
+      "14": 54.66,
+      "17": 11.41
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_ldc": {
+     "worst_start_h": 17,
+     "out_h": 7.5,
+     "uv_h": 7.5,
+     "ov_h": 0.0,
+     "days": 30,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 215.3,
+     "vmax_V": 244.59,
+     "sum_out_h": 7.5,
+     "pv_MWh": {
+      "8": 25.23,
+      "11": 25.77,
+      "14": 28.91,
+      "17": 8.42
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_return": {
+     "worst_start_h": 8,
+     "out_h": 31.75,
+     "uv_h": 0.0,
+     "ov_h": 31.75,
+     "days": 67,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 215.47,
+     "vmax_V": 254.18,
+     "sum_out_h": 98.5,
+     "pv_MWh": {
+      "8": 17.13,
+      "11": 18.32,
+      "14": 21.16,
+      "17": 6.71
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_hold": {
+     "worst_start_h": 14,
+     "out_h": 98.75,
+     "uv_h": 98.75,
+     "ov_h": 0.0,
+     "days": 219,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 205.31,
+     "vmax_V": 252.8,
+     "sum_out_h": 185.5,
+     "pv_MWh": {
+      "8": 24.87,
+      "11": 25.75,
+      "14": 28.9,
+      "17": 8.01
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_ldc12s": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 216.83,
+     "vmax_V": 247.37,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 25.23,
+      "11": 25.77,
+      "14": 28.91,
+      "17": 8.42
+     },
+     "ref_out_h": 0.0
+    }
+   },
+   "starts": [
+    8,
+    11,
+    14,
+    17
+   ]
+  },
+  {
+   "file": "LF_B1_16_half2",
+   "net": "B1",
+   "kw": 16.0,
+   "adopt": 0.5,
+   "seed": 2,
+   "link_up": {
+    "uv_h": 0.0,
+    "ov_h": 0.0,
+    "overload_h": 0.0,
+    "pv_delivered_MWh": 754.975
+   },
+   "rules": {
+    "ldc": {
+     "worst_start_h": 8,
+     "out_h": 34.75,
+     "uv_h": 34.75,
+     "ov_h": 0.0,
+     "days": 123,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 207.97,
+     "vmax_V": 249.03,
+     "sum_out_h": 89.25,
+     "pv_MWh": {
+      "8": 197.42,
+      "11": 209.26,
+      "14": 174.12,
+      "17": 24.86
+     },
+     "ref_out_h": 0.0
+    },
+    "hold": {
+     "worst_start_h": 14,
+     "out_h": 21.75,
+     "uv_h": 21.75,
+     "ov_h": 0.0,
+     "days": 73,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 209.62,
+     "vmax_V": 252.65,
+     "sum_out_h": 33.0,
+     "pv_MWh": {
+      "8": 170.63,
+      "11": 211.1,
+      "14": 174.73,
+      "17": 20.98
+     },
+     "ref_out_h": 0.0
+    },
+    "return": {
+     "worst_start_h": 11,
+     "out_h": 35.0,
+     "uv_h": 0.0,
+     "ov_h": 35.0,
+     "days": 96,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 221.39,
+     "vmax_V": 253.81,
+     "sum_out_h": 74.0,
+     "pv_MWh": {
+      "8": 76.72,
+      "11": 96.93,
+      "14": 93.34,
+      "17": 16.8
+     },
+     "ref_out_h": 0.0
+    },
+    "neutral": {
+     "worst_start_h": 11,
+     "out_h": 35.0,
+     "uv_h": 0.0,
+     "ov_h": 35.0,
+     "days": 96,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 226.52,
+     "vmax_V": 254.23,
+     "sum_out_h": 94.5,
+     "pv_MWh": {
+      "8": 55.46,
+      "11": 58.59,
+      "14": 56.63,
+      "17": 11.8
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_ldc": {
+     "worst_start_h": 17,
+     "out_h": 7.5,
+     "uv_h": 7.5,
+     "ov_h": 0.0,
+     "days": 30,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 215.3,
+     "vmax_V": 244.59,
+     "sum_out_h": 7.5,
+     "pv_MWh": {
+      "8": 24.16,
+      "11": 25.6,
+      "14": 29.67,
+      "17": 8.79
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_return": {
+     "worst_start_h": 17,
+     "out_h": 18.75,
+     "uv_h": 0.0,
+     "ov_h": 18.75,
+     "days": 75,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 215.42,
+     "vmax_V": 254.58,
+     "sum_out_h": 62.75,
+     "pv_MWh": {
+      "8": 16.64,
+      "11": 18.25,
+      "14": 21.96,
+      "17": 7.08
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_hold": {
+     "worst_start_h": 14,
+     "out_h": 87.0,
+     "uv_h": 86.5,
+     "ov_h": 0.5,
+     "days": 218,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 207.15,
+     "vmax_V": 252.65,
+     "sum_out_h": 121.0,
+     "pv_MWh": {
+      "8": 23.23,
+      "11": 25.52,
+      "14": 29.54,
+      "17": 8.23
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_ldc12s": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 217.38,
+     "vmax_V": 247.37,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 24.16,
+      "11": 25.6,
+      "14": 29.67,
+      "17": 8.79
+     },
+     "ref_out_h": 0.0
+    }
+   },
+   "starts": [
+    8,
+    11,
+    14,
+    17
+   ]
+  },
+  {
+   "file": "LF_B1_16_half3",
+   "net": "B1",
+   "kw": 16.0,
+   "adopt": 0.5,
+   "seed": 3,
+   "link_up": {
+    "uv_h": 0.0,
+    "ov_h": 0.0,
+    "overload_h": 0.0,
+    "pv_delivered_MWh": 722.744
+   },
+   "rules": {
+    "ldc": {
+     "worst_start_h": 14,
+     "out_h": 230.5,
+     "uv_h": 230.5,
+     "ov_h": 0.0,
+     "days": 284,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 200.03,
+     "vmax_V": 251.31,
+     "sum_out_h": 654.75,
+     "pv_MWh": {
+      "8": 194.66,
+      "11": 206.83,
+      "14": 172.32,
+      "17": 24.85
+     },
+     "ref_out_h": 0.0
+    },
+    "hold": {
+     "worst_start_h": 14,
+     "out_h": 308.75,
+     "uv_h": 308.75,
+     "ov_h": 0.0,
+     "days": 281,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 197.84,
+     "vmax_V": 252.85,
+     "sum_out_h": 588.0,
+     "pv_MWh": {
+      "8": 181.4,
+      "11": 207.53,
+      "14": 173.76,
+      "17": 21.78
+     },
+     "ref_out_h": 0.0
+    },
+    "return": {
+     "worst_start_h": 11,
+     "out_h": 92.0,
+     "uv_h": 1.5,
+     "ov_h": 90.5,
+     "days": 221,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 207.03,
+     "vmax_V": 255.11,
+     "sum_out_h": 221.0,
+     "pv_MWh": {
+      "8": 76.84,
+      "11": 93.28,
+      "14": 89.98,
+      "17": 17.22
+     },
+     "ref_out_h": 0.0
+    },
+    "neutral": {
+     "worst_start_h": 8,
+     "out_h": 133.5,
+     "uv_h": 0.0,
+     "ov_h": 133.5,
+     "days": 297,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 226.52,
+     "vmax_V": 255.11,
+     "sum_out_h": 318.25,
+     "pv_MWh": {
+      "8": 52.68,
+      "11": 55.88,
+      "14": 53.33,
+      "17": 11.03
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_ldc": {
+     "worst_start_h": 17,
+     "out_h": 7.5,
+     "uv_h": 7.5,
+     "ov_h": 0.0,
+     "days": 30,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 215.3,
+     "vmax_V": 244.59,
+     "sum_out_h": 7.5,
+     "pv_MWh": {
+      "8": 23.13,
+      "11": 24.11,
+      "14": 26.18,
+      "17": 7.98
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_return": {
+     "worst_start_h": 11,
+     "out_h": 52.5,
+     "uv_h": 30.5,
+     "ov_h": 22.0,
+     "days": 116,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 205.91,
+     "vmax_V": 254.88,
+     "sum_out_h": 163.5,
+     "pv_MWh": {
+      "8": 15.57,
+      "11": 16.79,
+      "14": 18.83,
+      "17": 6.38
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_hold": {
+     "worst_start_h": 14,
+     "out_h": 229.0,
+     "uv_h": 229.0,
+     "ov_h": 0.0,
+     "days": 308,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 202.21,
+     "vmax_V": 253.05,
+     "sum_out_h": 476.5,
+     "pv_MWh": {
+      "8": 22.88,
+      "11": 24.08,
+      "14": 26.17,
+      "17": 7.64
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_ldc12s": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 216.48,
+     "vmax_V": 247.37,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 23.13,
+      "11": 24.11,
+      "14": 26.18,
+      "17": 7.98
+     },
+     "ref_out_h": 0.0
+    }
+   },
+   "starts": [
+    8,
+    11,
+    14,
+    17
+   ]
+  },
+  {
+   "file": "LF_B1_8_all0",
+   "net": "B1",
+   "kw": 8.0,
+   "adopt": 1.0,
+   "seed": 0,
+   "link_up": {
+    "uv_h": 0.0,
+    "ov_h": 0.0,
+    "overload_h": 0.0,
+    "pv_delivered_MWh": 832.639
+   },
+   "rules": {
+    "ldc": {
+     "worst_start_h": 17,
+     "out_h": 7.5,
+     "uv_h": 7.5,
+     "ov_h": 0.0,
+     "days": 30,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 212.71,
+     "vmax_V": 249.15,
+     "sum_out_h": 9.0,
+     "pv_MWh": {
+      "8": 304.63,
+      "11": 371.48,
+      "14": 245.32,
+      "17": 24.86
+     },
+     "ref_out_h": 0.0
+    },
+    "hold": {
+     "worst_start_h": 14,
+     "out_h": 11.75,
+     "uv_h": 11.75,
+     "ov_h": 0.0,
+     "days": 37,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 211.06,
+     "vmax_V": 252.67,
+     "sum_out_h": 17.0,
+     "pv_MWh": {
+      "8": 218.66,
+      "11": 382.84,
+      "14": 245.73,
+      "17": 19.12
+     },
+     "ref_out_h": 0.0
+    },
+    "return": {
+     "worst_start_h": 17,
+     "out_h": 19.25,
+     "uv_h": 0.0,
+     "ov_h": 19.25,
+     "days": 77,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 226.52,
+     "vmax_V": 252.89,
+     "sum_out_h": 26.5,
+     "pv_MWh": {
+      "8": 88.74,
+      "11": 151.99,
+      "14": 130.19,
+      "17": 15.57
+     },
+     "ref_out_h": 0.0
+    },
+    "neutral": {
+     "worst_start_h": 17,
+     "out_h": 19.25,
+     "uv_h": 0.0,
+     "ov_h": 19.25,
+     "days": 77,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 226.52,
+     "vmax_V": 253.36,
+     "sum_out_h": 32.0,
+     "pv_MWh": {
+      "8": 71.83,
+      "11": 81.81,
+      "14": 69.15,
+      "17": 12.31
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_ldc": {
+     "worst_start_h": 17,
+     "out_h": 7.5,
+     "uv_h": 7.5,
+     "ov_h": 0.0,
+     "days": 30,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 215.23,
+     "vmax_V": 244.59,
+     "sum_out_h": 7.75,
+     "pv_MWh": {
+      "8": 43.63,
+      "11": 47.3,
+      "14": 50.45,
+      "17": 12.91
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_return": {
+     "worst_start_h": 17,
+     "out_h": 20.0,
+     "uv_h": 0.0,
+     "ov_h": 20.0,
+     "days": 80,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 217.63,
+     "vmax_V": 253.27,
+     "sum_out_h": 27.5,
+     "pv_MWh": {
+      "8": 27.48,
+      "11": 32.28,
+      "14": 35.6,
+      "17": 9.52
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_hold": {
+     "worst_start_h": 14,
+     "out_h": 54.75,
+     "uv_h": 54.75,
+     "ov_h": 0.0,
+     "days": 134,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 206.8,
+     "vmax_V": 252.87,
+     "sum_out_h": 60.75,
+     "pv_MWh": {
+      "8": 42.6,
+      "11": 47.17,
+      "14": 50.36,
+      "17": 11.29
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_ldc12s": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 218.18,
+     "vmax_V": 247.37,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 43.63,
+      "11": 47.3,
+      "14": 50.45,
+      "17": 12.91
+     },
+     "ref_out_h": 0.0
+    }
+   },
+   "starts": [
+    8,
+    11,
+    14,
+    17
+   ]
+  },
+  {
+   "file": "LF_B1_8_half1",
+   "net": "B1",
+   "kw": 8.0,
+   "adopt": 0.5,
+   "seed": 1,
+   "link_up": {
+    "uv_h": 0.0,
+    "ov_h": 0.0,
+    "overload_h": 0.0,
+    "pv_delivered_MWh": 428.524
+   },
+   "rules": {
+    "ldc": {
+     "worst_start_h": 8,
+     "out_h": 173.5,
+     "uv_h": 173.5,
+     "ov_h": 0.0,
+     "days": 309,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 204.75,
+     "vmax_V": 248.71,
+     "sum_out_h": 338.5,
+     "pv_MWh": {
+      "8": 159.67,
+      "11": 198.47,
+      "14": 126.25,
+      "17": 12.43
+     },
+     "ref_out_h": 0.0
+    },
+    "hold": {
+     "worst_start_h": 17,
+     "out_h": 9.0,
+     "uv_h": 0.0,
+     "ov_h": 9.0,
+     "days": 36,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 209.32,
+     "vmax_V": 253.56,
+     "sum_out_h": 17.75,
+     "pv_MWh": {
+      "8": 104.41,
+      "11": 190.83,
+      "14": 121.06,
+      "17": 8.9
+     },
+     "ref_out_h": 0.0
+    },
+    "return": {
+     "worst_start_h": 11,
+     "out_h": 38.5,
+     "uv_h": 0.0,
+     "ov_h": 38.5,
+     "days": 95,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 216.93,
+     "vmax_V": 254.06,
+     "sum_out_h": 103.0,
+     "pv_MWh": {
+      "8": 52.13,
+      "11": 82.76,
+      "14": 66.56,
+      "17": 7.91
+     },
+     "ref_out_h": 0.0
+    },
+    "neutral": {
+     "worst_start_h": 11,
+     "out_h": 38.5,
+     "uv_h": 0.0,
+     "ov_h": 38.5,
+     "days": 95,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 226.52,
+     "vmax_V": 254.06,
+     "sum_out_h": 113.25,
+     "pv_MWh": {
+      "8": 46.43,
+      "11": 54.53,
+      "14": 44.15,
+      "17": 7.03
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_ldc": {
+     "worst_start_h": 17,
+     "out_h": 7.5,
+     "uv_h": 7.5,
+     "ov_h": 0.0,
+     "days": 30,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 215.3,
+     "vmax_V": 244.59,
+     "sum_out_h": 7.75,
+     "pv_MWh": {
+      "8": 24.12,
+      "11": 25.59,
+      "14": 26.71,
+      "17": 6.55
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_return": {
+     "worst_start_h": 8,
+     "out_h": 37.5,
+     "uv_h": 0.0,
+     "ov_h": 37.5,
+     "days": 88,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 219.56,
+     "vmax_V": 254.33,
+     "sum_out_h": 113.75,
+     "pv_MWh": {
+      "8": 15.5,
+      "11": 17.74,
+      "14": 19.05,
+      "17": 4.76
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_hold": {
+     "worst_start_h": 11,
+     "out_h": 11.5,
+     "uv_h": 11.5,
+     "ov_h": 0.0,
+     "days": 46,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 209.79,
+     "vmax_V": 253.83,
+     "sum_out_h": 35.5,
+     "pv_MWh": {
+      "8": 22.82,
+      "11": 25.46,
+      "14": 26.56,
+      "17": 5.3
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_ldc12s": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 216.83,
+     "vmax_V": 247.37,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 24.12,
+      "11": 25.59,
+      "14": 26.71,
+      "17": 6.55
+     },
+     "ref_out_h": 0.0
+    }
+   },
+   "starts": [
+    8,
+    11,
+    14,
+    17
+   ]
+  },
+  {
+   "file": "LF_B2_16_all0",
+   "net": "B2",
+   "kw": 16.0,
+   "adopt": 1.0,
+   "seed": 0,
+   "link_up": {
+    "uv_h": 0.0,
+    "ov_h": 0.0,
+    "overload_h": 0.0,
+    "pv_delivered_MWh": 1472.396
+   },
+   "rules": {
+    "ldc": {
+     "worst_start_h": 11,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 521.0,
+     "vmin_V": 225.33,
+     "vmax_V": 244.96,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 578.83,
+      "11": 681.93,
+      "14": 475.3,
+      "17": 49.73
+     },
+     "ref_out_h": 0.0
+    },
+    "hold": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 234.91,
+     "vmax_V": 251.36,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 326.46,
+      "11": 598.47,
+      "14": 434.07,
+      "17": 26.76
+     },
+     "ref_out_h": 0.0
+    },
+    "return": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 239.25,
+     "vmax_V": 251.52,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 149.75,
+      "11": 212.38,
+      "14": 183.36,
+      "17": 22.28
+     },
+     "ref_out_h": 0.0
+    },
+    "neutral": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 244.49,
+     "vmax_V": 251.52,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 129.16,
+      "11": 144.92,
+      "14": 118.54,
+      "17": 18.58
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_ldc": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 229.89,
+     "vmax_V": 244.03,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 45.51,
+      "11": 48.08,
+      "14": 54.46,
+      "17": 16.42
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_return": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 235.91,
+     "vmax_V": 250.87,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 23.03,
+      "11": 25.8,
+      "14": 29.88,
+      "17": 8.87
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_hold": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 234.19,
+     "vmax_V": 250.87,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 40.36,
+      "11": 47.63,
+      "14": 54.02,
+      "17": 10.71
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_ldc12s": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 230.56,
+     "vmax_V": 245.62,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 45.51,
+      "11": 48.08,
+      "14": 54.46,
+      "17": 16.42
+     },
+     "ref_out_h": 0.0
+    }
+   },
+   "starts": [
+    8,
+    11,
+    14,
+    17
+   ]
+  },
+  {
+   "file": "LF_B2_16_half1",
+   "net": "B2",
+   "kw": 16.0,
+   "adopt": 0.5,
+   "seed": 1,
+   "link_up": {
+    "uv_h": 0.0,
+    "ov_h": 0.0,
+    "overload_h": 0.0,
+    "pv_delivered_MWh": 869.529
+   },
+   "rules": {
+    "ldc": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 220.08,
+     "vmax_V": 244.0,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 289.41,
+      "11": 340.97,
+      "14": 237.65,
+      "17": 24.86
+     },
+     "ref_out_h": 0.0
+    },
+    "hold": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 231.9,
+     "vmax_V": 251.31,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 150.71,
+      "11": 313.08,
+      "14": 213.63,
+      "17": 12.0
+     },
+     "ref_out_h": 0.0
+    },
+    "return": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 233.44,
+     "vmax_V": 251.55,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 84.99,
+      "11": 123.94,
+      "14": 99.15,
+      "17": 10.97
+     },
+     "ref_out_h": 0.0
+    },
+    "neutral": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 243.73,
+     "vmax_V": 251.55,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 77.72,
+      "11": 88.76,
+      "14": 70.55,
+      "17": 10.13
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_ldc": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 229.73,
+     "vmax_V": 244.0,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 25.38,
+      "11": 26.1,
+      "14": 29.15,
+      "17": 8.42
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_return": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 231.82,
+     "vmax_V": 251.14,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 12.7,
+      "11": 14.2,
+      "14": 16.04,
+      "17": 4.33
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_hold": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 229.3,
+     "vmax_V": 251.14,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 19.87,
+      "11": 25.59,
+      "14": 28.48,
+      "17": 4.75
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_ldc12s": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 230.76,
+     "vmax_V": 245.62,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 25.38,
+      "11": 26.1,
+      "14": 29.15,
+      "17": 8.42
+     },
+     "ref_out_h": 0.0
+    }
+   },
+   "starts": [
+    8,
+    11,
+    14,
+    17
+   ]
+  },
+  {
+   "file": "LF_B2_16_half2",
+   "net": "B2",
+   "kw": 16.0,
+   "adopt": 0.5,
+   "seed": 2,
+   "link_up": {
+    "uv_h": 0.0,
+    "ov_h": 0.0,
+    "overload_h": 0.0,
+    "pv_delivered_MWh": 867.98
+   },
+   "rules": {
+    "ldc": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 221.48,
+     "vmax_V": 244.05,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 289.41,
+      "11": 340.97,
+      "14": 237.65,
+      "17": 24.86
+     },
+     "ref_out_h": 0.0
+    },
+    "hold": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 232.94,
+     "vmax_V": 251.32,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 165.03,
+      "11": 309.34,
+      "14": 213.64,
+      "17": 13.34
+     },
+     "ref_out_h": 0.0
+    },
+    "return": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 233.59,
+     "vmax_V": 251.55,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 87.61,
+      "11": 130.16,
+      "14": 105.26,
+      "17": 11.65
+     },
+     "ref_out_h": 0.0
+    },
+    "neutral": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 244.49,
+     "vmax_V": 251.55,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 78.97,
+      "11": 89.69,
+      "14": 71.27,
+      "17": 10.25
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_ldc": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 230.6,
+     "vmax_V": 244.05,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 24.36,
+      "11": 26.0,
+      "14": 30.0,
+      "17": 8.79
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_return": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 230.42,
+     "vmax_V": 251.17,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 12.32,
+      "11": 14.26,
+      "14": 16.73,
+      "17": 4.75
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_hold": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 229.62,
+     "vmax_V": 251.16,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 19.91,
+      "11": 24.09,
+      "14": 27.7,
+      "17": 5.47
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_ldc12s": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 232.02,
+     "vmax_V": 245.62,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 24.36,
+      "11": 26.0,
+      "14": 30.0,
+      "17": 8.79
+     },
+     "ref_out_h": 0.0
+    }
+   },
+   "starts": [
+    8,
+    11,
+    14,
+    17
+   ]
+  },
+  {
+   "file": "LF_B2_16_half3",
+   "net": "B2",
+   "kw": 16.0,
+   "adopt": 0.5,
+   "seed": 3,
+   "link_up": {
+    "uv_h": 0.0,
+    "ov_h": 0.0,
+    "overload_h": 0.0,
+    "pv_delivered_MWh": 869.864
+   },
+   "rules": {
+    "ldc": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 221.87,
+     "vmax_V": 244.13,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 289.41,
+      "11": 340.97,
+      "14": 237.65,
+      "17": 24.86
+     },
+     "ref_out_h": 0.0
+    },
+    "hold": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 230.33,
+     "vmax_V": 251.58,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 178.69,
+      "11": 323.31,
+      "14": 223.95,
+      "17": 13.13
+     },
+     "ref_out_h": 0.0
+    },
+    "return": {
+     "worst_start_h": 8,
+     "out_h": 6.25,
+     "uv_h": 0.0,
+     "ov_h": 6.25,
+     "days": 25,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 231.92,
+     "vmax_V": 252.17,
+     "sum_out_h": 6.25,
+     "pv_MWh": {
+      "8": 87.51,
+      "11": 128.07,
+      "14": 103.58,
+      "17": 11.4
+     },
+     "ref_out_h": 0.0
+    },
+    "neutral": {
+     "worst_start_h": 8,
+     "out_h": 6.25,
+     "uv_h": 0.0,
+     "ov_h": 6.25,
+     "days": 25,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 244.15,
+     "vmax_V": 252.17,
+     "sum_out_h": 6.25,
+     "pv_MWh": {
+      "8": 77.51,
+      "11": 88.25,
+      "14": 69.71,
+      "17": 9.96
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_ldc": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 230.03,
+     "vmax_V": 244.13,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 23.24,
+      "11": 24.24,
+      "14": 26.34,
+      "17": 7.98
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_return": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 230.5,
+     "vmax_V": 251.49,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 11.69,
+      "11": 13.33,
+      "14": 14.44,
+      "17": 4.19
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_hold": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 227.66,
+     "vmax_V": 251.16,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 19.84,
+      "11": 23.89,
+      "14": 25.95,
+      "17": 4.86
+     },
+     "ref_out_h": 0.0
+    },
+    "zero_ldc12s": {
+     "worst_start_h": 8,
+     "out_h": 0.0,
+     "uv_h": 0.0,
+     "ov_h": 0.0,
+     "days": 0,
+     "windows": 365,
+     "overload_h": 0.0,
+     "vmin_V": 230.89,
+     "vmax_V": 245.62,
+     "sum_out_h": 0.0,
+     "pv_MWh": {
+      "8": 23.24,
+      "11": 24.24,
+      "14": 26.34,
+      "17": 7.98
+     },
+     "ref_out_h": 0.0
+    }
+   },
+   "starts": [
+    8,
+    11,
+    14,
+    17
+   ]
+  }
+ ],
+ "rules": [
+  "ldc",
+  "hold",
+  "return",
+  "neutral",
+  "zero_ldc",
+  "zero_return",
+  "zero_hold",
+  "zero_ldc12s"
+ ],
+ "whole_year_final": {
+  "LYF_B1_12_all0": {
+   "net": "B1",
+   "kw": 12.0,
+   "adopt": 1.0,
+   "seed": 0,
+   "z": 0.12,
+   "mode": "spread1",
+   "ov_h": 7.5,
+   "uv_h": 0.0,
+   "overload_h": 0.0,
+   "vmax_V": 254.81,
+   "vmin_V": 218.68,
+   "pv_self_MWh": 133.7,
+   "pv_available_MWh": 1307.5,
+   "bad_times": [
+    "2025-01-06 05:45:00+08:00",
+    "2025-01-13 05:45:00+08:00",
+    "2025-01-27 05:45:00+08:00",
+    "2025-02-03 05:45:00+08:00",
+    "2025-02-10 05:45:00+08:00",
+    "2025-02-17 05:45:00+08:00"
+   ],
+   "runtime_s": 91.8
+  },
+  "LYF_B1_16_half3": {
+   "net": "B1",
+   "kw": 16.0,
+   "adopt": 0.5,
+   "seed": 3,
+   "z": 0.12,
+   "mode": "spread1",
+   "ov_h": 7.5,
+   "uv_h": 0.0,
+   "overload_h": 0.0,
+   "vmax_V": 254.81,
+   "vmin_V": 216.48,
+   "pv_self_MWh": 67.8,
+   "pv_available_MWh": 871.7,
+   "bad_times": [
+    "2025-01-06 05:45:00+08:00",
+    "2025-01-13 05:45:00+08:00",
+    "2025-01-27 05:45:00+08:00",
+    "2025-02-03 05:45:00+08:00",
+    "2025-02-10 05:45:00+08:00",
+    "2025-02-17 05:45:00+08:00"
+   ],
+   "runtime_s": 95.9
+  },
+  "LYF_B1_4_all0": {
+   "net": "B1",
+   "kw": 4.0,
+   "adopt": 1.0,
+   "seed": 0,
+   "z": 0.12,
+   "mode": "spread1",
+   "ov_h": 7.5,
+   "uv_h": 0.0,
+   "overload_h": 0.0,
+   "vmax_V": 254.81,
+   "vmin_V": 217.69,
+   "pv_self_MWh": 112.2,
+   "pv_available_MWh": 435.8,
+   "bad_times": [
+    "2025-01-06 05:45:00+08:00",
+    "2025-01-13 05:45:00+08:00",
+    "2025-01-27 05:45:00+08:00",
+    "2025-02-03 05:45:00+08:00",
+    "2025-02-10 05:45:00+08:00",
+    "2025-02-17 05:45:00+08:00"
+   ],
+   "runtime_s": 94.6
+  },
+  "LYF_B1_8_all0": {
+   "net": "B1",
+   "kw": 8.0,
+   "adopt": 1.0,
+   "seed": 0,
+   "z": 0.12,
+   "mode": "spread1",
+   "ov_h": 7.5,
+   "uv_h": 0.0,
+   "overload_h": 0.0,
+   "vmax_V": 254.81,
+   "vmin_V": 218.18,
+   "pv_self_MWh": 127.8,
+   "pv_available_MWh": 871.7,
+   "bad_times": [
+    "2025-01-06 05:45:00+08:00",
+    "2025-01-13 05:45:00+08:00",
+    "2025-01-27 05:45:00+08:00",
+    "2025-02-03 05:45:00+08:00",
+    "2025-02-10 05:45:00+08:00",
+    "2025-02-17 05:45:00+08:00"
+   ],
+   "runtime_s": 90.9
+  },
+  "LYF_B1_8_half1": {
+   "net": "B1",
+   "kw": 8.0,
+   "adopt": 0.5,
+   "seed": 1,
+   "z": 0.12,
+   "mode": "spread1",
+   "ov_h": 7.5,
+   "uv_h": 0.0,
+   "overload_h": 0.0,
+   "vmax_V": 254.81,
+   "vmin_V": 216.83,
+   "pv_self_MWh": 68.9,
+   "pv_available_MWh": 435.8,
+   "bad_times": [
+    "2025-01-06 05:45:00+08:00",
+    "2025-01-13 05:45:00+08:00",
+    "2025-01-27 05:45:00+08:00",
+    "2025-02-03 05:45:00+08:00",
+    "2025-02-10 05:45:00+08:00",
+    "2025-02-17 05:45:00+08:00"
+   ],
+   "runtime_s": 95.7
+  },
+  "LYF_B2_16_all0": {
+   "net": "B2",
+   "kw": 16.0,
+   "adopt": 1.0,
+   "seed": 0,
+   "z": 0.12,
+   "mode": "spread1",
+   "ov_h": 0.0,
+   "uv_h": 0.0,
+   "overload_h": 0.0,
+   "vmax_V": 250.34,
+   "vmin_V": 230.56,
+   "pv_self_MWh": 137.7,
+   "pv_available_MWh": 1743.4,
+   "bad_times": [],
+   "runtime_s": 85.1
+  },
+  "LYF_B2_16_half1": {
+   "net": "B2",
+   "kw": 16.0,
+   "adopt": 0.5,
+   "seed": 1,
+   "z": 0.12,
+   "mode": "spread1",
+   "ov_h": 0.0,
+   "uv_h": 0.0,
+   "overload_h": 0.0,
+   "vmax_V": 250.34,
+   "vmin_V": 230.76,
+   "pv_self_MWh": 74.9,
+   "pv_available_MWh": 871.7,
+   "bad_times": [],
+   "runtime_s": 85.8
+  },
+  "LYF_B2_8_all0": {
+   "net": "B2",
+   "kw": 8.0,
+   "adopt": 1.0,
+   "seed": 0,
+   "z": 0.12,
+   "mode": "spread1",
+   "ov_h": 0.0,
+   "uv_h": 0.0,
+   "overload_h": 0.0,
+   "vmax_V": 250.34,
+   "vmin_V": 230.31,
+   "pv_self_MWh": 128.0,
+   "pv_available_MWh": 871.7,
+   "bad_times": [],
+   "runtime_s": 83.2
+  },
+  "LY_spread112_B1_16_all0": {
+   "net": "B1",
+   "kw": 16.0,
+   "adopt": 1.0,
+   "seed": 0,
+   "z": 0.12,
+   "mode": "spread1",
+   "ov_h": 7.5,
+   "uv_h": 0.0,
+   "overload_h": 0.0,
+   "vmax_V": 254.81,
+   "vmin_V": 218.91,
+   "pv_self_MWh": 136.8,
+   "pv_available_MWh": 1743.4,
+   "bad_times": [
+    "2025-01-06 05:45:00+08:00",
+    "2025-01-13 05:45:00+08:00",
+    "2025-01-27 05:45:00+08:00",
+    "2025-02-03 05:45:00+08:00",
+    "2025-02-10 05:45:00+08:00",
+    "2025-02-17 05:45:00+08:00"
+   ],
+   "runtime_s": 140.0
+  },
+  "LY_spread112_B1_16_half2": {
+   "net": "B1",
+   "kw": 16.0,
+   "adopt": 0.5,
+   "seed": 2,
+   "z": 0.12,
+   "mode": "spread1",
+   "ov_h": 7.5,
+   "uv_h": 0.0,
+   "overload_h": 0.0,
+   "vmax_V": 254.81,
+   "vmin_V": 217.38,
+   "pv_self_MWh": 74.0,
+   "pv_available_MWh": 871.7,
+   "bad_times": [
+    "2025-01-06 05:45:00+08:00",
+    "2025-01-13 05:45:00+08:00",
+    "2025-01-27 05:45:00+08:00",
+    "2025-02-03 05:45:00+08:00",
+    "2025-02-10 05:45:00+08:00",
+    "2025-02-17 05:45:00+08:00"
+   ],
+   "runtime_s": 158.8
+  }
+ }
+}

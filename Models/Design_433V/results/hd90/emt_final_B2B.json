@@ -1,0 +1,603 @@
+{
+ "note": "The averaged-model EMT cases on the FINAL design (T63/T32/T33 rerun, 28 November 2026).",
+ "runs": {
+  "16kWp": {
+   "S1": {
+    "scenario": "S1",
+    "events": [
+     [
+      0.25,
+      "phase A one step up (+2.5 %)"
+     ],
+     [
+      0.55,
+      "phase A back"
+     ]
+    ],
+    "k_start": [
+     0.95,
+     0.95,
+     0.95
+    ],
+    "vmax_before": 250.1103576877166,
+    "vmax_after_step": 255.77740042771018,
+    "step_V": 5.667042739993576,
+    "pv_tripped": 0
+   },
+   "S2a": {
+    "scenario": "S2a",
+    "events": [
+     [
+      0.25,
+      "regulator bypass: ratio jumps to 1"
+     ]
+    ],
+    "k_start": [
+     0.95,
+     0.95,
+     0.95
+    ],
+    "vmax_peak": 262.39443961173777,
+    "time_above_252p5_s": 2.746,
+    "last_time_above_252p5": 2.9999999999996776,
+    "pv_tripped": 0
+   },
+   "S2b": {
+    "scenario": "S2b",
+    "events": [
+     [
+      0.25,
+      "regulator bypass: ratio jumps to 1"
+     ]
+    ],
+    "k_start": [
+     0.95,
+     0.95,
+     0.95
+    ],
+    "vmax_peak": 262.38356390400065,
+    "time_above_252p5_s": 1.526,
+    "last_time_above_252p5": 1.7800000000015441,
+    "pv_tripped": 0
+   },
+   "S3": {
+    "scenario": "S3",
+    "events": [
+     [
+      0.2,
+      "11 kV supply lost (upstream breaker opens)"
+     ],
+     [
+      0.25,
+      "loss detected: island breaker opens, relays to island group"
+     ],
+     [
+      0.3,
+      "grid-forming converter starts (soft start 50 ms)"
+     ]
+    ],
+    "interruption_s": 0.15499999999996905,
+    "vmin_settled": 230.42816643480245,
+    "vmax_settled": 240.21406182472916,
+    "vmax_transient": 241.25508635451018,
+    "f_settled_Hz": 49.775762700798325,
+    "load_kW": 66.74419211077962
+   },
+   "S4": {
+    "scenario": "S4",
+    "events": [
+     [
+      0.2,
+      "11 kV supply lost (upstream breaker opens)"
+     ],
+     [
+      0.25,
+      "loss detected: island breaker opens, relays to island group"
+     ],
+     [
+      0.3,
+      "grid-forming converter starts (soft start 50 ms)"
+     ],
+     [
+      1.0,
+      "phase-A-to-neutral fault (0.01 ohm) at the end of feeder 1"
+     ],
+     [
+      1.2024,
+      "F1 relay trip (island group, 379 A)"
+     ],
+     [
+      1.2514,
+      "F1 breaker open"
+     ]
+    ],
+    "relay_group": "island",
+    "trip_time_after_fault_s": 0.2024000000003252,
+    "healthy_feeders_tripped": 0,
+    "conv_peak_A": 430.1281218081041,
+    "vmax_during_fault_all_homes": 248.9277258100651,
+    "vmax_transient_after_clear": 243.10597596636583,
+    "vmin_healthy_feeders_after_clear": 234.86069239814762,
+    "vmax_healthy_feeders_after_clear": 239.44187911285982
+   },
+   "S4g": {
+    "scenario": "S4g",
+    "events": [
+     [
+      0.2,
+      "11 kV supply lost (upstream breaker opens)"
+     ],
+     [
+      0.25,
+      "loss detected: island breaker opens, relays to grid group"
+     ],
+     [
+      0.3,
+      "grid-forming converter starts (soft start 50 ms)"
+     ],
+     [
+      1.0,
+      "phase-A-to-neutral fault (0.01 ohm) at the end of feeder 1"
+     ],
+     [
+      1.3118,
+      "F1 relay trip (grid group, 379 A)"
+     ],
+     [
+      1.3587,
+      "F1 breaker open"
+     ]
+    ],
+    "relay_group": "grid",
+    "trip_time_after_fault_s": 0.3118000000005561,
+    "healthy_feeders_tripped": 0,
+    "conv_peak_A": 430.1281218081041,
+    "vmax_during_fault_all_homes": 249.44044215842914,
+    "vmax_transient_after_clear": 252.1731681613851,
+    "vmin_healthy_feeders_after_clear": 235.24537849339697,
+    "vmax_healthy_feeders_after_clear": 239.5051606326059
+   },
+   "S5": {
+    "scenario": "S5",
+    "events": [
+     [
+      0.2,
+      "11 kV supply lost (upstream breaker opens)"
+     ],
+     [
+      0.25,
+      "loss detected: island breaker opens, relays to island group"
+     ],
+     [
+      0.3,
+      "grid-forming converter starts (soft start 50 ms)"
+     ],
+     [
+      1.0,
+      "11 kV supply returns, 115 degrees out of phase"
+     ],
+     [
+      2.5853,
+      "synchronism check passed: 4-pole breaker closes (dtheta 8.0 deg, df 0.049 Hz)"
+     ],
+     [
+      2.7854,
+      "converter returns to standby"
+     ]
+    ],
+    "time_to_reclose_s": 1.585300000000644,
+    "source_current_peak_after_close_A": 606.0741246248161,
+    "vh_range_after_close": [
+     244.57088509049422,
+     249.624273858275
+    ]
+   },
+   "S6": {
+    "scenario": "S6",
+    "events": [
+     [
+      0.3,
+      "phase-A-to-neutral fault (0.01 ohm) at the end of feeder 1"
+     ],
+     [
+      0.3575,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.4039,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.404,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.4043,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.4047,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.604,
+      "F1 relay trip (grid group, 1815 A)"
+     ],
+     [
+      0.6473,
+      "5 inverters trip on voltage"
+     ],
+     [
+      0.6526,
+      "F1 breaker open"
+     ],
+     [
+      0.6528,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.6529,
+      "3 inverters trip on voltage"
+     ],
+     [
+      0.6541,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.6556,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.6567,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.7523,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.7851,
+      "3 inverters trip on voltage"
+     ],
+     [
+      0.8373,
+      "3 inverters trip on voltage"
+     ]
+    ],
+    "trip_time_after_fault_s": 0.3040499999999417,
+    "healthy_feeders_tripped": 0,
+    "F1_current_first_100ms_A": 1740.2831046393844,
+    "pv_tripped": 24,
+    "breaker_open_s": 0.6526499999999363,
+    "vinst_peak_after_open_V": 4492.431883678086,
+    "vrms_peak_after_open_V": 687.3431531860608,
+    "last_inverter_trip_after_open_s": 0.18469999999997966,
+    "inverter_bridge_limit_reached": true
+   }
+  },
+  "16kWp_30s": {
+   "S2a": {
+    "scenario": "S2a",
+    "events": [
+     [
+      0.25,
+      "regulator bypass: ratio jumps to 1"
+     ]
+    ],
+    "k_start": [
+     0.95,
+     0.95,
+     0.95
+    ],
+    "vmax_peak": 262.39443961173777,
+    "time_above_252p5_s": 29.746000000000002,
+    "last_time_above_252p5": 30.00000000043413,
+    "pv_tripped": 0
+   },
+   "S2b": {
+    "scenario": "S2b",
+    "events": [
+     [
+      0.25,
+      "regulator bypass: ratio jumps to 1"
+     ]
+    ],
+    "k_start": [
+     0.95,
+     0.95,
+     0.95
+    ],
+    "vmax_peak": 262.38356390400065,
+    "time_above_252p5_s": 1.526,
+    "last_time_above_252p5": 1.7800000000015441,
+    "pv_tripped": 0
+   }
+  },
+  "8kWp": {
+   "S1": {
+    "scenario": "S1",
+    "events": [
+     [
+      0.25,
+      "phase A one step up (+2.5 %)"
+     ],
+     [
+      0.55,
+      "phase A back"
+     ]
+    ],
+    "k_start": [
+     0.95,
+     0.95,
+     0.95
+    ],
+    "vmax_before": 250.1492487916692,
+    "vmax_after_step": 255.81713872625173,
+    "step_V": 5.667889934582519,
+    "pv_tripped": 0
+   },
+   "S2a": {
+    "scenario": "S2a",
+    "events": [
+     [
+      0.25,
+      "regulator bypass: ratio jumps to 1"
+     ]
+    ],
+    "k_start": [
+     0.95,
+     0.95,
+     0.95
+    ],
+    "vmax_peak": 262.4370304260938,
+    "time_above_252p5_s": 2.746,
+    "last_time_above_252p5": 2.9999999999996776,
+    "pv_tripped": 0
+   },
+   "S2b": {
+    "scenario": "S2b",
+    "events": [
+     [
+      0.25,
+      "regulator bypass: ratio jumps to 1"
+     ]
+    ],
+    "k_start": [
+     0.95,
+     0.95,
+     0.95
+    ],
+    "vmax_peak": 262.4260675722347,
+    "time_above_252p5_s": 1.522,
+    "last_time_above_252p5": 1.7760000000015357,
+    "pv_tripped": 0
+   },
+   "S3": {
+    "scenario": "S3",
+    "events": [
+     [
+      0.2,
+      "11 kV supply lost (upstream breaker opens)"
+     ],
+     [
+      0.25,
+      "loss detected: island breaker opens, relays to island group"
+     ],
+     [
+      0.3,
+      "grid-forming converter starts (soft start 50 ms)"
+     ]
+    ],
+    "interruption_s": 0.15499999999996905,
+    "vmin_settled": 230.42816643480245,
+    "vmax_settled": 240.21406182472916,
+    "vmax_transient": 241.25508635451018,
+    "f_settled_Hz": 49.775762700798325,
+    "load_kW": 66.74419211077962
+   },
+   "S4": {
+    "scenario": "S4",
+    "events": [
+     [
+      0.2,
+      "11 kV supply lost (upstream breaker opens)"
+     ],
+     [
+      0.25,
+      "loss detected: island breaker opens, relays to island group"
+     ],
+     [
+      0.3,
+      "grid-forming converter starts (soft start 50 ms)"
+     ],
+     [
+      1.0,
+      "phase-A-to-neutral fault (0.01 ohm) at the end of feeder 1"
+     ],
+     [
+      1.2024,
+      "F1 relay trip (island group, 379 A)"
+     ],
+     [
+      1.2514,
+      "F1 breaker open"
+     ]
+    ],
+    "relay_group": "island",
+    "trip_time_after_fault_s": 0.2024000000003252,
+    "healthy_feeders_tripped": 0,
+    "conv_peak_A": 430.1281218081041,
+    "vmax_during_fault_all_homes": 248.9277258100651,
+    "vmax_transient_after_clear": 243.10597596636583,
+    "vmin_healthy_feeders_after_clear": 234.86069239814762,
+    "vmax_healthy_feeders_after_clear": 239.44187911285982
+   },
+   "S4g": {
+    "scenario": "S4g",
+    "events": [
+     [
+      0.2,
+      "11 kV supply lost (upstream breaker opens)"
+     ],
+     [
+      0.25,
+      "loss detected: island breaker opens, relays to grid group"
+     ],
+     [
+      0.3,
+      "grid-forming converter starts (soft start 50 ms)"
+     ],
+     [
+      1.0,
+      "phase-A-to-neutral fault (0.01 ohm) at the end of feeder 1"
+     ],
+     [
+      1.3118,
+      "F1 relay trip (grid group, 379 A)"
+     ],
+     [
+      1.3587,
+      "F1 breaker open"
+     ]
+    ],
+    "relay_group": "grid",
+    "trip_time_after_fault_s": 0.3118000000005561,
+    "healthy_feeders_tripped": 0,
+    "conv_peak_A": 430.1281218081041,
+    "vmax_during_fault_all_homes": 249.44044215842914,
+    "vmax_transient_after_clear": 252.1731681613851,
+    "vmin_healthy_feeders_after_clear": 235.24537849339697,
+    "vmax_healthy_feeders_after_clear": 239.5051606326059
+   },
+   "S5": {
+    "scenario": "S5",
+    "events": [
+     [
+      0.2,
+      "11 kV supply lost (upstream breaker opens)"
+     ],
+     [
+      0.25,
+      "loss detected: island breaker opens, relays to island group"
+     ],
+     [
+      0.3,
+      "grid-forming converter starts (soft start 50 ms)"
+     ],
+     [
+      1.0,
+      "11 kV supply returns, 115 degrees out of phase"
+     ],
+     [
+      2.5853,
+      "synchronism check passed: 4-pole breaker closes (dtheta 8.0 deg, df 0.049 Hz)"
+     ],
+     [
+      2.7854,
+      "converter returns to standby"
+     ]
+    ],
+    "time_to_reclose_s": 1.585300000000644,
+    "source_current_peak_after_close_A": 606.0741246248161,
+    "vh_range_after_close": [
+     244.57088509049422,
+     249.624273858275
+    ]
+   },
+   "S6": {
+    "scenario": "S6",
+    "events": [
+     [
+      0.3,
+      "phase-A-to-neutral fault (0.01 ohm) at the end of feeder 1"
+     ],
+     [
+      0.4039,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.404,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.4043,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.4047,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.4249,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.6039,
+      "F1 relay trip (grid group, 1837 A)"
+     ],
+     [
+      0.6473,
+      "5 inverters trip on voltage"
+     ],
+     [
+      0.6526,
+      "F1 breaker open"
+     ],
+     [
+      0.6528,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.6529,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.6529,
+      "2 inverters trip on voltage"
+     ],
+     [
+      0.654,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.6556,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.6567,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.7027,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.7028,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.7029,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.7523,
+      "1 inverters trip on voltage"
+     ],
+     [
+      0.9959,
+      "3 inverters trip on voltage"
+     ]
+    ],
+    "trip_time_after_fault_s": 0.3039499999999417,
+    "healthy_feeders_tripped": 0,
+    "F1_current_first_100ms_A": 1785.6278264239131,
+    "pv_tripped": 24,
+    "breaker_open_s": 0.6526499999999363,
+    "vinst_peak_after_open_V": 4239.01312528561,
+    "vrms_peak_after_open_V": 672.5507364722472,
+    "last_inverter_trip_after_open_s": 0.3432499999999622,
+    "inverter_bridge_limit_reached": true
+   }
+  }
+ }
+}

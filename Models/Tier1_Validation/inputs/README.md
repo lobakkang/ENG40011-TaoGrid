@@ -1,1 +1,1 @@
-Put hybrid_2021_15min.npz ... hybrid_2025_15min.npz here (release asset, SHA-256 in the top-level README).
+Put hybrid_2021_15min.npz ... hybrid_2025_15min.npz here. They are the assets of the release inputs-v1, https://github.com/lobakkang/ENG40011-TaoGrid/releases/tag/inputs-v1 (SHA-256 in the top-level README).

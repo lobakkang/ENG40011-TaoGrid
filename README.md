@@ -55,7 +55,7 @@ Other files in that folder (`*_B1*`, `packageA_*`, `pkgA_*`, `proto_week.json`, 
 
 | Data | Where | Included | Licence |
 |---|---|---|---|
-| Five years of 15-minute loads and PV for 70 homes, `hybrid_2021_15min.npz` to `hybrid_2025_15min.npz` (5 x 54 MB) | `Models/Tier1_Validation/inputs/` | As a release asset, not in the git history | Loads derived from RECON-SL, CC BY 4.0. Weather and PV from NASA POWER. See `THIRD_PARTY_NOTICES.md` |
+| Five years of 15-minute loads and PV for 70 homes, `hybrid_2021_15min.npz` to `hybrid_2025_15min.npz` (5 x 54 MB) | `Models/Tier1_Validation/inputs/` | As assets of the release [`inputs-v1`](https://github.com/lobakkang/ENG40011-TaoGrid/releases/tag/inputs-v1), not in the git history | Loads derived from RECON-SL, CC BY 4.0. Weather and PV from NASA POWER. See `THIRD_PARTY_NOTICES.md` |
 | NLR (formerly NREL) Oahu Solar Measurement Grid, 1-s GHI, `201011.zip` and `201104.zip` (100 MB) | `Research/Public_Data_Oahu_1s/raw/` | No. Download from the NLR Measurement and Instrumentation Data Center (Oahu Solar Measurement Grid) | NLR terms |
 
 SHA-256 of the input files:
@@ -68,6 +68,12 @@ de408e44e47afc2473fdbd5958e0694824745216e339346d4ababeea03abef0c  hybrid_2024_15
 8f8afd810c8dcf5b41cadfcce5cfe09cddb3321c42f8662865a2667e3b915aee  hybrid_2025_15min.npz
 cc854caa52490445d0c0cda638edb76a4b17f0b1d501051d6114cbae71d1a5af  201011.zip
 5d4204b745026b8690a49f3e7578280b4e4f736f6b47337358ffc507b0bf6909  201104.zip
+```
+
+To fetch the inputs with the GitHub CLI, run this from the top of the repository:
+
+```
+gh release download inputs-v1 -R lobakkang/ENG40011-TaoGrid -D Models/Tier1_Validation/inputs
 ```
 
 Only `subminute_lite.py` needs the Oahu files.
